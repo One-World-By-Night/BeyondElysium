@@ -14,6 +14,7 @@
     "notes": "An Ability bought per field of study carries `allow_multiples: true`. Per-item `source` says which menu or CSV row carries it; `Meditiation` (a CSV typo) is an alias of Meditation."
   },
   "definition": {
+    "play_spend": "ability",
     "alphabetize": true,
     "allow_custom": true,
     "allow_multiples": false,

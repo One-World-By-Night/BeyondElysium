@@ -224,6 +224,14 @@
     "output": "Expended 1 level of Brawl tonight"
   },
   {
+    "name": "a Trait loss taken back",
+    "output": "Put back Graceful"
+  },
+  {
+    "name": "an Ability level taken back",
+    "output": "Put back 1 level of Occult"
+  },
+  {
     "name": "the night's losses cleared",
     "output": "The night's losses were cleared"
   },

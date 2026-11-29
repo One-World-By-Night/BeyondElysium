@@ -517,6 +517,16 @@
     }
   },
   {
+    "name": "a Trait loss taken back",
+    "change_type": "night_loss_undone",
+    "change_data": {"kind": "trait", "block_slug": "met-physical-traits", "name": "Graceful"}
+  },
+  {
+    "name": "an Ability level taken back",
+    "change_type": "night_loss_undone",
+    "change_data": {"kind": "ability", "block_slug": "vampire-abilities", "name": "Occult", "levels": 1}
+  },
+  {
     "name": "the night's losses cleared",
     "change_type": "night_losses_cleared",
     "change_data": {}

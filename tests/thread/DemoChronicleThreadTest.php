@@ -11,6 +11,7 @@ use BeyondElysium\Models\Game_Member;
 use BeyondElysium\Models\Game_Session;
 use BeyondElysium\Models\World_Object;
 use BeyondElysium\Services\Attachment_Storage;
+use BeyondElysium\Services\Change_Engine;
 use BeyondElysium\Services\Cost_Engine;
 use BeyondElysium\Services\Demo_Chronicle;
 use WP_UnitTestCase;
@@ -280,12 +281,33 @@ class DemoChronicleThreadTest extends WP_UnitTestCase {
 		$this->assertSame( [ 'Assamite' ], \BeyondElysium\Services\Coordinator_Signal::of( (string) $asking[0]->reason )['coordinators'] );
 	}
 
-	public function test_reset_keeps_a_chronicles_own_choice_about_sending(): void {
+	public function test_reset_turns_showing_a_coordinator_send_back_on_every_time_even_after_it_was_turned_off(): void {
 		Game::update( $this->game->slug, [ 'settings' => array_merge( (array) Game::find_by_slug( $this->game->slug )->settings, [ 'coordinator_send' => false ] ) ] );
 
 		$this->assertTrue( Demo_Chronicle::reset( Game::find_by_slug( $this->game->slug ) ) );
 
-		$this->assertFalse( Game::find_by_slug( $this->game->slug )->settings->coordinator_send );
+		$game = Game::find_by_slug( $this->game->slug );
+		$this->assertTrue( $game->settings->coordinator_send );
+		$this->assertSame( \BeyondElysium\Services\Coordinator_Send::PREVIEW, \BeyondElysium\Services\Coordinator_Send::mode( $game ) );
+	}
+
+	public function test_the_seeded_change_that_asks_for_a_coordinator_is_back_after_every_reset(): void {
+		$asking = function (): array {
+			return array_values( array_filter(
+				Change::for_game( $this->game->slug, [ 'status' => 'pending' ] ),
+				static fn( $change ) => \BeyondElysium\Services\Coordinator_Signal::of( (string) $change->reason )['kind'] === 'approval'
+			) );
+		};
+
+		$this->assertTrue( Demo_Chronicle::reset( $this->game ) );
+		$first = $asking();
+		Change_Engine::reject( (int) $first[0]->id, get_current_user_id() ?: 1, 'A visitor turned it down.' );
+		$this->assertCount( 0, $asking() );
+
+		$this->assertTrue( Demo_Chronicle::reset( Game::find_by_slug( $this->game->slug ) ) );
+		$again = $asking();
+		$this->assertCount( 1, $again );
+		$this->assertSame( 'Marijava Contact', $again[0]->change_data['trait']['name'] );
 	}
 
 	public function test_reset_seeds_two_homebrew_rituals_as_one_set_waiting_for_a_price(): void {

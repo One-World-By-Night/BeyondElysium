@@ -17,6 +17,7 @@ const PLAY_TYPES = [
 	'wound_healed',
 	'night_loss_ability',
 	'night_loss_trait',
+	'night_loss_undone',
 	'night_losses_cleared',
 	'session_closed',
 ];

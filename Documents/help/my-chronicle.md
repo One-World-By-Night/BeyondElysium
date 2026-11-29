@@ -20,8 +20,8 @@ Look for a "My Chronicle" link in your site's navigation - this plugin creates t
   - **Characters** - your characters here (every character, for a Storyteller of this
     chronicle), with **+ New Character** to start another. See [Characters](character-list.md).
   - **Character** - the selected character, or a prompt to pick one from Characters if
-    none is selected yet, with a row of views: **Play** (pools, health and what was lost
-    tonight), **Sheet**, **Story** (Background, Notes, the Who's Who profile and, for a
+    none is selected yet, with a row of views: **Play** (pools, health, the Traits and Abilities you spend at
+    the table and what was lost tonight), **Sheet**, **Story** (Background, Notes, the Who's Who profile and, for a
     Storyteller, RP notes), **History**, and **Edit**. It opens on the view you last used on
     this device, or Sheet the first time. See [Character Sheet](character-sheet.md) and
     [Character Editor](character-editor.md).

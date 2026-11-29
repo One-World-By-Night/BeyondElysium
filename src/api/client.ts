@@ -2603,6 +2603,18 @@ export const sheetStyle = ( gameSlug: string ) => ( {
 } );
 
 /**
+ * The Traits lost and Ability levels expended tonight, as the server keeps them.
+ */
+export interface NightLossesResponse {
+	lost_traits: Array< { block_slug?: string; name?: string } >;
+	expended_abilities: Array< {
+		block_slug?: string;
+		name?: string;
+		levels?: number;
+	} >;
+}
+
+/**
  * REST client factory for a character's tonight's state: its pools' temporary ratings and its wounds. The same routes
  * Revenant calls, which let in the character's own player and a Storyteller and always log what they do.
  */
@@ -2644,6 +2656,51 @@ export const temporaryState = ( gameSlug: string, characterId: number ) => {
 				path: `${ base }/permanent/pool`,
 				method: 'POST',
 				data: { block_slug: blockSlug, pool_name: poolName, reason },
+			} ),
+
+		/**
+		 * Marks one point of a Trait lost tonight, answering the night's losses now held.
+		 */
+		loseTrait: (
+			blockSlug: string,
+			name: string
+		): Promise< NightLossesResponse > =>
+			apiFetch( {
+				path: `${ base }/night-losses`,
+				method: 'POST',
+				data: { kind: 'trait', block_slug: blockSlug, name },
+			} ),
+
+		/**
+		 * Expends one level of an Ability tonight, answering the night's losses now held.
+		 */
+		expendAbility: (
+			blockSlug: string,
+			name: string
+		): Promise< NightLossesResponse > =>
+			apiFetch( {
+				path: `${ base }/night-losses`,
+				method: 'POST',
+				data: {
+					kind: 'ability',
+					block_slug: blockSlug,
+					name,
+					levels: 1,
+				},
+			} ),
+
+		/**
+		 * Puts back the latest point of a Trait or level of an Ability spent tonight.
+		 */
+		putBack: (
+			kind: 'trait' | 'ability',
+			blockSlug: string,
+			name: string
+		): Promise< NightLossesResponse > =>
+			apiFetch( {
+				path: `${ base }/night-losses/undo`,
+				method: 'POST',
+				data: { kind, block_slug: blockSlug, name },
 			} ),
 
 		/**

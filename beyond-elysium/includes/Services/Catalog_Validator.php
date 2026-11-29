@@ -600,6 +600,10 @@ class Catalog_Validator {
 			$errors[] = '`bond_list` belongs only on a trait_list block';
 		}
 
+		if ( $section_type !== 'trait_list' && array_key_exists( 'play_spend', $definition ) ) {
+			$errors[] = '`play_spend` belongs only on a trait_list block';
+		}
+
 		if ( $section_type === 'trait_list' ) {
 			$errors = array_merge( $errors, self::validate_trait_list( $definition ) );
 		} elseif ( $section_type === 'tiered_power' ) {
@@ -750,6 +754,9 @@ class Catalog_Validator {
 		}
 		if ( array_key_exists( 'bond_list', $definition ) && $definition['bond_list'] !== true ) {
 			$errors[] = '`bond_list` must be true - or left out, since a list that holds no bonds carries nothing';
+		}
+		if ( array_key_exists( 'play_spend', $definition ) && ! in_array( $definition['play_spend'], [ 'trait', 'ability' ], true ) ) {
+			$errors[] = '`play_spend` must be "trait" or "ability" - a list the table spends a point of, or leaves out';
 		}
 		if ( array_key_exists( 'paid_from', $definition['_meta'] ?? [] ) ) {
 			$paid_from = $definition['_meta']['paid_from'];

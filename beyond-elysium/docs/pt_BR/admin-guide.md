@@ -76,6 +76,8 @@ O mesmo vale para toda outra configuração que só um administrador faz num blo
 
 **Uma lista que guarda vínculos.** Uma lista de traços cujas entradas são nomes com classificações, como Vínculos de Vampiro ou o Guanxi dos Kuei-Jin, leva `"bond_list": true` na definição, e o relatório de Vínculos imprime uma linha para cada entrada dela. Só uma lista de traços pode levar a sinalização, e o valor tem de ser `true`. A cópia própria de uma crônica do bloco a mantém. Veja [Relatórios](help/reports.md).
 
+**Uma lista que a mesa gasta.** Uma lista de traços cujas entradas um jogador gasta um ponto na mesa leva `"play_spend": "trait"` (as listas de Traços Físicos, Sociais e Mentais, só os positivos) ou `"play_spend": "ability"` (a lista de Habilidades de cada tipo de criatura) na definição, e a visualização Jogar desenha um ponto para cada unidade de cada entrada que o personagem tem. Só uma lista de traços pode levar a sinalização, e o valor tem de ser `trait` ou `ability`. As listas negativas não levam nenhuma. A cópia própria de uma crônica do bloco a mantém. Veja [Ficha de Personagem](help/character-sheet.md).
+
 ### Aprovação por Valor e Aprovação por Opção
 
 A configuração fixa de aprovação de um item ("este item inteiro precisa da aprovação de um Narrador") pode ser afinada para depender do que um jogador de fato está elevando:

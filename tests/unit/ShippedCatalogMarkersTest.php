@@ -150,6 +150,40 @@ class ShippedCatalogMarkersTest extends TestCase {
 		$this->assertSame( [ 'kueijin-guanxi', 'vampire-bonds' ], $marked );
 	}
 
+	public function test_only_the_traits_and_abilities_lists_are_marked_as_spent_at_the_table(): void {
+		$marked = [];
+		foreach ( glob( BE_PLUGIN_PATH . '/data/catalog/blocks/*.json' ) ?: [] as $file ) {
+			$data = $this->read( $file );
+			if ( array_key_exists( 'play_spend', (array) $data['definition'] ) ) {
+				$this->assertSame( 'trait_list', $data['section_type'], $data['slug'] );
+				$this->assertEmpty( $data['definition']['negative'] ?? false, $data['slug'] . ' is a negative list' );
+				$marked[ (string) $data['slug'] ] = $data['definition']['play_spend'];
+			}
+		}
+		ksort( $marked );
+
+		$this->assertSame(
+			[
+				'changeling-abilities'  => 'ability',
+				'demon-abilities'       => 'ability',
+				'fera-abilities'        => 'ability',
+				'hunter-abilities'      => 'ability',
+				'kueijin-abilities'     => 'ability',
+				'mage-abilities'        => 'ability',
+				'met-mental-traits'     => 'trait',
+				'met-physical-traits'   => 'trait',
+				'met-social-traits'     => 'trait',
+				'mortal-abilities'      => 'ability',
+				'mummy-abilities'       => 'ability',
+				'vampire-abilities'     => 'ability',
+				'various-abilities'     => 'ability',
+				'werewolf-abilities'    => 'ability',
+				'wraith-abilities'      => 'ability',
+			],
+			$marked
+		);
+	}
+
 	public function test_each_creature_type_marks_its_health_levels_and_wraith_has_none(): void {
 		$stacks = 0;
 		foreach ( glob( BE_PLUGIN_PATH . '/data/catalog/stacks/*.json' ) ?: [] as $file ) {

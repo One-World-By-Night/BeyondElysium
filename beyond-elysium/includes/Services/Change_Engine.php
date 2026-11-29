@@ -2428,6 +2428,65 @@ class Change_Engine {
 	}
 
 	/**
+	 * Takes back the latest loss of one name, logged as an already-approved change at no XP.
+	 *
+	 * @return array{applied:bool,code?:string,message?:string,losses?:array{lost_traits:array<int,array<string,mixed>>,expended_abilities:array<int,array<string,mixed>>}}
+	 */
+	public static function undo_night_loss( int $character_id, string $kind, string $block_slug, string $name, int $by ): array {
+		$savepoint = Transaction::begin( 'be_undo_night_loss' );
+
+		Character::lock( $character_id );
+		if ( Character::night_losses( $character_id ) === null ) {
+			Transaction::rollback( $savepoint );
+			return [
+				'applied' => false,
+				'code'    => 'not_found',
+				'message' => __( 'That character no longer exists.', 'beyond-elysium' ),
+			];
+		}
+
+		if ( ! Character::remove_night_loss( $character_id, $kind, $block_slug, $name ) ) {
+			Transaction::rollback( $savepoint );
+			return [
+				'applied' => false,
+				'code'    => 'nothing_to_undo',
+				'message' => __( 'There is nothing lost tonight to put back.', 'beyond-elysium' ),
+			];
+		}
+
+		$change_id = Change::create( [
+			'character_id' => $character_id,
+			'change_type'  => 'night_loss_undone',
+			'category'     => $block_slug,
+			'change_data'  => [
+				'kind'       => $kind,
+				'block_slug' => $block_slug,
+				'name'       => $name,
+				'levels'     => 1,
+			],
+			'xp_cost'      => 0,
+			'status'       => 'approved',
+			'submitted_by' => $by,
+			'notes'        => '',
+		] );
+		if ( ! $change_id ) {
+			Transaction::rollback( $savepoint );
+			return [
+				'applied' => false,
+				'code'    => 'write_failed',
+				'message' => __( 'The loss could not be put back.', 'beyond-elysium' ),
+			];
+		}
+
+		Transaction::commit( $savepoint );
+
+		return [
+			'applied' => true,
+			'losses'  => (array) Character::night_losses( $character_id ),
+		];
+	}
+
+	/**
 	 * Clears a character's night losses entirely, logged with a reason - the session close that reaches here already
 	 * names the session; a direct clear names whatever the caller gives.
 	 *

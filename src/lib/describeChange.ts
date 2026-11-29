@@ -64,8 +64,10 @@ interface ChangeDataLike {
 	// `wound_taken`, `wound_healed`: the kind of damage and how much moved.
 	type?: string;
 	delta?: number;
-	// `night_loss_ability`: how many levels of an Ability were expended.
+	// `night_loss_ability`, `night_loss_undone`: how many levels of an Ability were expended or put back.
 	levels?: number;
+	// `night_loss_undone`: whether a Trait or an Ability was put back.
+	kind?: string;
 	// `session_closed`: the night that closed.
 	game_date?: string;
 	// `visit_note`: the host chronicle's own note about a visiting character.
@@ -446,6 +448,31 @@ export function describeChange(
 				),
 				changeData.name ?? __( 'Unknown', 'beyond-elysium' ),
 				levels
+			);
+		}
+
+		case 'night_loss_undone': {
+			if ( changeData.kind === 'ability' ) {
+				const levels = Math.max(
+					1,
+					Math.trunc( changeData.levels ?? 1 )
+				);
+				return sprintf(
+					/* translators: 1: an Ability's name, 2: how many of its levels were put back */
+					_n(
+						'Put back %2$d level of %1$s',
+						'Put back %2$d levels of %1$s',
+						levels,
+						'beyond-elysium'
+					),
+					changeData.name ?? __( 'Unknown', 'beyond-elysium' ),
+					levels
+				);
+			}
+			return sprintf(
+				/* translators: %s: the name of a Trait put back after being lost tonight */
+				__( 'Put back %s', 'beyond-elysium' ),
+				changeData.name ?? __( 'Unknown', 'beyond-elysium' )
 			);
 		}
 

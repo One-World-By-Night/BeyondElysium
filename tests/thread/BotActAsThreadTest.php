@@ -183,6 +183,8 @@ class BotActAsThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_a_linked_player_can_record_and_clear_a_night_loss_through_the_bot(): void {
+		Character::update_sheet_data( $this->character_id, [ 'vampire-abilities' => [ [ 'name' => 'Brawl', 'count' => 3 ] ] ] );
+
 		$add = $this->signed(
 			'POST',
 			"/be/v1/{$this->slug}/characters/{$this->character_id}/night-losses",

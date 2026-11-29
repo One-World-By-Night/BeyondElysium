@@ -365,6 +365,25 @@ class CatalogValidatorTest extends TestCase {
 		$this->assertRejects( $this->block( 'tiered_power', [ 'powers' => [], 'bond_list' => true ] ), '`bond_list` belongs only on a trait_list block' );
 	}
 
+	public function test_a_trait_list_may_be_marked_as_spent_at_the_table_as_a_trait_or_an_ability(): void {
+		foreach ( [ 'trait', 'ability' ] as $kind ) {
+			$data = $this->block( 'trait_list', [ 'items' => [], 'play_spend' => $kind ] );
+			$this->assertSame( [], Catalog_Validator::validate_block( $data, 'test-block' ), $kind );
+		}
+	}
+
+	public function test_a_play_spend_marker_is_trait_or_ability(): void {
+		foreach ( [ true, 'merit', '', 1, [ 'trait' ] ] as $bad ) {
+			$data = $this->block( 'trait_list', [ 'items' => [], 'play_spend' => $bad ] );
+			$this->assertRejects( $data, '`play_spend` must be "trait" or "ability"' );
+		}
+	}
+
+	public function test_a_play_spend_marker_belongs_on_a_trait_list_only(): void {
+		$this->assertRejects( $this->block( 'resource_pool', [ 'pools' => [ $this->pool() ], 'play_spend' => 'trait' ] ), '`play_spend` belongs only on a trait_list block' );
+		$this->assertRejects( $this->block( 'tiered_power', [ 'powers' => [], 'play_spend' => 'ability' ] ), '`play_spend` belongs only on a trait_list block' );
+	}
+
 	public function test_a_pool_may_be_marked_for_permanent_spends(): void {
 		$data = $this->block( 'resource_pool', [ 'pools' => [ $this->pool( [ 'permanent_spend' => true ] ) ] ] );
 		$this->assertSame( [], Catalog_Validator::validate_block( $data, 'test-block' ) );

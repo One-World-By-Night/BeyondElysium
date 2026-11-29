@@ -11,6 +11,7 @@
     "tool": "read directly, 2026-10-04"
   },
   "definition": {
+    "play_spend": "ability",
     "atomic": false,
     "allow_custom": true,
     "allow_multiples": false,

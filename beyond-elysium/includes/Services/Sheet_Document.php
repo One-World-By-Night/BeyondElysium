@@ -212,11 +212,11 @@ class Sheet_Document {
 
 	/**
 	 * This block's own share of a character's night losses, by the trait's own stored name: a lost Trait's name maps
-	 * to `true`, an expended Ability's name maps to the number of levels expended.
+	 * to how many times it was lost, an expended Ability's name maps to the levels expended in all.
 	 *
 	 * @param array<string,mixed> $sheet_data
 	 * @param string              $block_slug
-	 * @return array{lost:array<string,bool>,expended:array<string,int>}
+	 * @return array{lost:array<string,int>,expended:array<string,int>}
 	 */
 	private static function night_loss_markers( array $sheet_data, string $block_slug ): array {
 		$state    = $sheet_data['_night_losses'] ?? [];
@@ -226,12 +226,12 @@ class Sheet_Document {
 
 		foreach ( (array) ( $state['lost_traits'] ?? [] ) as $entry ) {
 			if ( is_array( $entry ) && ( $entry['block_slug'] ?? '' ) === $block_slug && isset( $entry['name'] ) ) {
-				$lost[ (string) $entry['name'] ] = true;
+				$lost[ (string) $entry['name'] ] = ( $lost[ (string) $entry['name'] ] ?? 0 ) + 1;
 			}
 		}
 		foreach ( (array) ( $state['expended_abilities'] ?? [] ) as $entry ) {
 			if ( is_array( $entry ) && ( $entry['block_slug'] ?? '' ) === $block_slug && isset( $entry['name'] ) ) {
-				$expended[ (string) $entry['name'] ] = (int) ( $entry['levels'] ?? 1 );
+				$expended[ (string) $entry['name'] ] = ( $expended[ (string) $entry['name'] ] ?? 0 ) + max( 1, (int) ( $entry['levels'] ?? 1 ) );
 			}
 		}
 
@@ -244,12 +244,20 @@ class Sheet_Document {
 	 *
 	 * @param string                                                      $text
 	 * @param string                                                      $stored_name
-	 * @param array{lost:array<string,bool>,expended:array<string,int>}   $night_losses
+	 * @param array{lost:array<string,int>,expended:array<string,int>}   $night_losses
 	 * @return string
 	 */
 	private static function append_night_loss_marker( string $text, string $stored_name, array $night_losses ): string {
-		if ( ! empty( $night_losses['lost'][ $stored_name ] ) ) {
+		$lost = (int) ( $night_losses['lost'][ $stored_name ] ?? 0 );
+		if ( $lost === 1 ) {
 			return $text . ' ' . __( '(lost tonight)', 'beyond-elysium' );
+		}
+		if ( $lost > 1 ) {
+			return $text . ' ' . sprintf(
+				/* translators: %d: how many points of a Trait were lost tonight */
+				__( '(%d lost tonight)', 'beyond-elysium' ),
+				$lost
+			);
 		}
 		if ( isset( $night_losses['expended'][ $stored_name ] ) ) {
 			return $text . ' ' . sprintf(
@@ -581,7 +589,7 @@ class Sheet_Document {
 	 * @param mixed                $section_data Raw `sheet_data[block_slug]` value.
 	 * @param array<string,mixed>  $section      Raw layout section (for its own `display` override).
 	 * @param array<string,mixed> $options Document-level options (`show_cost`).
-	 * @param array{lost:array<string,bool>,expended:array<string,int>} $night_losses This block's own lost Traits and
+	 * @param array{lost:array<string,int>,expended:array<string,int>} $night_losses This block's own lost Traits and
 	 *                     expended Ability levels, by name.
 	 * @return array<int,array{label:?string,rows:array<int,string|array{text:string,indent:int,circles:int}>}>
 	 */
@@ -662,7 +670,7 @@ class Sheet_Document {
 	 *
 	 * @param array<int,array<string,mixed>> $traits
 	 * @param array<int,object>              $catalog_items
-	 * @param array{lost:array<string,bool>,expended:array<string,int>} $night_losses Keyed by each trait's own stored
+	 * @param array{lost:array<string,int>,expended:array<string,int>} $night_losses Keyed by each trait's own stored
 	 *                     name, read before any Portuguese substitution.
 	 * @return array<int,string|array{text:string,indent:int,circles:int}>
 	 */

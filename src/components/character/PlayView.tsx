@@ -1,13 +1,14 @@
 /**
  * The Play view: what a player needs at the table. Pools with Spend and Regain (Gain and Lose for a count that builds
- * up, nothing for a pool with no temporary points), the health track with Take and Heal, what was lost tonight, and a
- * search of the character's own traits.
+ * up, nothing for a pool with no temporary points), the health track with Take and Heal, the Traits and Abilities it can
+ * spend a point of, what was lost tonight, and a search of the character's own traits.
  */
-import { useEffect, useMemo, useState } from '@wordpress/element';
+import { useEffect, useMemo, useRef, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';
 import api from '../../api/client';
 import HelpButton from '../shared/HelpButton';
 import Modal from '../shared/Modal';
+import PlaySpend from './PlaySpend';
 import TraitPanel from './TraitPanel';
 import { compendiumHref } from '../../lib/compendiumLinks';
 import WithDots from '../shared/Dots';
@@ -16,6 +17,13 @@ import { shownPoolValue } from '../../lib/poolKind';
 import { errorMessage } from '../../lib/errorMessage';
 import { heldTraits, searchTraits, type HeldTrait } from '../../lib/heldTraits';
 import { localizedItemName } from '../../lib/localizeName';
+import {
+	nightLossEntries,
+	spendGroups,
+	spendKey,
+	withPending,
+	type SpendRow,
+} from '../../lib/playSpend';
 import { traitLabel } from '../../lib/traitPanel';
 import {
 	canRegain,
@@ -51,6 +59,24 @@ export interface PlayViewProps {
 
 const WOUND_TYPES: WoundType[] = [ 'bashing', 'lethal', 'aggravated' ];
 
+/**
+ * The names in a list, each once with how many times it came up, in the order first met.
+ */
+function countedNames(
+	names: string[]
+): Array< { name: string; count: number } > {
+	const counted: Array< { name: string; count: number } > = [];
+	for ( const name of names ) {
+		const found = counted.find( ( entry ) => entry.name === name );
+		if ( found ) {
+			found.count += 1;
+		} else {
+			counted.push( { name, count: 1 } );
+		}
+	}
+	return counted;
+}
+
 const DAMAGE_MARKS: Record< WoundType, string > = {
 	bashing: '/',
 	lethal: 'X',
@@ -81,6 +107,16 @@ export function PlayView( {
 		unknown
 	> | null >( null );
 	const [ busy, setBusy ] = useState( '' );
+	const [ pendingSpend, setPendingSpend ] = useState<
+		Record< string, number >
+	>( {} );
+	const [ restoring, setRestoring ] = useState< {
+		blockSlug: string;
+		name: string;
+		kind: 'trait' | 'ability';
+	} | null >( null );
+	const sent = useRef< Promise< void > >( Promise.resolve() );
+	const inFlight = useRef( 0 );
 	const [ problems, setProblems ] = useState< Record< string, string > >(
 		{}
 	);
@@ -188,6 +224,23 @@ export function PlayView( {
 
 	const wounds = woundsFrom( sheetData );
 	const losses = nightLossesFrom( sheetData );
+	const spend = withPending(
+		spendGroups(
+			view.held,
+			state.status === 'ready' ? state.stack.blocks : {},
+			nightLossEntries( sheetData )
+		),
+		pendingSpend
+	);
+	const restoringRow = restoring
+		? ( spend
+				.flatMap( ( group ) => group.rows )
+				.find(
+					( row ) =>
+						row.blockSlug === restoring.blockSlug &&
+						row.name === restoring.name
+				) ?? null )
+		: null;
 	const results = searchTraits( view.held, query );
 
 	async function run( key: string, action: () => Promise< void > ) {
@@ -266,6 +319,83 @@ export function PlayView( {
 			}
 			setSpending( null );
 			setSpendReason( '' );
+		} );
+	}
+
+	/**
+	 * Sends one spend or put-back after the ones before it, so the answers come back in the order they were made. The
+	 * page shows the result at once; the server's own losses replace it when the last answer is in.
+	 */
+	function queue( row: SpendRow, call: () => Promise< unknown > ) {
+		const key = spendKey( row );
+		inFlight.current += 1;
+		sent.current = sent.current.then( async () => {
+			let failed = false;
+			try {
+				const answer = await call();
+				if ( inFlight.current === 1 ) {
+					setSheetData( ( prev ) => ( {
+						...prev,
+						_night_losses: answer as Record< string, unknown >,
+					} ) );
+				}
+			} catch ( error: unknown ) {
+				failed = true;
+				setProblems( ( prev ) => ( {
+					...prev,
+					[ key ]: errorMessage(
+						error,
+						__( 'That could not be saved.', 'beyond-elysium' )
+					),
+				} ) );
+			} finally {
+				inFlight.current -= 1;
+				setPendingSpend( ( prev ) => ( {
+					...prev,
+					[ key ]: Math.max( 0, ( prev[ key ] ?? 0 ) - 1 ),
+				} ) );
+			}
+			if ( failed && inFlight.current === 0 ) {
+				try {
+					const fresh = await api
+						.characters( gameSlug )
+						.get( characterId );
+					setSheetData( fresh.sheet_data );
+				} catch {
+					// The next spend reads the server's own answer.
+				}
+			}
+		} );
+		return sent.current;
+	}
+
+	function spendOne( row: SpendRow ) {
+		const key = spendKey( row );
+		setProblems( ( prev ) => ( { ...prev, [ key ]: '' } ) );
+		setPendingSpend( ( prev ) => ( {
+			...prev,
+			[ key ]: ( prev[ key ] ?? 0 ) + 1,
+		} ) );
+		const calls = api.temporaryState( gameSlug, characterId );
+		return queue( row, () =>
+			row.kind === 'trait'
+				? calls.loseTrait( row.blockSlug, row.name )
+				: calls.expendAbility( row.blockSlug, row.name )
+		);
+	}
+
+	function putBackOne( row: SpendRow ) {
+		const key = spendKey( row );
+		setProblems( ( prev ) => ( { ...prev, [ key ]: '' } ) );
+		return run( key, async () => {
+			await sent.current;
+			const answer = await api
+				.temporaryState( gameSlug, characterId )
+				.putBack( row.kind, row.blockSlug, row.name );
+			setSheetData( ( prev ) => ( {
+				...prev,
+				_night_losses: answer as unknown as Record< string, unknown >,
+			} ) );
 		} );
 	}
 
@@ -607,20 +737,92 @@ export function PlayView( {
 				</ul>
 			</section>
 
+			<PlaySpend
+				groups={ spend }
+				problems={ problems }
+				onSpend={ spendOne }
+				onMenu={ ( row ) =>
+					setRestoring( {
+						blockSlug: row.blockSlug,
+						name: row.name,
+						kind: row.kind,
+					} )
+				}
+			/>
+
+			{ restoringRow && (
+				<Modal
+					title={ restoringRow.shown }
+					onClose={ () => setRestoring( null ) }
+					footer={
+						<>
+							<button
+								type="button"
+								onClick={ () => setRestoring( null ) }
+							>
+								{ __( 'Done', 'beyond-elysium' ) }
+							</button>
+							<button
+								type="button"
+								disabled={
+									restoringRow.spent === 0 ||
+									busy === spendKey( restoringRow )
+								}
+								onClick={ () => putBackOne( restoringRow ) }
+							>
+								{ __( 'Put one back', 'beyond-elysium' ) }
+							</button>
+						</>
+					}
+				>
+					<p>
+						{ sprintf(
+							/* translators: 1: how many points are left tonight, 2: how many the character holds */
+							__(
+								'%1$d of %2$d left tonight.',
+								'beyond-elysium'
+							),
+							restoringRow.left,
+							restoringRow.total
+						) }
+					</p>
+					{ problems[ spendKey( restoringRow ) ] && (
+						<p className="be-play__problem" role="alert">
+							{ problems[ spendKey( restoringRow ) ] }
+						</p>
+					) }
+				</Modal>
+			) }
+
 			{ ( losses.lostTraits.length > 0 ||
 				losses.expended.length > 0 ) && (
 				<section className="be-play__section">
 					<h3>{ __( 'Tonight', 'beyond-elysium' ) }</h3>
 					<ul className="be-play__tonight">
-						{ losses.lostTraits.map( ( name, index ) => (
-							<li key={ `lost-${ index }` }>
-								{ sprintf(
-									/* translators: %s: the name of a Trait lost tonight */
-									__( 'Lost: %s', 'beyond-elysium' ),
-									name
-								) }
-							</li>
-						) ) }
+						{ countedNames( losses.lostTraits ).map(
+							( { name, count } ) => (
+								<li key={ `lost-${ name }` }>
+									{ count > 1
+										? sprintf(
+												/* translators: 1: the name of a Trait lost tonight, 2: how many points of it were lost */
+												__(
+													'Lost: %1$s x%2$d',
+													'beyond-elysium'
+												),
+												name,
+												count
+											)
+										: sprintf(
+												/* translators: %s: the name of a Trait lost tonight */
+												__(
+													'Lost: %s',
+													'beyond-elysium'
+												),
+												name
+											) }
+								</li>
+							)
+						) }
 						{ losses.expended.map( ( entry, index ) => (
 							<li key={ `expended-${ index }` }>
 								{ sprintf(

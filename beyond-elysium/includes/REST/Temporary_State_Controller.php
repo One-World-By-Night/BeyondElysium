@@ -67,6 +67,14 @@ class Temporary_State_Controller extends Base_Controller {
 				'permission_callback' => $this->permission( 'be_view_characters' ),
 			],
 		] );
+
+		register_rest_route( $this->namespace, '/(?P<game_slug>[a-z0-9\-]+)/characters/(?P<id>\d+)/night-losses/undo', [
+			[
+				'methods'             => 'POST',
+				'callback'            => [ $this, 'undo_night_loss' ],
+				'permission_callback' => $this->permission( 'be_view_characters' ),
+			],
+		] );
 	}
 
 	/**
@@ -250,6 +258,20 @@ class Temporary_State_Controller extends Base_Controller {
 			$entry['levels'] = max( 1, (int) $request->get_param( 'levels' ) ?: 1 );
 		}
 
+		$points = Character::night_points( (int) $character->id, $kind, $block_slug, $name );
+		$asked  = $kind === 'ability' ? (int) $entry['levels'] : 1;
+		if ( $points === null || $points['held'] - $points['spent'] < $asked ) {
+			return $this->error(
+				'nothing_left',
+				sprintf(
+					/* translators: %s: the name of a Trait or Ability */
+					__( 'There is not enough of %s left to spend tonight.', 'beyond-elysium' ),
+					sanitize_text_field( $name )
+				),
+				409
+			);
+		}
+
 		$reason = sanitize_text_field( (string) $request->get_param( 'reason' ) );
 		$result = Change_Engine::add_night_loss( (int) $character->id, $kind, $entry, $reason, get_current_user_id() );
 
@@ -259,6 +281,35 @@ class Temporary_State_Controller extends Base_Controller {
 		}
 
 		return $this->success( $result['losses'], 201 );
+	}
+
+	/**
+	 * Takes back the latest loss of one Trait or Ability.
+	 *
+	 * @param \WP_REST_Request $request
+	 * @return \WP_REST_Response|\WP_Error
+	 */
+	public function undo_night_loss( $request ) {
+		$character = $this->resolve_character( $request );
+		if ( is_wp_error( $character ) ) {
+			return $character;
+		}
+
+		$kind       = (string) $request->get_param( 'kind' );
+		$block_slug = (string) $request->get_param( 'block_slug' );
+		$name       = (string) $request->get_param( 'name' );
+		if ( ! in_array( $kind, [ 'trait', 'ability' ], true ) || $block_slug === '' || $name === '' ) {
+			return $this->error( 'invalid_param', __( 'kind (trait or ability), block_slug and name are required.', 'beyond-elysium' ), 400 );
+		}
+
+		$result = Change_Engine::undo_night_loss( (int) $character->id, $kind, $block_slug, sanitize_text_field( $name ), get_current_user_id() );
+		if ( ! $result['applied'] ) {
+			$code   = (string) ( $result['code'] ?? 'write_failed' );
+			$status = $code === 'not_found' ? 404 : ( $code === 'nothing_to_undo' ? 409 : 400 );
+			return $this->error( $code, (string) ( $result['message'] ?? __( 'The loss could not be put back.', 'beyond-elysium' ) ), $status );
+		}
+
+		return $this->success( $result['losses'] );
 	}
 
 	/**

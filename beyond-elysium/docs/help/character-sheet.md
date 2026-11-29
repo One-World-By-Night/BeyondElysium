@@ -42,10 +42,11 @@ The Play view is for the table. It shows:
 
 - **Pools** - every pool the character holds, with **Spend** and **Regain** for its temporary points. Where the creature type's books spend a pool permanently (Willpower, Gnosis, Glamour, and a few others), **Spend permanent** asks first and lowers the rating by one.
 - **Health** - boxes drawn from the character's own health levels, filled with aggravated, then lethal, then bashing damage, and the level the character stands at. **Take** and **Heal** move one level of a type.
-- **Tonight** - what the character lost or expended tonight. It clears when the Storyteller closes the night.
+- **Traits** and **Abilities** - the character's Physical, Social and Mental Traits, and its Abilities, each with one dot for every point it holds. Tap a dot to spend one point tonight (a Trait is lost, an Ability level is expended); tap again for the next, as fast as you like, until none is left. A dot turns hollow for each point spent and the row says how many are left ("1 of 2 left"). To put a point back, touch and hold a dot (on a computer, hold the mouse button or right-click it) and press **Put one back**; **Done** closes the choice. Negative Traits and everything that isn't a Trait or Ability have no dots.
+- **Tonight** - what the character lost or expended tonight, a Trait lost more than once with its count. It clears when the Storyteller closes the night.
 - **Find a trait** - a search of the character's own traits and powers; each result opens the trait panel.
 
-Each of these takes effect at once and is logged, with no Storyteller review. The one exception is a permanent spend on a chronicle that approves changes that lower a rating (Chronicle Setup's approval on removal): it waits in the Approval Queue, and the pool reads "1 permanent spend waiting" until it is decided. A permanent spend never costs XP and never refunds any; raising the rating again is a purchase in Edit.
+Each of these takes effect at once and is logged, with no Storyteller review (a spend and a point put back both show in [History](sheet-history.md)). The one exception is a permanent spend on a chronicle that approves changes that lower a rating (Chronicle Setup's approval on removal): it waits in the Approval Queue, and the pool reads "1 permanent spend waiting" until it is decided. A permanent spend never costs XP and never refunds any; raising the rating again is a purchase in Edit.
 ### Connections
 
 Storyteller-only. Links this character to plots or to other characters. See [Connections](connections.md).

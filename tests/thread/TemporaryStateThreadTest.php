@@ -376,6 +376,135 @@ class TemporaryStateThreadTest extends WP_UnitTestCase {
 		$this->assertSame( 'Lost in a Physical challenge against Corwin Ashe', $row->notes );
 	}
 
+	private function loss_request( string $verb, string $kind, string $name, ?int $levels = null, string $path = 'night-losses' ): WP_REST_Request {
+		$request = new WP_REST_Request( $verb, "/be/v1/{$this->slug}/characters/{$this->character_id}/{$path}" );
+		$request->set_param( 'kind', $kind );
+		$request->set_param( 'block_slug', 'vampire-abilities' );
+		$request->set_param( 'name', $name );
+		if ( $levels !== null ) {
+			$request->set_param( 'levels', $levels );
+		}
+		return $request;
+	}
+
+	public function test_a_loss_the_sheet_cannot_back_is_refused(): void {
+		wp_set_current_user( $this->player );
+
+		$not_held = $this->dispatch( $this->loss_request( 'POST', 'trait', 'Alchemy' ) );
+		$this->assertSame( 409, $not_held->get_status() );
+		$this->assertSame( 'nothing_left', $not_held->as_error()->get_error_code() );
+		$this->assertCount( 0, Character::night_losses( $this->character_id )['lost_traits'] );
+	}
+
+	public function test_a_trait_cannot_be_lost_more_often_than_it_is_held(): void {
+		wp_set_current_user( $this->player );
+
+		foreach ( [ 1, 2 ] as $times ) {
+			$this->assertSame( 201, $this->dispatch( $this->loss_request( 'POST', 'trait', 'Occult' ) )->get_status(), "loss {$times}" );
+		}
+		$third = $this->dispatch( $this->loss_request( 'POST', 'trait', 'Occult' ) );
+		$this->assertSame( 409, $third->get_status() );
+		$this->assertCount( 2, Character::night_losses( $this->character_id )['lost_traits'] );
+	}
+
+	public function test_the_name_of_a_loss_is_matched_without_regard_to_case(): void {
+		wp_set_current_user( $this->player );
+		$this->assertSame( 201, $this->dispatch( $this->loss_request( 'POST', 'trait', ' occult ' ) )->get_status() );
+	}
+
+	public function test_an_ability_cannot_expend_more_levels_than_are_left(): void {
+		wp_set_current_user( $this->player );
+
+		$this->assertSame( 201, $this->dispatch( $this->loss_request( 'POST', 'ability', 'Occult', 1 ) )->get_status() );
+		$too_many = $this->dispatch( $this->loss_request( 'POST', 'ability', 'Occult', 2 ) );
+		$this->assertSame( 409, $too_many->get_status() );
+		$this->assertSame( 201, $this->dispatch( $this->loss_request( 'POST', 'ability', 'Occult', 1 ) )->get_status() );
+	}
+
+	public function test_undoing_a_lost_trait_takes_back_the_latest_loss_and_says_so_in_the_log(): void {
+		wp_set_current_user( $this->player );
+		$this->dispatch( $this->loss_request( 'POST', 'trait', 'Brawl' ) );
+		$this->dispatch( $this->loss_request( 'POST', 'trait', 'Brawl' ) );
+
+		$response = $this->dispatch( $this->loss_request( 'POST', 'trait', 'Brawl', null, 'night-losses/undo' ) );
+
+		$this->assertSame( 200, $response->get_status() );
+		$this->assertCount( 1, $response->get_data()['lost_traits'] );
+		$this->assertCount( 1, Character::night_losses( $this->character_id )['lost_traits'] );
+
+		global $wpdb;
+		$row = $wpdb->get_row( $wpdb->prepare(
+			"SELECT * FROM {$wpdb->prefix}be_character_changes WHERE character_id = %d AND change_type = 'night_loss_undone' ORDER BY id DESC LIMIT 1",
+			$this->character_id
+		) );
+		$this->assertNotNull( $row );
+		$this->assertSame( 'approved', $row->status );
+		$this->assertEquals( 0, (float) $row->xp_cost );
+	}
+
+	public function test_undoing_an_expended_ability_gives_back_one_level_at_a_time(): void {
+		wp_set_current_user( $this->player );
+		$this->dispatch( $this->loss_request( 'POST', 'ability', 'Occult', 2 ) );
+
+		$first = $this->dispatch( $this->loss_request( 'POST', 'ability', 'Occult', null, 'night-losses/undo' ) );
+		$this->assertSame( 200, $first->get_status() );
+		$this->assertSame( 1, $first->get_data()['expended_abilities'][0]['levels'] );
+
+		$second = $this->dispatch( $this->loss_request( 'POST', 'ability', 'Occult', null, 'night-losses/undo' ) );
+		$this->assertSame( 200, $second->get_status() );
+		$this->assertCount( 0, $second->get_data()['expended_abilities'] );
+	}
+
+	public function test_undoing_when_nothing_was_lost_is_refused_and_logs_nothing(): void {
+		wp_set_current_user( $this->player );
+		$response = $this->dispatch( $this->loss_request( 'POST', 'trait', 'Brawl', null, 'night-losses/undo' ) );
+
+		$this->assertSame( 409, $response->get_status() );
+		$this->assertSame( 'nothing_to_undo', $response->as_error()->get_error_code() );
+
+		global $wpdb;
+		$this->assertSame( '0', (string) $wpdb->get_var( $wpdb->prepare(
+			"SELECT COUNT(*) FROM {$wpdb->prefix}be_character_changes WHERE character_id = %d AND change_type = 'night_loss_undone'",
+			$this->character_id
+		) ) );
+	}
+
+	public function test_another_player_cannot_undo_someone_elses_loss_but_a_storyteller_can(): void {
+		wp_set_current_user( $this->player );
+		$this->dispatch( $this->loss_request( 'POST', 'trait', 'Brawl' ) );
+
+		$stranger = self::factory()->user->create( [ 'role' => 'subscriber' ] );
+		Game_Member::set_role( $this->game_id, $stranger, 'player' );
+		wp_set_current_user( $stranger );
+		$this->assertSame( 403, $this->dispatch( $this->loss_request( 'POST', 'trait', 'Brawl', null, 'night-losses/undo' ) )->get_status() );
+		$this->assertCount( 1, Character::night_losses( $this->character_id )['lost_traits'] );
+
+		wp_set_current_user( $this->hst );
+		$this->assertSame( 200, $this->dispatch( $this->loss_request( 'POST', 'trait', 'Brawl', null, 'night-losses/undo' ) )->get_status() );
+	}
+
+	public function test_a_trait_lost_twice_is_counted_in_the_sheet_document(): void {
+		Character::append_night_loss( $this->character_id, 'trait', [ 'block_slug' => 'vampire-abilities', 'name' => 'Brawl' ] );
+		Character::append_night_loss( $this->character_id, 'trait', [ 'block_slug' => 'vampire-abilities', 'name' => 'Brawl' ] );
+
+		wp_set_current_user( $this->hst );
+		$request  = new WP_REST_Request( 'GET', "/be/v1/{$this->slug}/characters/{$this->character_id}/sheet-document" );
+		$lines    = $this->section_lines( $this->dispatch( $request )->get_data(), 'vampire-abilities' );
+
+		$this->assertStringContainsString( '2 lost tonight', $this->row_naming( $lines, 'Brawl' ) );
+	}
+
+	public function test_levels_expended_in_two_steps_add_up_in_the_sheet_document(): void {
+		Character::append_night_loss( $this->character_id, 'ability', [ 'block_slug' => 'vampire-abilities', 'name' => 'Occult', 'levels' => 1 ] );
+		Character::append_night_loss( $this->character_id, 'ability', [ 'block_slug' => 'vampire-abilities', 'name' => 'Occult', 'levels' => 1 ] );
+
+		wp_set_current_user( $this->hst );
+		$request  = new WP_REST_Request( 'GET', "/be/v1/{$this->slug}/characters/{$this->character_id}/sheet-document" );
+		$lines    = $this->section_lines( $this->dispatch( $request )->get_data(), 'vampire-abilities' );
+
+		$this->assertStringContainsString( '2 expended tonight', $this->row_naming( $lines, 'Occult' ) );
+	}
+
 	public function test_clearing_night_losses_empties_both_lists(): void {
 		Character::append_night_loss( $this->character_id, 'trait', [ 'block_slug' => 'vampire-abilities', 'name' => 'Brawl' ] );
 

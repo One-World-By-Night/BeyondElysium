@@ -238,11 +238,12 @@ class Demo_Chronicle {
 			}
 
 			// Demonstrates players logging and passing secrets, on their own default ("Needs a Storyteller"), and a
-			// Storyteller seeing what sending a Coordinator approval to the Archivist Toolkit would do.
+			// Storyteller seeing what sending a Coordinator approval to the Archivist Toolkit would do. Showing the
+			// Coordinator send is on after every reset, whatever it was set to before.
 			$existing_settings = (array) ( $game->settings ?? [] );
-			$missing_settings  = array_diff_key( [ 'secret_passing' => 'approval', 'coordinator_send' => true ], $existing_settings );
-			if ( $missing_settings !== [] ) {
-				Game::update( (string) $game->slug, [ 'settings' => array_merge( $existing_settings, $missing_settings ) ] );
+			$wanted_settings   = array_diff_key( [ 'secret_passing' => 'approval' ], $existing_settings ) + [ 'coordinator_send' => true ];
+			if ( array_diff_assoc( $wanted_settings, $existing_settings ) !== [] ) {
+				Game::update( (string) $game->slug, [ 'settings' => array_merge( $existing_settings, $wanted_settings ) ] );
 			}
 
 			$companion = self::ensure_companion( $game );

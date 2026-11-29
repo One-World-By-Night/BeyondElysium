@@ -11,6 +11,7 @@
     "tool": "tools/catalog/emit_catalog.py"
   },
   "definition": {
+    "play_spend": "trait",
     "alphabetize": true,
     "allow_custom": true,
     "allow_multiples": false,

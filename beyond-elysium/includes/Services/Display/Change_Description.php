@@ -252,6 +252,27 @@ class Change_Description {
 					$levels
 				);
 
+			case 'night_loss_undone':
+				if ( ( $change_data['kind'] ?? '' ) === 'ability' ) {
+					$levels = max( 1, (int) ( $change_data['levels'] ?? 1 ) );
+					/* translators: 1: an Ability's name, 2: how many of its levels were put back */
+					return sprintf(
+						_n(
+							'Put back %2$d level of %1$s',
+							'Put back %2$d levels of %1$s',
+							$levels,
+							'beyond-elysium'
+						),
+						$change_data['name'] ?? __( 'Unknown', 'beyond-elysium' ),
+						$levels
+					);
+				}
+				/* translators: %s: the name of a Trait put back after being lost tonight */
+				return sprintf(
+					__( 'Put back %s', 'beyond-elysium' ),
+					$change_data['name'] ?? __( 'Unknown', 'beyond-elysium' )
+				);
+
 			case 'night_losses_cleared':
 				return __( "The night's losses were cleared", 'beyond-elysium' );
 

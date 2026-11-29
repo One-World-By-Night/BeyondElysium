@@ -76,6 +76,8 @@ The same holds for every other setting only an admin makes on a shared system bl
 
 **A list that holds bonds.** A trait list whose entries are names with ratings, such as Vampire Bonds or Kuei-Jin Guanxi, carries `"bond_list": true` in its definition, and the Bonds report prints one row for each entry in it. Only a trait list may carry the flag, and its value must be `true`. A chronicle's own copy of the block keeps it. See [Reports](help/reports.md).
 
+**A list the table spends.** A trait list whose entries a player spends a point of at the table carries `"play_spend": "trait"` (the Physical, Social and Mental Trait lists, positive only) or `"play_spend": "ability"` (each creature type's Abilities list) in its definition, and the Play view draws one dot for each point of each held entry. Only a trait list may carry the marker, and its value must be `trait` or `ability`. Negative lists carry none. A chronicle's own copy of the block keeps it. See [Character Sheet](help/character-sheet.md).
+
 ### Approval by Value and Approval by Option
 
 An item's flat approval setting ("this whole item needs Storyteller approval") can be sharpened to depend on what a player is actually raising it to:

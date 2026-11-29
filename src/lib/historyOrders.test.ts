@@ -244,3 +244,11 @@ describe( 'the question before an undo', () => {
 		);
 	} );
 } );
+
+describe( 'a loss taken back', () => {
+	it( 'is table play', () => {
+		expect(
+			isPlayChange( { change_type: 'night_loss_undone' } as never )
+		).toBe( true );
+	} );
+} );

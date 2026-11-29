@@ -12,6 +12,7 @@
     "notes": "Written by tools/catalog/build_various.py. Each name appears once, with the spelling, price, group and tier of the first block that carries it (Mortal's, then the rest by slug); `source` names every creature type that carries it. Change the sources and run the builder again."
   },
   "definition": {
+    "play_spend": "ability",
     "alphabetize": true,
     "allow_custom": true,
     "allow_multiples": false,

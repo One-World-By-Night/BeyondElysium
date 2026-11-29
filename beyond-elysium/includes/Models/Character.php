@@ -714,6 +714,86 @@ class Character {
 	}
 
 	/**
+	 * Takes back the latest loss of one name in one block: a lost Trait's latest entry goes, an expended Ability gives back
+	 * one level (its entry goes when that was its last). Names are matched without regard to case or spacing.
+	 *
+	 * @param int    $id
+	 * @param string $kind       trait or ability.
+	 * @param string $block_slug
+	 * @param string $name
+	 * @return bool False when the character does not exist or nothing matched.
+	 */
+	public static function remove_night_loss( int $id, string $kind, string $block_slug, string $name ): bool {
+		$character = self::find( $id );
+		$losses    = self::night_losses( $id );
+		if ( ! $character || $losses === null ) {
+			return false;
+		}
+
+		$key     = $kind === 'ability' ? 'expended_abilities' : 'lost_traits';
+		$wanted  = self::fold_name( $name );
+		$entries = $losses[ $key ];
+		for ( $at = count( $entries ) - 1; $at >= 0; $at-- ) {
+			$entry = $entries[ $at ];
+			if ( ! is_array( $entry ) || ( $entry['block_slug'] ?? '' ) !== $block_slug || self::fold_name( (string) ( $entry['name'] ?? '' ) ) !== $wanted ) {
+				continue;
+			}
+			$levels = $kind === 'ability' ? max( 1, (int) ( $entry['levels'] ?? 1 ) ) : 1;
+			if ( $levels > 1 ) {
+				$entries[ $at ]['levels'] = $levels - 1;
+			} else {
+				array_splice( $entries, $at, 1 );
+			}
+			$losses[ $key ]              = array_values( $entries );
+			$sheet_data                  = $character->sheet_data;
+			$sheet_data['_night_losses'] = $losses;
+			return self::update_sheet_data( $id, $sheet_data );
+		}
+		return false;
+	}
+
+	/**
+	 * How many points a sheet holds of one name in one block (a list's count, one when it has none), and how many of
+	 * them are already lost or expended tonight.
+	 *
+	 * @param int    $id
+	 * @param string $kind
+	 * @param string $block_slug
+	 * @param string $name
+	 * @return array{held:int,spent:int}|null Null when the character does not exist.
+	 */
+	public static function night_points( int $id, string $kind, string $block_slug, string $name ): ?array {
+		$character = self::find( $id );
+		$losses    = self::night_losses( $id );
+		if ( ! $character || $losses === null ) {
+			return null;
+		}
+
+		$wanted = self::fold_name( $name );
+		$held   = 0;
+		foreach ( (array) ( $character->sheet_data[ $block_slug ] ?? [] ) as $row ) {
+			if ( is_array( $row ) && self::fold_name( (string) ( $row['name'] ?? '' ) ) === $wanted ) {
+				$count = $row['count'] ?? null;
+				$held += is_numeric( $count ) ? max( 0, (int) $count ) : 1;
+			}
+		}
+
+		$spent = 0;
+		$key   = $kind === 'ability' ? 'expended_abilities' : 'lost_traits';
+		foreach ( $losses[ $key ] as $entry ) {
+			if ( is_array( $entry ) && ( $entry['block_slug'] ?? '' ) === $block_slug && self::fold_name( (string) ( $entry['name'] ?? '' ) ) === $wanted ) {
+				$spent += $kind === 'ability' ? max( 1, (int) ( $entry['levels'] ?? 1 ) ) : 1;
+			}
+		}
+
+		return [ 'held' => $held, 'spent' => $spent ];
+	}
+
+	private static function fold_name( string $name ): string {
+		return mb_strtolower( trim( $name ) );
+	}
+
+	/**
 	 * Clears a character's night losses entirely.
 	 *
 	 * @param int $id
