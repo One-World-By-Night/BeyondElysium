@@ -12,7 +12,7 @@ class Schema {
 	/**
 	 * The plugin's current database schema version, matching the plugin release version.
 	 */
-	const DB_VERSION = '1.7.9.1';
+	const DB_VERSION = '1.7.9.2';
 
 	/**
 	 * Option key holding the installed schema version.
@@ -54,6 +54,7 @@ class Schema {
 		'queries',
 		'character_sheet_styles',
 		'game_members',
+		'game_member_log',
 		'player_invites',
 		'character_attestations',
 		'character_transfers',
@@ -525,6 +526,20 @@ class Schema {
 			created_at datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
 			PRIMARY KEY  (id),
 			UNIQUE KEY game_user (game_id, wp_user_id),
+			KEY idx_wp_user (wp_user_id)
+		) $charset_collate;" );
+
+		// be_game_member_log: one row each time a member's chronicle role is added, changed or removed, and by whom.
+		dbDelta( "CREATE TABLE {$prefix}game_member_log (
+			id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+			game_id bigint(20) unsigned NOT NULL,
+			wp_user_id bigint(20) unsigned NOT NULL,
+			old_role varchar(32) NOT NULL DEFAULT '',
+			new_role varchar(32) NOT NULL DEFAULT '',
+			changed_by bigint(20) unsigned NOT NULL DEFAULT 0,
+			created_at datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
+			PRIMARY KEY  (id),
+			KEY idx_game_created (game_id, created_at),
 			KEY idx_wp_user (wp_user_id)
 		) $charset_collate;" );
 
@@ -3007,7 +3022,7 @@ class Schema {
 		$games_table      = self::table( 'games' );
 		$characters_table = self::table( 'characters' );
 
-		// Pass 1: managers -> hst, every game.
+		// Pass 1: managers without be_manage_games -> hst, every game, each seat recorded as made by the site.
 		$managers = get_users(
 			[
 				'capability' => 'be_manage_characters',
@@ -3017,7 +3032,10 @@ class Schema {
 
 		foreach ( \BeyondElysium\Models\Game::all() as $game ) {
 			foreach ( $managers as $user_id ) {
-				$wpdb->query(
+				if ( user_can( (int) $user_id, 'be_manage_games' ) ) {
+					continue;
+				}
+				$added = $wpdb->query(
 					$wpdb->prepare(
 						"INSERT IGNORE INTO {$members_table} (game_id, wp_user_id, role, created_at) VALUES (%d, %d, 'hst', %s)",
 						(int) $game->id,
@@ -3025,6 +3043,9 @@ class Schema {
 						current_time( 'mysql' )
 					)
 				);
+				if ( 1 === (int) $added ) {
+					\BeyondElysium\Models\Game_Member_Log::record( (int) $game->id, (int) $user_id, '', 'hst', 0 );
+				}
 			}
 		}
 

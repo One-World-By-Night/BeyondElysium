@@ -87,7 +87,7 @@ class Game_Member {
 	}
 
 	/**
-	 * Add or change a user's role in a game.
+	 * Add or change a user's role in a game, recording the change.
 	 *
 	 * @param int    $game_id
 	 * @param int    $wp_user_id
@@ -102,6 +102,9 @@ class Game_Member {
 		$existing = self::find( $game_id, $wp_user_id );
 		if ( $existing ) {
 			$result = Manager::update( 'game_members', [ 'role' => $role ], [ 'id' => (int) $existing->id ] );
+			if ( $result !== false ) {
+				Game_Member_Log::record( $game_id, $wp_user_id, (string) $existing->role, $role );
+			}
 			return $result !== false;
 		}
 
@@ -114,12 +117,15 @@ class Game_Member {
 				'created_at' => current_time( 'mysql' ),
 			]
 		);
+		if ( $id !== false ) {
+			Game_Member_Log::record( $game_id, $wp_user_id, '', $role );
+		}
 
 		return $id !== false;
 	}
 
 	/**
-	 * Grant `player` role if this user has no membership row in this game yet.
+	 * Grant `player` role if this user has no membership row in this game yet, recording the seat when it is added.
 	 *
 	 * @param int $game_id
 	 * @param int $wp_user_id
@@ -127,7 +133,7 @@ class Game_Member {
 	 */
 	public static function ensure_player( int $game_id, int $wp_user_id ): void {
 		global $wpdb;
-		$wpdb->query(
+		$added = $wpdb->query(
 			$wpdb->prepare(
 				'INSERT IGNORE INTO ' . Manager::table( 'game_members' ) . " (game_id, wp_user_id, role, created_at) VALUES (%d, %d, 'player', %s)",
 				$game_id,
@@ -135,6 +141,9 @@ class Game_Member {
 				current_time( 'mysql' )
 			)
 		);
+		if ( 1 === (int) $added ) {
+			Game_Member_Log::record( $game_id, $wp_user_id, '', 'player' );
+		}
 	}
 
 	/**
@@ -168,24 +177,34 @@ class Game_Member {
 	}
 
 	/**
-	 * Remove a user's membership row for one game entirely, deleting whatever role.
+	 * Remove a user's membership row for one game entirely, deleting whatever role, and record the seat removed.
 	 *
 	 * @param int $game_id
 	 * @param int $wp_user_id
 	 * @return bool
 	 */
 	public static function remove( int $game_id, int $wp_user_id ): bool {
-		$result = Manager::delete( 'game_members', [ 'game_id' => $game_id, 'wp_user_id' => $wp_user_id ] );
+		$existing = self::find( $game_id, $wp_user_id );
+		$result   = Manager::delete( 'game_members', [ 'game_id' => $game_id, 'wp_user_id' => $wp_user_id ] );
+		if ( $existing && $result ) {
+			Game_Member_Log::record( $game_id, $wp_user_id, (string) $existing->role, '' );
+		}
 		return $result !== false;
 	}
 
 	/**
-	 * Remove every membership row for a user across every game.
+	 * Remove every membership row for a user across every game, recording each seat removed.
 	 *
 	 * @param int $wp_user_id
 	 * @return void
 	 */
 	public static function remove_user_everywhere( int $wp_user_id ): void {
-		Manager::delete( 'game_members', [ 'wp_user_id' => $wp_user_id ] );
+		$seats = self::for_user( $wp_user_id );
+		if ( ! Manager::delete( 'game_members', [ 'wp_user_id' => $wp_user_id ] ) ) {
+			return;
+		}
+		foreach ( $seats as $seat ) {
+			Game_Member_Log::record( (int) $seat->game_id, $wp_user_id, (string) $seat->role, '' );
+		}
 	}
 }

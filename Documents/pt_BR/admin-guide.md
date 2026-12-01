@@ -210,6 +210,7 @@ Em **Beyond Elysium → Configuração da Crônica → Acesso à Crônica**, um 
 - A chave do accessSchema de todo o site (ligado/desligado), e se um cliente real do accessSchema foi de fato detectado nesta instalação.
 - O `asc_role_path` de cada crônica - o prefixo do caminho do accessSchema dela.
 - A filiação à crônica e o papel de cada usuário - **cinco** papéis, não quatro: **HST**, **AST**, **Condutor de Trama**, **Favores** (uma Harpia - conduz só o registro de favores, sem poderes de Narrador sobre personagens ou tramas) e **Jogador**.
+- **Mudanças de papel**: todo papel adicionado, alterado ou removido na crônica, do mais recente ao mais antigo, com a conta que fez a mudança (ou "O site" quando ninguém estava conectado). Um administrador do site tem `be_manage_games`, que alcança toda crônica sem uma linha de filiação, então um administrador não precisa de papel; é o papel que põe uma conta na lista da equipe da crônica e nos e-mails de Narrador dela.
 - A chave de notificação por crônica. O que ela suprime, e todo outro e-mail que a crônica envia ou deixa de enviar, fica registrado no [Registro de E-mails](help/email-log.md) dessa crônica, que só o HST e o AST dela podem ler.
 - **Gerenciamento de Dados** (de todo o site, não por crônica): se desinstalar o plugin também exclui os dados dele, e uma exportação JSON completa de um clique de toda tabela do plugin para um backup ou uma migração.
 

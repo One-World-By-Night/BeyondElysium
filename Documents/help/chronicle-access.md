@@ -27,6 +27,7 @@ wp-admin sidebar → Beyond Elysium → Chronicle Setup → Chronicle Access tab
     needs the Editor role on this site to use this role, unless accessSchema grants it."
   - **Remove** drops that member's chronicle-scoped access, after one confirmation.
 - **+ Add Member** - opens a form: a **Role** dropdown (the same five values), a search box ("Search by name or email…"), a live list of matching WordPress accounts each with an **Add as [role]** button, and **Cancel**.
+- **Seat changes** - under the members, the latest 50 roles added, changed or removed in this chronicle, newest first: **When**, **Who**, **Change** ("Added as AST", "AST to HST", "Removed, was HST") and **By**, the account that made the change. **The site** means nobody was signed in (an upgrade, a scheduled job or the command line); **A removed account** is one deleted since.
 
 ## Common tasks
 
@@ -69,6 +70,8 @@ wp-admin sidebar → Beyond Elysium → Chronicle Setup → Chronicle Access tab
 - **Five roles, not four: HST, AST, Narrator, Harpy (boons), and Player.** The Harpy runs the boon ledger only, with no Storyteller powers over characters or plots.
 - **A role only does what the account's WordPress role allows.** Without accessSchema, an HST, AST, or Narrator needs the Editor role on this site; the Harpy and Player roles work on any account. Chronicle Access flags a member whose account falls short.
 - **Removing a member only removes chronicle-scoped access.** Their WordPress account, and any characters they own, are untouched.
+- **Every seat change is recorded.** A role added, changed or removed here, a player added from the Players tab or by a join request, and the HST seat given to whoever creates or imports a chronicle each leave a row under **Seat changes**. Clearing a chronicle's content clears its seat changes with it.
+- **A site administrator needs no seat.** Their account reaches every chronicle without one. A seat is what puts an account on the chronicle's staff list and in its Storyteller email, so give one only to the people who run the chronicle.
 - **You rarely need to add a player by hand.** A player gets a row here automatically once a Storyteller approves their pending request to join, or you assign them an existing character - add someone here directly to make them a Storyteller, a Narrator, or your Harpy, or to add a player ahead of time.
 - **The chronicle picker skips the demo chronicle by default**, preferring the first real one, so you don't edit sample data by mistake.
 - **A player's own notification opt-out is separate from this screen.** It lives on their own WordPress Profile page, and only matters once this chronicle's own notifications toggle is on.
@@ -81,6 +84,7 @@ wp-admin sidebar → Beyond Elysium → Chronicle Setup → Chronicle Access tab
 - **I don't see this tab.** You're not signed in as a site administrator - the [Chronicle Setup](chronicle-setup.md) checklist's Storytellers row still tells you, in outline, whether one is assigned.
 - **I removed a member by mistake.** Add them back with **+ Add Member** and pick their role again - nothing else about their account changed.
 - **"This account needs the Editor role on this site to use this role..."** Give that person's WordPress account the Editor role (Users screen), or grant the role through accessSchema.
+- **Someone who doesn't run this chronicle gets its Storyteller email.** They hold an HST or AST seat here. **Seat changes** shows when it was given and by whom; **Remove** them from **Members**.
 
 ## Related
 

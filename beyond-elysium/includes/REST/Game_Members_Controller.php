@@ -4,6 +4,7 @@ namespace BeyondElysium\REST;
 
 use BeyondElysium\Models\Game;
 use BeyondElysium\Models\Game_Member;
+use BeyondElysium\Models\Game_Member_Log;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -27,6 +28,14 @@ class Game_Members_Controller extends Base_Controller {
 			[
 				'methods'             => 'POST',
 				'callback'            => [ $this, 'create_item' ],
+				'permission_callback' => $this->permission( 'be_manage_games' ),
+			],
+		] );
+
+		register_rest_route( $this->namespace, '/(?P<game_slug>[a-z0-9\-]+)/' . $this->rest_base . '/log', [
+			[
+				'methods'             => 'GET',
+				'callback'            => [ $this, 'get_log' ],
 				'permission_callback' => $this->permission( 'be_manage_games' ),
 			],
 		] );
@@ -67,6 +76,44 @@ class Game_Members_Controller extends Base_Controller {
 		);
 
 		return $this->success( $enriched );
+	}
+
+	/**
+	 * Lists a game's latest 50 seat changes, newest first: the member, the role before and after, who made the change
+	 * and when. A name is empty when its account is gone, and the maker's name is empty for a change made with nobody
+	 * signed in.
+	 *
+	 * @param \WP_REST_Request $request
+	 * @return \WP_REST_Response|\WP_Error
+	 */
+	public function get_log( $request ) {
+		$game = $this->resolve_game( $request['game_slug'] );
+		if ( is_wp_error( $game ) ) {
+			return $game;
+		}
+
+		$name = static function ( int $wp_user_id ): string {
+			$user = $wp_user_id > 0 ? get_userdata( $wp_user_id ) : false;
+			return $user ? (string) $user->display_name : '';
+		};
+
+		$rows = array_map(
+			static function ( $row ) use ( $name ) {
+				return [
+					'id'              => (int) $row->id,
+					'wp_user_id'      => (int) $row->wp_user_id,
+					'name'            => $name( (int) $row->wp_user_id ),
+					'old_role'        => (string) $row->old_role,
+					'new_role'        => (string) $row->new_role,
+					'changed_by'      => (int) $row->changed_by,
+					'changed_by_name' => $name( (int) $row->changed_by ),
+					'created_at'      => (string) $row->created_at,
+				];
+			},
+			Game_Member_Log::for_game( (int) $game->id, 50 )
+		);
+
+		return $this->success( $rows );
 	}
 
 	/**

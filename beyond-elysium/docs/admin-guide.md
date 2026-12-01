@@ -210,6 +210,7 @@ Under **Beyond Elysium → Chronicle Setup → Chronicle Access**, an admin cont
 - The site-wide accessSchema toggle (on/off), and whether a real accessSchema client is actually detected on this install.
 - Each chronicle's `asc_role_path` - its accessSchema path prefix.
 - Chronicle membership and role for every user - **five** roles, not four: **HST**, **AST**, **Narrator**, **Boons** (a Harpy - runs the boon ledger only, no Storyteller powers over characters or plots), and **Player**.
+- **Seat changes**: every role added, changed or removed in the chronicle, newest first, with the account that made the change (or "The site" when nobody was signed in). A site administrator holds `be_manage_games`, which reaches every chronicle without a membership row, so an administrator needs no seat; a seat is what puts an account on the chronicle's staff list and in its Storyteller email.
 - The per-chronicle notification toggle. What it suppresses, and every other email the chronicle sends or skips, is recorded in that chronicle's [Email Log](help/email-log.md), which only its HST and AST can read.
 - **Data Management** (site-wide, not per-chronicle): whether uninstalling the plugin also deletes its data, and a one-click full JSON export of every plugin table for a backup or a migration.
 

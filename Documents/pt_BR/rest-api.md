@@ -463,6 +463,7 @@ A contraparte iniciada pelo jogador das Transferências: nenhum Narrador na pont
 | GET | `/{game_slug}/members` | `be_manage_games` | Lista os membros e papéis desta crônica |
 | POST | `/{game_slug}/members` | `be_manage_games` | Adiciona um membro, ou muda o papel de um membro existente |
 | DELETE | `/{game_slug}/members/{wp_user_id}` | `be_manage_games` | Remove o acesso restrito à crônica de um membro |
+| GET | `/{game_slug}/members/log` | `be_manage_games` | As últimas 50 mudanças de papel, da mais recente à mais antiga: `{id, wp_user_id, name, old_role, new_role, changed_by, changed_by_name, created_at}`. `old_role` fica vazio para um papel novo e `new_role` para um removido; `changed_by` é 0 quando ninguém estava conectado; um nome fica vazio para 0 ou para uma conta que não existe mais |
 
 ## Jogadores da Crônica (para o HST e o AST da crônica)
 

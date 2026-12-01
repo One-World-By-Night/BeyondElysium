@@ -300,6 +300,58 @@ class ChronicleScopedAuthorizationTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * The backfill seats a manager without be_manage_games and records it as the site, and seats no administrator.
+	 */
+	public function test_backfill_seats_no_administrator_and_records_the_seats_it_adds(): void {
+		delete_option( 'be_game_members_backfilled' );
+
+		global $wpdb;
+		$wpdb->query( $wpdb->prepare( 'DELETE FROM ' . $wpdb->prefix . 'be_game_members WHERE game_id IN (%d,%d)', $this->game_a_id, $this->game_b_id ) );
+		$wpdb->query( $wpdb->prepare( 'DELETE FROM ' . $wpdb->prefix . 'be_game_member_log WHERE game_id IN (%d,%d)', $this->game_a_id, $this->game_b_id ) );
+
+		$administrator = self::factory()->user->create( [ 'role' => 'administrator' ] );
+		$editor        = self::factory()->user->create( [ 'role' => 'editor' ] );
+		$owner         = self::factory()->user->create( [ 'role' => 'subscriber' ] );
+		$this->assertTrue( user_can( $administrator, 'be_manage_games' ) );
+		$this->assertFalse( user_can( $editor, 'be_manage_games' ) );
+		$this->assertTrue( user_can( $editor, 'be_manage_characters' ) );
+
+		$wpdb->insert(
+			$wpdb->prefix . 'be_characters',
+			[
+				'uuid'       => wp_generate_uuid4(),
+				'name'       => 'Backfill Owner Character',
+				'stack_slug' => 'mortal',
+				'owner_type' => 'chronicle',
+				'owner_slug' => $this->game_a,
+				'wp_user_id' => $owner,
+				'status'     => 'active',
+				'created_by' => 1,
+				'created_at' => current_time( 'mysql' ),
+				'updated_at' => current_time( 'mysql' ),
+			]
+		);
+
+		wp_set_current_user( $administrator );
+		Schema::backfill_game_members();
+
+		$this->assertNull( Game_Member::find( $this->game_a_id, $administrator ), 'an administrator reaches every chronicle without a seat' );
+		$this->assertNull( Game_Member::find( $this->game_b_id, $administrator ) );
+		$this->assertSame( 'hst', Game_Member::find( $this->game_a_id, $editor )->role );
+		$this->assertSame( 'player', Game_Member::find( $this->game_a_id, $owner )->role );
+
+		$log = \BeyondElysium\Models\Game_Member_Log::for_game( $this->game_a_id, 50 );
+		$by_user = [];
+		foreach ( $log as $row ) {
+			$by_user[ (int) $row->wp_user_id ] = $row;
+		}
+		$this->assertArrayHasKey( $editor, $by_user );
+		$this->assertSame( [ '', 'hst', 0 ], [ $by_user[ $editor ]->old_role, $by_user[ $editor ]->new_role, (int) $by_user[ $editor ]->changed_by ] );
+		$this->assertArrayNotHasKey( $administrator, $by_user );
+		$this->assertArrayNotHasKey( $owner, $by_user, 'the character owners pass is not recorded' );
+	}
+
+	/**
 	 * Bootstrap: with membership required for every game-scoped capability, a player with no prior relationship to a
 	 * chronicle can still obtain a first membership row.
 	 */

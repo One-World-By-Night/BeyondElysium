@@ -452,6 +452,7 @@ class Game {
 			Manager::delete( 'game_sessions', [ 'game_id' => $game_id ] ),
 			Manager::delete( 'connections', [ 'game_id' => $game_id ] ),
 			Manager::delete( 'game_members', [ 'game_id' => $game_id ] ),
+			Manager::delete( 'game_member_log', [ 'game_id' => $game_id ] ),
 			Manager::delete( 'join_requests', [ 'game_id' => $game_id ] ),
 			$wpdb->query( $wpdb->prepare(
 				"DELETE FROM {$link_character_table} WHERE link_id IN ( SELECT id FROM {$link_table} WHERE game_id = %d )",

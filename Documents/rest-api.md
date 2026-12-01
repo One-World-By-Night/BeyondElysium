@@ -463,6 +463,7 @@ The player-initiated counterpart to Transfers: no Storyteller on the sending end
 | GET | `/{game_slug}/members` | `be_manage_games` | List this chronicle's members and roles |
 | POST | `/{game_slug}/members` | `be_manage_games` | Add a member, or change an existing member's role |
 | DELETE | `/{game_slug}/members/{wp_user_id}` | `be_manage_games` | Remove a member's chronicle-scoped access |
+| GET | `/{game_slug}/members/log` | `be_manage_games` | The latest 50 seat changes, newest first: `{id, wp_user_id, name, old_role, new_role, changed_by, changed_by_name, created_at}`. `old_role` is empty for a new seat and `new_role` for a removed one; `changed_by` is 0 when nobody was signed in; a name is empty for 0 or an account that is gone |
 
 ## Chronicle Players (for the chronicle's HST and AST)
 

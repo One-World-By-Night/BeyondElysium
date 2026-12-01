@@ -8,27 +8,24 @@ import type {
 	AuthorizationSettings,
 	Game,
 	GameMember,
+	GameMemberLogEntry,
 	GameMemberRole,
 } from '../../types';
 import type { DataManagementSettings } from '../../api/client';
 import type { WpUserSummary } from '../../types/character';
 import { errorMessage } from '../../lib/errorMessage';
 import { preselectedChronicle, writeGameToUrl } from '../../lib/pluginPages';
+import {
+	ROLE_LABEL,
+	seatChangeText,
+	seatChangedBy,
+	seatMemberName,
+} from '../../lib/seatChanges';
+import { formatStoredTime } from '../../lib/storedTime';
 import HelpButton from '../shared/HelpButton';
 import './Admin.css';
 
 const ROLES: GameMemberRole[] = [ 'hst', 'ast', 'narrator', 'boons', 'player' ];
-
-/**
- * Each role as the page names it.
- */
-const ROLE_LABEL: Record< GameMemberRole, string > = {
-	hst: __( 'HST', 'beyond-elysium' ),
-	ast: __( 'AST', 'beyond-elysium' ),
-	narrator: __( 'Narrator', 'beyond-elysium' ),
-	boons: __( 'Harpy (boons)', 'beyond-elysium' ),
-	player: __( 'Player', 'beyond-elysium' ),
-};
 const SEARCH_DEBOUNCE_MS = 300;
 
 /**
@@ -38,6 +35,7 @@ export function AdminChronicleAccess() {
 	const [ games, setGames ] = useState< Game[] >( [] );
 	const [ selectedSlug, setSelectedSlug ] = useState< string >( '' );
 	const [ members, setMembers ] = useState< GameMember[] >( [] );
+	const [ seatLog, setSeatLog ] = useState< GameMemberLogEntry[] >( [] );
 	const [ loadingMembers, setLoadingMembers ] = useState( false );
 	const [ error, setError ] = useState< string | null >( null );
 
@@ -86,13 +84,17 @@ export function AdminChronicleAccess() {
 	}
 
 	/**
-	 * Fetches the membership list for one chronicle.
+	 * Fetches the membership list and the seat changes for one chronicle.
 	 */
 	function loadMembers( gameSlug: string ) {
 		if ( ! gameSlug ) {
 			return;
 		}
 		setLoadingMembers( true );
+		api.gameMembers( gameSlug )
+			.log()
+			.then( setSeatLog )
+			.catch( () => setSeatLog( [] ) );
 		api.gameMembers( gameSlug )
 			.list()
 			.then( ( result ) => {
@@ -612,6 +614,72 @@ export function AdminChronicleAccess() {
 					onError={ ( message ) => setError( message ) }
 					gameSlug={ selectedSlug }
 				/>
+			) }
+
+			<h2>{ __( 'Seat changes', 'beyond-elysium' ) }</h2>
+			<p className="description">
+				{ __(
+					'Every role added, changed or removed in this chronicle, newest first, with who made the change. "The site" means nobody was signed in: an upgrade, a scheduled job or the command line.',
+					'beyond-elysium'
+				) }
+			</p>
+			{ seatLog.length === 0 ? (
+				<p>
+					{ __( 'No seat changes recorded yet.', 'beyond-elysium' ) }
+				</p>
+			) : (
+				<div className="be-table-box">
+					<table className="be-admin__table be-responsive-table be-seat-log">
+						<thead>
+							<tr>
+								<th>{ __( 'When', 'beyond-elysium' ) }</th>
+								<th>{ __( 'Who', 'beyond-elysium' ) }</th>
+								<th>{ __( 'Change', 'beyond-elysium' ) }</th>
+								<th>{ __( 'By', 'beyond-elysium' ) }</th>
+							</tr>
+						</thead>
+						<tbody>
+							{ seatLog.map( ( entry ) => (
+								<tr key={ entry.id }>
+									<td
+										data-label={ __(
+											'When',
+											'beyond-elysium'
+										) }
+									>
+										{ formatStoredTime( entry.created_at, {
+											time: true,
+										} ) }
+									</td>
+									<td
+										data-label={ __(
+											'Who',
+											'beyond-elysium'
+										) }
+									>
+										{ seatMemberName( entry ) }
+									</td>
+									<td
+										data-label={ __(
+											'Change',
+											'beyond-elysium'
+										) }
+									>
+										{ seatChangeText( entry ) }
+									</td>
+									<td
+										data-label={ __(
+											'By',
+											'beyond-elysium'
+										) }
+									>
+										{ seatChangedBy( entry ) }
+									</td>
+								</tr>
+							) ) }
+						</tbody>
+					</table>
+				</div>
 			) }
 		</div>
 	);

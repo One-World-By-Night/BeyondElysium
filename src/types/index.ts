@@ -446,6 +446,35 @@ export interface ChronicleJoinRequest {
 	note: string | null;
 }
 
+/**
+ * One seat change in a chronicle: a role added, changed or removed, who made it and when.
+ */
+export interface GameMemberLogEntry {
+	id: number;
+	wp_user_id: number;
+	/**
+	 * The member's display name, empty when the account is gone.
+	 */
+	name: string;
+	/**
+	 * The role before, empty for a new seat.
+	 */
+	old_role: string;
+	/**
+	 * The role after, empty for a removed seat.
+	 */
+	new_role: string;
+	/**
+	 * Who made the change, 0 when nobody was signed in.
+	 */
+	changed_by: number;
+	/**
+	 * Their display name, empty for 0 or an account that is gone.
+	 */
+	changed_by_name: string;
+	created_at: string;
+}
+
 export interface GameMember {
 	id: number;
 	game_id: number;

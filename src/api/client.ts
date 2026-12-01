@@ -30,6 +30,7 @@ import type {
 	CreateTemplateRequest,
 	UpdateTemplateRequest,
 	GameMember,
+	GameMemberLogEntry,
 	GameMemberRole,
 	ChroniclePlayerList,
 	ChroniclePlayerResult,
@@ -1444,6 +1445,12 @@ export const gameMembers = ( gameSlug: string ) => ( {
 			path: `${ BASE }/${ gameSlug }/members/${ wpUserId }`,
 			method: 'DELETE',
 		} ),
+
+	/**
+	 * Fetches this chronicle's latest 50 seat changes, newest first.
+	 */
+	log: (): Promise< GameMemberLogEntry[] > =>
+		apiFetch( { path: `${ BASE }/${ gameSlug }/members/log` } ),
 } );
 
 /**
