@@ -6,6 +6,7 @@ use BeyondElysium\Core\Authorization;
 use BeyondElysium\Models\Character;
 use BeyondElysium\Models\Game;
 use BeyondElysium\Services\Change_Engine;
+use BeyondElysium\Services\Play_State;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -23,6 +24,14 @@ class Temporary_State_Controller extends Base_Controller {
 	const WOUND_TYPES = [ 'bashing', 'lethal', 'aggravated' ];
 
 	public function register_routes(): void {
+		register_rest_route( $this->namespace, '/(?P<game_slug>[a-z0-9\-]+)/characters/(?P<id>\d+)/play', [
+			[
+				'methods'             => 'GET',
+				'callback'            => [ $this, 'play_state' ],
+				'permission_callback' => $this->permission( 'be_view_characters' ),
+			],
+		] );
+
 		register_rest_route( $this->namespace, '/(?P<game_slug>[a-z0-9\-]+)/characters/(?P<id>\d+)/temporary/pool', [
 			[
 				'methods'             => 'POST',
@@ -75,6 +84,22 @@ class Temporary_State_Controller extends Base_Controller {
 				'permission_callback' => $this->permission( 'be_view_characters' ),
 			],
 		] );
+	}
+
+	/**
+	 * What the character can do at the table: its pools, the Traits and Abilities it can spend tonight, its wounds,
+	 * its losses, its XP and its waiting changes.
+	 *
+	 * @param \WP_REST_Request $request
+	 * @return \WP_REST_Response|\WP_Error
+	 */
+	public function play_state( $request ) {
+		$character = $this->resolve_character( $request );
+		if ( is_wp_error( $character ) ) {
+			return $character;
+		}
+
+		return $this->success( Play_State::for_character( $character ) );
 	}
 
 	/**

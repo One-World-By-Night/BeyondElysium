@@ -1,0 +1,23 @@
+{
+	"groups": [
+		{
+			"block_slug": "vampire-abilities",
+			"title": "Abilities",
+			"kind": "ability",
+			"rows": [
+				{ "name": "Brawl", "held": 3, "spent": 2, "left": 1 },
+				{ "name": "Occult", "held": 2, "spent": 0, "left": 2 },
+				{ "name": "Dodge", "held": 1, "spent": 0, "left": 1 }
+			]
+		},
+		{
+			"block_slug": "met-physical-traits",
+			"title": "Physical Traits",
+			"kind": "trait",
+			"rows": [
+				{ "name": "Agile", "held": 1, "spent": 0, "left": 1 },
+				{ "name": "Athletic", "held": 2, "spent": 2, "left": 0 }
+			]
+		}
+	]
+}

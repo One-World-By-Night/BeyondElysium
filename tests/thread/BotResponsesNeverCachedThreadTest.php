@@ -27,6 +27,7 @@ class BotResponsesNeverCachedThreadTest extends WP_UnitTestCase {
 	private int $connection_id;
 	private string $secret;
 	private int $player;
+	private int $character_id;
 
 	public function setUp(): void {
 		parent::setUp();
@@ -38,12 +39,12 @@ class BotResponsesNeverCachedThreadTest extends WP_UnitTestCase {
 
 		$this->player = self::factory()->user->create( [ 'role' => 'subscriber' ] );
 		Game_Member::set_role( $this->game_id, $this->player, 'player' );
-		$character_id = (int) Character::create( [
+		$this->character_id = (int) Character::create( [
 			'name' => 'Cached Nowhere', 'stack_slug' => 'vampire', 'owner_type' => 'chronicle', 'owner_slug' => $this->slug,
 			'wp_user_id' => $this->player,
 		] );
 		$link = Discord_Link::start_or_renew( $this->game_id, '77', 'player-discord' );
-		Discord_Link::confirm( Discord_Link::find( $link['link_id'] ), $this->player, [ $character_id ], true );
+		Discord_Link::confirm( Discord_Link::find( $link['link_id'] ), $this->player, [ $this->character_id ], true );
 	}
 
 	/**
@@ -88,6 +89,13 @@ class BotResponsesNeverCachedThreadTest extends WP_UnitTestCase {
 
 	public function test_a_user_call_is_never_cached(): void {
 		$response = $this->signed( 'GET', "/be/v1/{$this->slug}/my/characters", '77' );
+
+		$this->assertSame( 200, $response->get_status() );
+		$this->assertNeverCached( $response );
+	}
+
+	public function test_a_play_state_is_never_cached(): void {
+		$response = $this->signed( 'GET', "/be/v1/{$this->slug}/characters/{$this->character_id}/play", '77' );
 
 		$this->assertSame( 200, $response->get_status() );
 		$this->assertNeverCached( $response );

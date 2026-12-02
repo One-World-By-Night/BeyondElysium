@@ -198,6 +198,66 @@ class BotActAsThreadTest extends WP_UnitTestCase {
 		$this->assertCount( 0, $cleared->get_data()['lost_traits'] );
 	}
 
+	public function test_a_linked_player_can_read_their_own_play_state_through_the_bot(): void {
+		Character::update_sheet_data( $this->character_id, [
+			'vampire-resources' => [ 'Blood' => [ 'permanent' => 10, 'temporary' => 4 ] ],
+			'vampire-abilities' => [ [ 'name' => 'Brawl', 'count' => 3 ] ],
+		] );
+
+		$response = $this->signed( 'GET', "/be/v1/{$this->slug}/characters/{$this->character_id}/play", '77' );
+
+		$this->assertSame( 200, $response->get_status() );
+		$this->assertSame( 'Blood', $response->get_data()['pools'][0]['name'] );
+		$this->assertSame( 4, $response->get_data()['pools'][0]['temporary'] );
+		$this->assertSame( 'Brawl', $response->get_data()['spend'][0]['rows'][0]['name'] );
+	}
+
+	public function test_another_players_play_state_is_refused_through_the_bot(): void {
+		$other = self::factory()->user->create( [ 'role' => 'subscriber' ] );
+		Game_Member::set_role( $this->game_id, $other, 'player' );
+		$link = Discord_Link::start_or_renew( $this->game_id, '55', 'other-discord' );
+		Discord_Link::confirm( Discord_Link::find( $link['link_id'] ), $other, [], true );
+
+		$response = $this->signed( 'GET', "/be/v1/{$this->slug}/characters/{$this->character_id}/play", '55' );
+
+		$this->assertSame( 403, $response->get_status() );
+	}
+
+	public function test_a_linked_player_can_put_back_a_night_loss_through_the_bot(): void {
+		Character::update_sheet_data( $this->character_id, [ 'vampire-abilities' => [ [ 'name' => 'Brawl', 'count' => 3 ] ] ] );
+		$this->signed(
+			'POST',
+			"/be/v1/{$this->slug}/characters/{$this->character_id}/night-losses",
+			'77',
+			[ 'kind' => 'trait', 'block_slug' => 'vampire-abilities', 'name' => 'Brawl' ]
+		);
+
+		$undone = $this->signed(
+			'POST',
+			"/be/v1/{$this->slug}/characters/{$this->character_id}/night-losses/undo",
+			'77',
+			[ 'kind' => 'trait', 'block_slug' => 'vampire-abilities', 'name' => 'Brawl' ]
+		);
+
+		$this->assertSame( 200, $undone->get_status() );
+		$this->assertCount( 0, $undone->get_data()['lost_traits'] );
+	}
+
+	public function test_a_linked_player_can_spend_a_permanent_point_through_the_bot(): void {
+		Character::update_sheet_data( $this->character_id, [ 'vampire-resources' => [ 'Willpower' => [ 'permanent' => 5, 'temporary' => 5 ] ] ] );
+
+		$response = $this->signed(
+			'POST',
+			"/be/v1/{$this->slug}/characters/{$this->character_id}/permanent/pool",
+			'77',
+			[ 'block_slug' => 'vampire-resources', 'pool_name' => 'Willpower', 'reason' => 'Burned a point of Willpower' ]
+		);
+
+		$this->assertSame( 200, $response->get_status() );
+		$this->assertTrue( $response->get_data()['applied'] );
+		$this->assertSame( 4, $response->get_data()['permanent'] );
+	}
+
 	public function test_a_linked_storyteller_can_open_and_close_a_session_through_the_bot(): void {
 		$create = $this->signed( 'POST', "/be/v1/{$this->slug}/sessions", '88', [ 'game_date' => '2026-10-15' ] );
 		$this->assertSame( 201, $create->get_status() );

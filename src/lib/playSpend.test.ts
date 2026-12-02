@@ -5,7 +5,9 @@ import {
 	spendKey,
 	withPending,
 } from './playSpend';
-import type { HeldTrait } from './heldTraits';
+import { heldTraits, type HeldTrait } from './heldTraits';
+import input from '../../tests/fixtures/play-spend-input.json';
+import expected from '../../tests/fixtures/play-spend-expected.json';
 
 const held = (
 	blockSlug: string,
@@ -237,5 +239,29 @@ describe( 'spending a point', () => {
 			withPending( groups, { [ spendKey( row ) ]: 9 } )[ 0 ].rows[ 0 ]
 		).toMatchObject( { spent: 3, left: 0 } );
 		expect( withPending( groups, {} ) ).toEqual( groups );
+	} );
+} );
+
+describe( 'the shared fixture', () => {
+	it( 'gives the groups the server computes for the same sheet', () => {
+		const groups = spendGroups(
+			heldTraits( input.sections, input.sheet_data ),
+			input.blocks,
+			nightLossEntries( input.sheet_data )
+		);
+
+		expect(
+			groups.map( ( group ) => ( {
+				block_slug: group.blockSlug,
+				title: group.title,
+				kind: group.kind,
+				rows: group.rows.map( ( row ) => ( {
+					name: row.name,
+					held: row.total,
+					spent: row.spent,
+					left: row.left,
+				} ) ),
+			} ) )
+		).toEqual( expected.groups );
 	} );
 } );

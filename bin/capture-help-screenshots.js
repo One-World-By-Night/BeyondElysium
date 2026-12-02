@@ -6,7 +6,7 @@
  * Usage: node bin/capture-help-screenshots.js [--lang en|pt_BR] [--only key,key] [--out dir]
  *
  * Environment: BE_SITE (default http://localhost:8910), BE_WP_PATH (the WordPress folder, default
- * ~/owbn/_localwp), BE_WP_CLI (default wp), BE_PASSWORD_ADMIN and BE_PASSWORD_PLAYER.
+ * ~/owbn/_sandboxes/_localwp), BE_WP_CLI (default wp), BE_PASSWORD_ADMIN and BE_PASSWORD_PLAYER.
  */
 const fs = require( 'fs' );
 const os = require( 'os' );

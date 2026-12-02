@@ -714,7 +714,7 @@ class Sheet_Document {
 	 * Whether the site's own locale is Portuguese (Brazil), the server-side twin of `src/lib/localizeName.ts`'s
 	 * `isPortugueseLocale()`.
 	 */
-	private static function use_portuguese(): bool {
+	public static function use_portuguese(): bool {
 		return get_locale() === 'pt_BR';
 	}
 

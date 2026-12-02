@@ -1,0 +1,37 @@
+{
+	"stack": "vampire",
+	"sections": [
+		{ "blockSlug": "vampire-abilities", "title": "Abilities", "sectionType": "trait_list" },
+		{ "blockSlug": "met-physical-traits", "title": "Physical Traits", "sectionType": "trait_list" },
+		{ "blockSlug": "met-physical-traits-neg", "title": "Physical Negative Traits", "sectionType": "trait_list" }
+	],
+	"blocks": {
+		"vampire-abilities": { "definition": { "play_spend": "ability" } },
+		"met-physical-traits": { "definition": { "play_spend": "trait" } },
+		"met-physical-traits-neg": { "definition": { "negative": true } }
+	},
+	"sheet_data": {
+		"vampire-abilities": [
+			{ "name": "Brawl", "count": 3 },
+			{ "name": "Occult", "count": "2" },
+			{ "name": "Dodge" },
+			{ "name": "Subterfuge", "count": 0 }
+		],
+		"met-physical-traits": [
+			{ "name": "Agile", "count": 1 },
+			{ "name": "Athletic", "count": 2 }
+		],
+		"met-physical-traits-neg": [
+			{ "name": "Clumsy", "count": 1 }
+		],
+		"_night_losses": {
+			"lost_traits": [
+				{ "block_slug": "met-physical-traits", "name": "Athletic" },
+				{ "block_slug": "met-physical-traits", "name": "athletic" }
+			],
+			"expended_abilities": [
+				{ "block_slug": "vampire-abilities", "name": "Brawl", "levels": 2 }
+			]
+		}
+	}
+}
