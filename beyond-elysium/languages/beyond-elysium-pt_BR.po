@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Beyond Elysium 0.99.28\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/beyond-elysium\n"
-"POT-Creation-Date: 2026-12-01T15:20:32+00:00\n"
+"POT-Creation-Date: 2026-12-07T16:38:41+00:00\n"
 "PO-Revision-Date: 2026-09-14T00:00:00+00:00\n"
 "Last-Translator: Beyond Elysium <noreply@owbn.net>\n"
 "Language-Team: Portuguese (Brazil)\n"
@@ -41,7 +41,7 @@ msgid "Dashboard"
 msgstr "Painel"
 
 #: includes/Core/Admin_Menu.php:45 includes/Core/Admin_Menu.php:46
-#: includes/Services/Setup_Status.php:323 build/76.js:1 build/122.js:12
+#: includes/Services/Setup_Status.php:324 build/76.js:1 build/122.js:12
 #: build/162.js:1 build/162.js:22 build/331.js:12 build/442.js:1
 #: build/450.js:36 build/450.js:57 build/507.js:8 build/520.js:49
 #: build/520.js:179 build/520.js:188 build/545.js:48 build/545.js:55
@@ -92,7 +92,7 @@ msgstr "Configuração do Sistema"
 msgid "Docs"
 msgstr "Documentação"
 
-#: includes/Core/Bot_Auth.php:297 includes/REST/Bot_Controller.php:247
+#: includes/Core/Bot_Auth.php:300 includes/REST/Bot_Controller.php:247
 #: includes/REST/Bot_Controller.php:273 includes/REST/Bot_Controller.php:304
 #: includes/REST/Bot_Controller.php:341 includes/REST/Bot_Controller.php:356
 #: includes/REST/Bot_Controller.php:382 includes/REST/Bot_Controller.php:401
@@ -100,15 +100,15 @@ msgstr "Documentação"
 msgid "This call could not be verified."
 msgstr "Esta chamada não pôde ser verificada."
 
-#: includes/Core/Bot_Auth.php:298
+#: includes/Core/Bot_Auth.php:301
 msgid "This route is not open to a bot."
 msgstr "Esta rota não está aberta para um bot."
 
-#: includes/Core/Bot_Auth.php:299
+#: includes/Core/Bot_Auth.php:302
 msgid "This connection belongs to a different chronicle."
 msgstr "Esta conexão pertence a outra crônica."
 
-#: includes/Core/Bot_Auth.php:300
+#: includes/Core/Bot_Auth.php:303
 msgid "That Discord account is not linked and approved in this chronicle."
 msgstr "Essa conta do Discord não está vinculada e aprovada nesta crônica."
 
@@ -706,7 +706,7 @@ msgstr "Uma Esfera nunca supera a Arete"
 
 #: includes/Database/catalog-label-strings.php:15
 #: includes/Database/report-strings.php:38
-#: includes/Services/Setup_Status.php:525 build/520.js:141
+#: includes/Services/Setup_Status.php:559 build/520.js:141
 msgid "Abilities"
 msgstr "Habilidades"
 
@@ -747,7 +747,7 @@ msgid "Attributes"
 msgstr "Atributos"
 
 #: includes/Database/catalog-label-strings.php:25
-#: includes/Services/Setup_Status.php:526
+#: includes/Services/Setup_Status.php:560
 msgid "Backgrounds"
 msgstr "Antecedentes"
 
@@ -2386,13 +2386,13 @@ msgstr "A assistência de IA falhou."
 #: includes/REST/Apr_Controller.php:230 includes/REST/Apr_Controller.php:366
 #: includes/REST/Apr_Controller.php:415
 #: includes/REST/Attachments_Controller.php:300
-#: includes/REST/Changes_Controller.php:1667
-#: includes/REST/Characters_Controller.php:263
-#: includes/REST/Characters_Controller.php:301
-#: includes/REST/Characters_Controller.php:419
-#: includes/REST/Characters_Controller.php:479
-#: includes/REST/Characters_Controller.php:858
-#: includes/REST/Characters_Controller.php:1004
+#: includes/REST/Changes_Controller.php:1682
+#: includes/REST/Characters_Controller.php:264
+#: includes/REST/Characters_Controller.php:302
+#: includes/REST/Characters_Controller.php:420
+#: includes/REST/Characters_Controller.php:480
+#: includes/REST/Characters_Controller.php:876
+#: includes/REST/Characters_Controller.php:1046
 #: includes/REST/Character_Order_Controller.php:47
 #: includes/REST/Character_Order_Controller.php:72
 #: includes/REST/Creation_Tally_Controller.php:96
@@ -2412,8 +2412,8 @@ msgstr "A assistência de IA falhou."
 #: includes/REST/Sheet_Document_Controller.php:42
 #: includes/REST/Sheet_Style_Controller.php:210
 #: includes/REST/Snapshots_Controller.php:162
-#: includes/REST/Temporary_State_Controller.php:352
-#: includes/REST/Transfers_Controller.php:153
+#: includes/REST/Temporary_State_Controller.php:377
+#: includes/REST/Transfers_Controller.php:160
 msgid "Character not found in this game."
 msgstr "Personagem não encontrado neste jogo."
 
@@ -2428,8 +2428,8 @@ msgstr "Personagem não encontrado neste jogo."
 #: includes/REST/Catalog_Controller.php:373
 #: includes/REST/Catalog_Corrections_Controller.php:161
 #: includes/REST/Catalog_Variants_Controller.php:133
-#: includes/REST/Changes_Controller.php:1563
-#: includes/REST/Characters_Controller.php:1020
+#: includes/REST/Changes_Controller.php:1578
+#: includes/REST/Characters_Controller.php:1062
 #: includes/REST/Character_Drafts_Controller.php:156
 #: includes/REST/Character_Order_Controller.php:137
 #: includes/REST/Chronicle_Players_Controller.php:481
@@ -2446,17 +2446,17 @@ msgstr "Personagem não encontrado neste jogo."
 #: includes/REST/Factions_Controller.php:837
 #: includes/REST/Games_Controller.php:293
 #: includes/REST/Games_Controller.php:384
-#: includes/REST/Games_Controller.php:479
-#: includes/REST/Games_Controller.php:504
-#: includes/REST/Games_Controller.php:524
-#: includes/REST/Games_Controller.php:549
-#: includes/REST/Games_Controller.php:648
-#: includes/REST/Games_Controller.php:665
-#: includes/REST/Games_Controller.php:679
+#: includes/REST/Games_Controller.php:482
+#: includes/REST/Games_Controller.php:507
+#: includes/REST/Games_Controller.php:527
+#: includes/REST/Games_Controller.php:552
+#: includes/REST/Games_Controller.php:651
+#: includes/REST/Games_Controller.php:668
+#: includes/REST/Games_Controller.php:682
 #: includes/REST/Game_Members_Controller.php:173
 #: includes/REST/Game_Stats_Controller.php:147
 #: includes/REST/Home_Controller.php:46 includes/REST/Home_Controller.php:62
-#: includes/REST/Import_Controller.php:2140
+#: includes/REST/Import_Controller.php:2161
 #: includes/REST/Join_Requests_Controller.php:99
 #: includes/REST/Join_Requests_Controller.php:142
 #: includes/REST/Join_Requests_Controller.php:160
@@ -2481,10 +2481,10 @@ msgstr "Personagem não encontrado neste jogo."
 #: includes/REST/Snapshots_Controller.php:143
 #: includes/REST/Staff_Grants_Controller.php:175
 #: includes/REST/Staff_Queue_Controller.php:91
-#: includes/REST/Submissions_Controller.php:790
+#: includes/REST/Submissions_Controller.php:824
 #: includes/REST/Templates_Controller.php:438
-#: includes/REST/Temporary_State_Controller.php:347
-#: includes/REST/Transfers_Controller.php:1224
+#: includes/REST/Temporary_State_Controller.php:372
+#: includes/REST/Transfers_Controller.php:1261
 #: includes/REST/World_Objects_Controller.php:994
 msgid "Game not found."
 msgstr "Jogo não encontrado."
@@ -2518,8 +2518,8 @@ msgid "Session not found in this game."
 msgstr "Sessão não encontrada neste jogo."
 
 #: includes/REST/Ai_Assist_Controller.php:679
-#: includes/REST/Games_Controller.php:473
-#: includes/REST/Games_Controller.php:643
+#: includes/REST/Games_Controller.php:476
+#: includes/REST/Games_Controller.php:646
 msgid "Failed to update game."
 msgstr "Falha ao atualizar jogo."
 
@@ -2846,7 +2846,15 @@ msgstr ""
 "Este personagem voltou para casa. Ele não pode ser jogado aqui até que "
 "visite novamente."
 
-#: includes/REST/Base_Controller.php:85
+#: includes/REST/Base_Controller.php:88
+msgid ""
+"This visiting character is read-only here until its home chronicle keeps it "
+"current again. Make changes at home."
+msgstr ""
+"Este personagem visitante é somente leitura aqui até a crônica de origem "
+"voltar a mantê-lo atualizado. Faça as mudanças na origem."
+
+#: includes/REST/Base_Controller.php:102
 msgid ""
 "The book is read-only. Make this change for a chronicle, from that "
 "chronicle's Chronicle Setup."
@@ -2940,10 +2948,10 @@ msgstr "Já existe um item com esse nome."
 
 #: includes/REST/Catalog_Controller.php:286
 #: includes/REST/Catalog_Corrections_Controller.php:115
-#: includes/Services/Change_Engine.php:1953
-#: includes/Services/Change_Engine.php:2054
-#: includes/Services/Change_Engine.php:2069
-#: includes/Services/Change_Engine.php:2366
+#: includes/Services/Change_Engine.php:1959
+#: includes/Services/Change_Engine.php:2060
+#: includes/Services/Change_Engine.php:2075
+#: includes/Services/Change_Engine.php:2372
 msgid "The change could not be saved."
 msgstr "Não foi possível salvar a alteração."
 
@@ -3060,30 +3068,30 @@ msgstr ""
 "Você não tem permissão para ver o histórico de alterações deste personagem."
 
 #: includes/REST/Changes_Controller.php:228
-#: includes/REST/Changes_Controller.php:302
+#: includes/REST/Changes_Controller.php:307
 msgid "You do not have permission to submit changes for this character."
 msgstr "Você não tem permissão para enviar alterações para este personagem."
 
-#: includes/REST/Changes_Controller.php:254
+#: includes/REST/Changes_Controller.php:259
 #: includes/Services/Change_Engine.php:331
 msgid "Part of a change that removes, lowers or renames something."
 msgstr "Parte de uma mudança que remove, reduz ou renomeia algo."
 
-#: includes/REST/Changes_Controller.php:264
+#: includes/REST/Changes_Controller.php:269
 msgid "Failed to submit change."
 msgstr "Falha ao enviar a alteração."
 
-#: includes/REST/Changes_Controller.php:314
-#: includes/REST/Changes_Controller.php:1477
+#: includes/REST/Changes_Controller.php:324
+#: includes/REST/Changes_Controller.php:1492
 msgid "Missing required field: changes."
 msgstr "Campo obrigatório ausente: changes."
 
-#: includes/REST/Changes_Controller.php:339
+#: includes/REST/Changes_Controller.php:349
 msgid "Failed to submit the change set. Nothing was changed."
 msgstr "Falha ao enviar o conjunto de mudanças. Nada foi alterado."
 
 #. translators: 1: XP the proposed changes cost, 2: XP free to spend, 3: XP held for changes still waiting
-#: includes/REST/Changes_Controller.php:392
+#: includes/REST/Changes_Controller.php:402
 #, php-format
 msgid ""
 "This costs %1$d XP; %2$d is free to spend (%3$d is held for changes still "
@@ -3099,7 +3107,7 @@ msgstr[1] ""
 "alterações ainda aguardando: %3$d)."
 
 #. translators: 1: XP the proposed changes cost, 2: XP free to spend
-#: includes/REST/Changes_Controller.php:405
+#: includes/REST/Changes_Controller.php:415
 #, php-format
 msgid "This costs %1$d XP; %2$d is free to spend."
 msgid_plural "These cost %1$d XP; %2$d is free to spend."
@@ -3107,60 +3115,60 @@ msgstr[0] "Isto custa %1$d XP; livres para gastar: %2$d."
 msgstr[1] "Juntas, elas custam %1$d XP; livres para gastar: %2$d."
 
 #. translators: 1: XP the change costs, 2: the character's name, 3: XP the character has unspent
-#: includes/REST/Changes_Controller.php:433
+#: includes/REST/Changes_Controller.php:443
 #, php-format
 msgid "This costs %1$d XP; %2$s has %3$d unspent."
 msgstr "Isto custa %1$d XP; %2$s tem %3$d sem gastar."
 
-#: includes/REST/Changes_Controller.php:456
+#: includes/REST/Changes_Controller.php:466
 msgid "Missing required field: change_type."
 msgstr "Campo obrigatório ausente: change_type."
 
-#: includes/REST/Changes_Controller.php:459
+#: includes/REST/Changes_Controller.php:469
 msgid "Missing required field: category."
 msgstr "Campo obrigatório ausente: category."
 
-#: includes/REST/Changes_Controller.php:462
+#: includes/REST/Changes_Controller.php:472
 msgid "Missing required field: change_data."
 msgstr "Campo obrigatório ausente: change_data."
 
-#: includes/REST/Changes_Controller.php:540
+#: includes/REST/Changes_Controller.php:550
 msgid "This is with a Coordinator. Ask your Storyteller."
 msgstr "Isto está com um Coordenador. Fale com o seu Narrador."
 
-#: includes/REST/Changes_Controller.php:580
+#: includes/REST/Changes_Controller.php:590
 msgid "Part of this is with a Coordinator. Ask your Storyteller."
 msgstr "Parte disto está com um Coordenador. Fale com o seu Narrador."
 
-#: includes/REST/Changes_Controller.php:658
-#: includes/Services/Change_Engine.php:2193 build/431.js:29 build/520.js:36
+#: includes/REST/Changes_Controller.php:668
+#: includes/Services/Change_Engine.php:2199 build/431.js:29 build/520.js:36
 msgid "The change could not be undone."
 msgstr "Não foi possível desfazer a alteração."
 
-#: includes/REST/Changes_Controller.php:702
+#: includes/REST/Changes_Controller.php:712
 msgid "You do not have permission to withdraw changes for this character."
 msgstr "Você não tem permissão para retirar alterações deste personagem."
 
-#: includes/REST/Changes_Controller.php:735
+#: includes/REST/Changes_Controller.php:745
 msgid "That change is no longer waiting."
 msgstr "Essa alteração não está mais aguardando."
 
-#: includes/REST/Changes_Controller.php:752
+#: includes/REST/Changes_Controller.php:762
 msgid "status must be \"approved\" or \"rejected\"."
 msgstr "status deve ser \"approved\" ou \"rejected\"."
 
-#: includes/REST/Changes_Controller.php:762
-#: includes/REST/Changes_Controller.php:817
+#: includes/REST/Changes_Controller.php:772
+#: includes/REST/Changes_Controller.php:832
 #: includes/Services/Change_Edit.php:268
 msgid "This change has already been reviewed."
 msgstr "Esta alteração já foi revisada."
 
-#: includes/REST/Changes_Controller.php:826
+#: includes/REST/Changes_Controller.php:841
 #: includes/Services/Change_Edit.php:389
 msgid "Failed to update change status."
 msgstr "Falha ao atualizar o status da alteração."
 
-#: includes/REST/Changes_Controller.php:889
+#: includes/REST/Changes_Controller.php:904
 msgid ""
 "This was sent to a Coordinator as it is. Approve it or reject it, or ask the "
 "player to submit it again."
@@ -3168,31 +3176,31 @@ msgstr ""
 "Isto foi enviado a um Coordenador como está. Aprove ou rejeite, ou peça ao "
 "jogador que envie de novo."
 
-#: includes/REST/Changes_Controller.php:894
+#: includes/REST/Changes_Controller.php:909
 msgid "Missing required field: review_token."
 msgstr "Campo obrigatório ausente: review_token."
 
-#: includes/REST/Changes_Controller.php:899
+#: includes/REST/Changes_Controller.php:914
 msgid "fields must be an object."
 msgstr "fields deve ser um objeto."
 
-#: includes/REST/Changes_Controller.php:906
+#: includes/REST/Changes_Controller.php:921
 msgid "catalog must be an object or null."
 msgstr "catalog deve ser um objeto ou nulo."
 
-#: includes/REST/Changes_Controller.php:909
+#: includes/REST/Changes_Controller.php:924
 msgid "Only someone who can edit this chronicle's catalog can add to it."
 msgstr "Só quem pode editar o catálogo desta crônica pode adicionar a ele."
 
-#: includes/REST/Changes_Controller.php:934
-#: includes/REST/Changes_Controller.php:1649
+#: includes/REST/Changes_Controller.php:949
+#: includes/REST/Changes_Controller.php:1664
 #: includes/Services/Change_Edit.php:277
-#: includes/Services/Change_Engine.php:2094
-#: includes/Services/Change_Engine.php:2135
+#: includes/Services/Change_Engine.php:2100
+#: includes/Services/Change_Engine.php:2141
 msgid "Change not found."
 msgstr "Alteração não encontrada."
 
-#: includes/REST/Changes_Controller.php:1155
+#: includes/REST/Changes_Controller.php:1170
 msgid ""
 "Approving this adds an entry to the chronicle's catalog, which needs item "
 "and location rights. You can still reject it."
@@ -3200,7 +3208,7 @@ msgstr ""
 "Aprovar isto adiciona uma entrada ao catálogo da crônica, o que exige "
 "permissão de itens e locais. Você ainda pode recusar."
 
-#: includes/REST/Changes_Controller.php:1177
+#: includes/REST/Changes_Controller.php:1192
 msgid ""
 "Approving this creates a faction, which needs faction management rights. You "
 "can still reject it."
@@ -3208,7 +3216,7 @@ msgstr ""
 "Aprovar isto cria uma facção, o que exige permissão de gerenciamento de "
 "facções. Você ainda pode recusar."
 
-#: includes/REST/Changes_Controller.php:1199
+#: includes/REST/Changes_Controller.php:1214
 msgid ""
 "Approving this writes or attaches a secret, which needs secret management "
 "rights. You can still reject it."
@@ -3216,16 +3224,16 @@ msgstr ""
 "Aprovar isto grava ou anexa um segredo, o que exige permissões de "
 "gerenciamento de segredos. Você ainda pode recusar."
 
-#: includes/REST/Changes_Controller.php:1217
+#: includes/REST/Changes_Controller.php:1232
 msgid "secret_id must be a real secret in this game."
 msgstr "secret_id precisa ser um segredo real nesta crônica."
 
-#: includes/REST/Changes_Controller.php:1226
+#: includes/REST/Changes_Controller.php:1241
 msgid "entity_type and entity_id must name a real entity in this game."
 msgstr ""
 "entity_type e entity_id precisam nomear uma entidade real nesta crônica."
 
-#: includes/REST/Changes_Controller.php:1248
+#: includes/REST/Changes_Controller.php:1263
 msgid ""
 "Approving a logged claim needs either an existing secret's id, or a new "
 "one's title - naming an entity is optional."
@@ -3233,37 +3241,37 @@ msgstr ""
 "Aprovar um registro exige o id de um segredo existente, ou o título de um "
 "novo - indicar uma entidade é opcional."
 
-#: includes/REST/Changes_Controller.php:1280
+#: includes/REST/Changes_Controller.php:1295
 msgid "Missing required field: change_ids."
 msgstr "Campo obrigatório ausente: change_ids."
 
-#: includes/REST/Changes_Controller.php:1471
+#: includes/REST/Changes_Controller.php:1486
 msgid "You do not have permission to preview changes for this character."
 msgstr ""
 "Você não tem permissão para pré-visualizar alterações deste personagem."
 
-#: includes/REST/Changes_Controller.php:1576
+#: includes/REST/Changes_Controller.php:1591
 msgid "That kind of change cannot be submitted."
 msgstr "Esse tipo de alteração não pode ser enviado."
 
-#: includes/REST/Changes_Controller.php:1577
+#: includes/REST/Changes_Controller.php:1592
 msgid "That section isn't part of this character's sheet."
 msgstr "Essa seção não faz parte da ficha deste personagem."
 
-#: includes/REST/Changes_Controller.php:1578
+#: includes/REST/Changes_Controller.php:1593
 msgid "That change does not fit this section."
 msgstr "Essa alteração não se encaixa nesta seção."
 
 #. translators: %s: the trait or power name as submitted
 #. translators: %s: the power name as submitted
-#: includes/REST/Changes_Controller.php:1580
-#: includes/REST/Changes_Controller.php:1582
+#: includes/REST/Changes_Controller.php:1595
+#: includes/REST/Changes_Controller.php:1597
 #, php-format
 msgid "\"%s\" is not in this section's catalog."
 msgstr "\"%s\" não está no catálogo desta seção."
 
 #. translators: %s: the trait name as submitted, with its specialization in parentheses where that is part of what identifies it
-#: includes/REST/Changes_Controller.php:1584
+#: includes/REST/Changes_Controller.php:1599
 #, php-format
 msgid ""
 "\"%s\" is already on this sheet - change the entry you hold rather than "
@@ -3273,79 +3281,79 @@ msgstr ""
 "adicionar uma segunda."
 
 #. translators: %s: the trait name as submitted, with its specialization in parentheses where that is part of what identifies it
-#: includes/REST/Changes_Controller.php:1586
+#: includes/REST/Changes_Controller.php:1601
 #, php-format
 msgid "\"%s\" is not on this sheet - add it instead of changing it."
 msgstr "\"%s\" não está nesta ficha - adicione-a em vez de alterá-la."
 
 #. translators: 1: the power name as submitted, 2: the discipline it was submitted under
-#: includes/REST/Changes_Controller.php:1588
+#: includes/REST/Changes_Controller.php:1603
 #, php-format
 msgid "\"%1$s\" is not a power of %2$s."
 msgstr "\"%1$s\" não é um poder de %2$s."
 
 #. translators: %s: the pool name as submitted
-#: includes/REST/Changes_Controller.php:1590
+#: includes/REST/Changes_Controller.php:1605
 #, php-format
 msgid "\"%s\" is not a pool on this sheet."
 msgstr "\"%s\" não é uma reserva nesta ficha."
 
 #. translators: %s: a resource pool, such as Glory
-#: includes/REST/Changes_Controller.php:1592
+#: includes/REST/Changes_Controller.php:1607
 #, php-format
 msgid "%s's permanent rating is set by a Storyteller."
 msgstr "A classificação permanente de %s é definida por um Narrador."
 
 #. translators: 1: a resource pool, such as Balance, 2: its highest rating
-#: includes/REST/Changes_Controller.php:1594
+#: includes/REST/Changes_Controller.php:1609
 #, php-format
 msgid "%1$s can't be raised above %2$d."
 msgstr "%1$s não pode passar de %2$d."
 
 #. translators: %s: the field name as submitted
-#: includes/REST/Changes_Controller.php:1596
+#: includes/REST/Changes_Controller.php:1611
 #, php-format
 msgid "\"%s\" is not a field on this sheet."
 msgstr "\"%s\" não é um campo nesta ficha."
 
 #. translators: 1: the choice as submitted, 2: the field, such as Clan
-#: includes/REST/Changes_Controller.php:1598
+#: includes/REST/Changes_Controller.php:1613
 #, php-format
 msgid "\"%1$s\" is not a choice for %2$s."
 msgstr "\"%1$s\" não é uma opção para %2$s."
 
 #. translators: %s: an identity field, such as Clan
-#: includes/REST/Changes_Controller.php:1600
+#: includes/REST/Changes_Controller.php:1615
 #, php-format
 msgid "%s cannot be cleared - ask a Storyteller."
 msgstr "%s não pode ser limpo(a) - peça a um Narrador."
 
 #. translators: %s: a sheet section, such as Blood Magic
-#: includes/REST/Changes_Controller.php:1602
-#: includes/REST/Characters_Controller.php:711
+#: includes/REST/Changes_Controller.php:1617
+#: includes/REST/Characters_Controller.php:729
 #, php-format
 msgid "%s is hidden in this chronicle, so nothing new can be bought in it."
 msgstr ""
 "A seção %s está oculta nesta crônica, então nada novo pode ser comprado nela."
 
 #. translators: 1: a path, such as Path of Blood, 2: its tradition
-#: includes/REST/Changes_Controller.php:1604
+#: includes/REST/Changes_Controller.php:1619
 #, php-format
 msgid "%1$s (%2$s) is already on this sheet. Remove the other entry instead."
 msgstr "%1$s (%2$s) já está nesta ficha. Remova a outra entrada."
 
-#: includes/REST/Changes_Controller.php:1620
+#: includes/REST/Changes_Controller.php:1635
 msgid "Enter what this purchase costs before approving it. 0 is allowed."
 msgstr "Informe quanto esta compra custa antes de aprová-la. 0 é permitido."
 
 #. translators: %d: the most XP one price may be, 500
-#: includes/REST/Changes_Controller.php:1626
+#: includes/REST/Changes_Controller.php:1641
 #: includes/Services/Change_Edit.php:285
 #, php-format
 msgid "The price must be a whole number of XP from 0 to %d."
 msgstr "O preço deve ser um número inteiro de XP de 0 a %d."
 
-#: includes/REST/Changes_Controller.php:1635
+#: includes/REST/Changes_Controller.php:1650
 #: includes/Services/Change_Edit.php:271
 msgid ""
 "This change was edited after you opened it. Reload the queue and review it "
@@ -3354,63 +3362,63 @@ msgstr ""
 "Esta alteração foi editada depois que você a abriu. Recarregue a fila e "
 "revise-a novamente."
 
-#: includes/REST/Changes_Controller.php:1664
-#: includes/REST/Characters_Controller.php:275
-#: includes/REST/Characters_Controller.php:414
-#: includes/REST/Characters_Controller.php:826
-#: includes/REST/Characters_Controller.php:854
-#: includes/REST/Characters_Controller.php:1000
+#: includes/REST/Changes_Controller.php:1679
+#: includes/REST/Characters_Controller.php:276
+#: includes/REST/Characters_Controller.php:415
+#: includes/REST/Characters_Controller.php:844
+#: includes/REST/Characters_Controller.php:872
+#: includes/REST/Characters_Controller.php:1042
 #: includes/REST/Snapshots_Controller.php:159
 #: includes/Services/Background_Ledger.php:166
 msgid "Character not found."
 msgstr "Personagem não encontrado."
 
-#: includes/REST/Characters_Controller.php:233
+#: includes/REST/Characters_Controller.php:234
 #: includes/REST/Experience_Controller.php:65
 #: includes/REST/Resource_Pools_Controller.php:45
 msgid "character_ids must be a non-empty array of integers."
 msgstr "character_ids deve ser um array não vazio de inteiros."
 
-#: includes/REST/Characters_Controller.php:238
-#: includes/REST/Characters_Controller.php:641
-#: includes/REST/Characters_Controller.php:899
+#: includes/REST/Characters_Controller.php:239
+#: includes/REST/Characters_Controller.php:659
+#: includes/REST/Characters_Controller.php:922
 #: includes/REST/Plots_Controller.php:574
 #: includes/REST/Release_Batches_Controller.php:104
 #, php-format
 msgid "status must be one of: %s."
 msgstr "status deve ser um dos seguintes: %s."
 
-#: includes/REST/Characters_Controller.php:269
+#: includes/REST/Characters_Controller.php:270
 msgid "block_slug and name are required."
 msgstr "block_slug e name são obrigatórios."
 
-#: includes/REST/Characters_Controller.php:276
+#: includes/REST/Characters_Controller.php:277
 msgid "This block has no `_meta.paid_from` pool to spend from."
 msgstr "Este bloco não tem uma reserva `_meta.paid_from` para gastar."
 
-#: includes/REST/Characters_Controller.php:277
+#: includes/REST/Characters_Controller.php:278
 msgid "That item is not in this block's catalog."
 msgstr "Esse item não está no catálogo deste bloco."
 
-#: includes/REST/Characters_Controller.php:278
+#: includes/REST/Characters_Controller.php:279
 msgid "The pool does not hold enough for this purchase."
 msgstr "A reserva não tem o suficiente para esta compra."
 
-#: includes/REST/Characters_Controller.php:281
+#: includes/REST/Characters_Controller.php:282
 msgid "The purchase could not be completed."
 msgstr "Não foi possível concluir a compra."
 
-#: includes/REST/Characters_Controller.php:427
+#: includes/REST/Characters_Controller.php:428
 #: includes/REST/Reports_Controller.php:188
 #: includes/REST/Sheets_Controller.php:185 build/431.js:141 build/520.js:313
 msgid "You do not have permission to view this character."
 msgstr "Você não tem permissão para ver este personagem."
 
-#: includes/REST/Characters_Controller.php:484
+#: includes/REST/Characters_Controller.php:485
 msgid "You do not have permission to post as this character."
 msgstr "Você não tem permissão para postar como este personagem."
 
-#: includes/REST/Characters_Controller.php:609
+#: includes/REST/Characters_Controller.php:610
 #: includes/REST/Creature_Stacks_Controller.php:217
 #: includes/REST/Factions_Controller.php:191
 #: includes/REST/Games_Controller.php:311
@@ -3423,89 +3431,116 @@ msgstr "Você não tem permissão para postar como este personagem."
 msgid "Missing required field: name."
 msgstr "Campo obrigatório ausente: name."
 
-#: includes/REST/Characters_Controller.php:614
+#: includes/REST/Characters_Controller.php:615
 msgid "Missing required field: stack_slug."
 msgstr "Campo obrigatório ausente: stack_slug."
 
 #. translators: %s: comma-separated list of stack slugs this chronicle allows
-#: includes/REST/Characters_Controller.php:624
+#: includes/REST/Characters_Controller.php:625
 #, php-format
 msgid "stack_slug must be one of the creature types this chronicle allows: %s."
 msgstr ""
 "stack_slug deve ser um dos tipos de criatura que esta crônica permite: %s."
 
-#: includes/REST/Characters_Controller.php:666
-#: includes/REST/Characters_Controller.php:947
+#. translators: %s: the chronicle's name
+#: includes/REST/Characters_Controller.php:640
+#: includes/REST/Submissions_Controller.php:124
+#, php-format
+msgid ""
+"%s holds visits only. A character visits from its home chronicle, sent by a "
+"Storyteller there."
+msgstr ""
+"%s só recebe visitas. Um personagem visita a partir da crônica de origem, "
+"enviado por um Narrador de lá."
+
+#: includes/REST/Characters_Controller.php:684
+#: includes/REST/Characters_Controller.php:970
 msgid "start_date must be a valid date (YYYY-MM-DD)."
 msgstr "start_date deve ser uma data válida (AAAA-MM-DD)."
 
-#: includes/REST/Characters_Controller.php:672
+#: includes/REST/Characters_Controller.php:690
 #: includes/REST/Character_Drafts_Controller.php:78
 #: includes/REST/Creation_Tally_Controller.php:56
 msgid "sheet_data must be an object."
 msgstr "sheet_data deve ser um objeto."
 
-#: includes/REST/Characters_Controller.php:678
+#: includes/REST/Characters_Controller.php:696
 #: includes/REST/Creation_Tally_Controller.php:61
 msgid "stack_slug does not resolve to a real creature stack."
 msgstr "stack_slug não corresponde a uma pilha de criatura real."
 
-#: includes/REST/Characters_Controller.php:686
+#: includes/REST/Characters_Controller.php:704
 #, php-format
 msgid "sheet_data references block(s) not on this creature stack: %s."
 msgstr ""
 "sheet_data referencia bloco(s) que não estão nesta pilha de criatura: %s."
 
 #. translators: 1: identity field name, 2: the disallowed value submitted
-#: includes/REST/Characters_Controller.php:698
+#: includes/REST/Characters_Controller.php:716
 #, php-format
 msgid "%1$s \"%2$s\" is not allowed by this chronicle."
 msgstr "%1$s \"%2$s\" não é permitido por esta crônica."
 
-#: includes/REST/Characters_Controller.php:783
+#: includes/REST/Characters_Controller.php:801
 msgid "Failed to create character."
 msgstr "Falha ao criar personagem."
 
-#: includes/REST/Characters_Controller.php:792
-#: includes/Services/Setup_Status.php:282
+#: includes/REST/Characters_Controller.php:810
+#: includes/Services/Setup_Status.php:283
 msgid "Starting experience"
 msgstr "Experiência inicial"
 
-#: includes/REST/Characters_Controller.php:804
+#: includes/REST/Characters_Controller.php:822
 #: includes/Services/Display/Change_Description.php:123 build/431.js:89
 #: build/507.js:26 build/520.js:226 build/545.js:186 build/785.js:48
 #: build/836.js:87
 msgid "Character build"
 msgstr "Construção do personagem"
 
-#: includes/REST/Characters_Controller.php:862
+#: includes/REST/Characters_Controller.php:880
 #: includes/REST/Character_Order_Controller.php:52
 msgid "You do not have permission to edit this character."
 msgstr "Você não tem permissão para editar este personagem."
 
-#: includes/REST/Characters_Controller.php:904
+#: includes/REST/Characters_Controller.php:927
 msgid "npc_detail must be one of: full, quick."
 msgstr "npc_detail deve ser um dos seguintes: full, quick."
 
-#: includes/REST/Characters_Controller.php:915
+#: includes/REST/Characters_Controller.php:938
 msgid "wp_user_id does not match a real WordPress user."
 msgstr "wp_user_id não corresponde a um usuário real do WordPress."
 
-#: includes/REST/Characters_Controller.php:927
+#: includes/REST/Characters_Controller.php:950
 msgid "pending_player_email must be a valid email address."
 msgstr "pending_player_email deve ser um endereço de e-mail válido."
 
-#: includes/REST/Characters_Controller.php:951
+#: includes/REST/Characters_Controller.php:974
 #: includes/REST/Plots_Controller.php:399
 #: includes/REST/Plots_Controller.php:580
 msgid "image_id must be a real media attachment."
 msgstr "image_id deve ser um anexo de mídia real."
 
-#: includes/REST/Characters_Controller.php:966
+#: includes/REST/Characters_Controller.php:983
+msgid ""
+"A character of this chronicle stays an NPC. Only visitors are player "
+"characters here."
+msgstr ""
+"Um personagem desta crônica continua sendo um NPC. Aqui, só os visitantes "
+"são personagens de jogadores."
+
+#: includes/REST/Characters_Controller.php:1001
 #: includes/REST/Plots_Controller.php:589
 msgid "assigned_to must be a chronicle member with role hst, ast, or narrator."
 msgstr ""
 "assigned_to deve ser um membro da crônica com a função hst, ast ou narrator."
+
+#: includes/REST/Characters_Controller.php:1025
+msgid ""
+"A character of this chronicle belongs to its Storytellers. Assign it to a "
+"Storyteller of this chronicle, or to no one."
+msgstr ""
+"Um personagem desta crônica pertence aos Narradores dela. Atribua-o a um "
+"Narrador desta crônica, ou a ninguém."
 
 #: includes/REST/Character_Drafts_Controller.php:74
 msgid "draft must be an object."
@@ -4034,7 +4069,7 @@ msgid "Position not found in this game."
 msgstr "Cargo não encontrado neste jogo."
 
 #: includes/REST/Games_Controller.php:148
-#: includes/REST/Games_Controller.php:614
+#: includes/REST/Games_Controller.php:617
 msgid "accent_color must be a hex color like #1a1a1a."
 msgstr "accent_color deve ser uma cor hexadecimal como #1a1a1a."
 
@@ -4089,18 +4124,18 @@ msgstr ""
 msgid "Failed to rename game."
 msgstr "Falha ao renomear o jogo."
 
-#: includes/REST/Games_Controller.php:507
+#: includes/REST/Games_Controller.php:510
 msgid "This chronicle is not flagged as a demo."
 msgstr "Esta crônica não está marcada como demonstração."
 
-#: includes/REST/Games_Controller.php:510
+#: includes/REST/Games_Controller.php:513
 msgid ""
 "The reset could not run - check that both demo accounts are still real users."
 msgstr ""
 "A redefinição não pôde ser executada - verifique se as duas contas de "
 "demonstração ainda são usuários reais."
 
-#: includes/REST/Games_Controller.php:553
+#: includes/REST/Games_Controller.php:556
 msgid ""
 "Only a site administrator can mark a chronicle as a demo, through the games "
 "route."
@@ -4108,7 +4143,7 @@ msgstr ""
 "Somente um administrador do site pode marcar uma crônica como demonstração, "
 "pela rota de jogos."
 
-#: includes/REST/Games_Controller.php:565
+#: includes/REST/Games_Controller.php:568
 msgid ""
 "At least one of enabled_stacks, enabled_factions, "
 "require_new_character_approval, accent_color, purchase_scope, starting_xp, "
@@ -4120,36 +4155,36 @@ msgstr ""
 "join_requests, secret_passing, staff_email, staff_email_frequency ou "
 "coordinator_send."
 
-#: includes/REST/Games_Controller.php:572
+#: includes/REST/Games_Controller.php:575
 msgid "staff_email must be an email address, or empty."
 msgstr "staff_email deve ser um endereço de e-mail, ou ficar vazio."
 
-#: includes/REST/Games_Controller.php:577
+#: includes/REST/Games_Controller.php:580
 msgid "staff_email_frequency must be each or daily."
 msgstr "staff_email_frequency deve ser each ou daily."
 
-#: includes/REST/Games_Controller.php:581
+#: includes/REST/Games_Controller.php:584
 msgid "secret_passing must be one of: off, approval, immediate."
 msgstr "secret_passing precisa ser um de: off, approval, immediate."
 
 #. translators: %s: why this chronicle cannot send to the Archivist Toolkit
-#: includes/REST/Games_Controller.php:597
+#: includes/REST/Games_Controller.php:600
 #, php-format
 msgid "This chronicle can't send to the Archivist Toolkit. %s"
 msgstr "Esta crônica não pode enviar ao Kit de Ferramentas do Arquivista. %s"
 
-#: includes/REST/Games_Controller.php:606
+#: includes/REST/Games_Controller.php:609
 msgid "starting_xp must be a non-negative whole number."
 msgstr "starting_xp deve ser um número inteiro não negativo."
 
-#: includes/REST/Games_Controller.php:621
+#: includes/REST/Games_Controller.php:624
 msgid ""
 "purchase_scope must switch abilities, backgrounds, or merits_flaws on or off."
 msgstr ""
 "purchase_scope deve ativar ou desativar abilities, backgrounds ou "
 "merits_flaws."
 
-#: includes/REST/Games_Controller.php:682
+#: includes/REST/Games_Controller.php:685
 msgid ""
 "A demo chronicle cannot be deleted while it is flagged as a demo. Turn the "
 "flag off first."
@@ -4157,7 +4192,7 @@ msgstr ""
 "Uma crônica de demonstração não pode ser excluída enquanto estiver marcada "
 "como demonstração. Desative a marcação primeiro."
 
-#: includes/REST/Games_Controller.php:689
+#: includes/REST/Games_Controller.php:692
 msgid ""
 "This chronicle still holds characters or other content. Delete it with its "
 "content, or keep it."
@@ -4165,40 +4200,40 @@ msgstr ""
 "Esta crônica ainda contém personagens ou outro conteúdo. Exclua-a com seu "
 "conteúdo, ou mantenha-a."
 
-#: includes/REST/Games_Controller.php:695
+#: includes/REST/Games_Controller.php:698
 msgid "Failed to delete the chronicle. Nothing was deleted."
 msgstr "Falha ao excluir a crônica. Nada foi excluído."
 
-#: includes/REST/Games_Controller.php:787
+#: includes/REST/Games_Controller.php:790
 msgid "demo must be an object."
 msgstr "demo deve ser um objeto."
 
-#: includes/REST/Games_Controller.php:790
+#: includes/REST/Games_Controller.php:793
 msgid "demo.reset_hours must be one of 1, 3, 6, 12, or 24."
 msgstr "demo.reset_hours deve ser 1, 3, 6, 12 ou 24."
 
 #. translators: %s: "storyteller" or "player"
-#: includes/REST/Games_Controller.php:799
+#: includes/REST/Games_Controller.php:802
 #, php-format
 msgid "demo.accounts.%s must be a real user id."
 msgstr "demo.accounts.%s deve ser um id de usuário real."
 
 #. translators: %s: "storyteller" or "player"
-#: includes/REST/Games_Controller.php:806
+#: includes/REST/Games_Controller.php:809
 #, php-format
 msgid "demo.accounts.%s cannot be an administrator account."
 msgstr "demo.accounts.%s não pode ser uma conta de administrador."
 
 #: includes/REST/Game_Import_Controller.php:63
 #: includes/REST/Import_Controller.php:127
-#: includes/REST/Submissions_Controller.php:668
+#: includes/REST/Submissions_Controller.php:702
 #: includes/REST/Translations_Controller.php:432
 msgid "A file upload is required."
 msgstr "É necessário enviar um arquivo."
 
 #: includes/REST/Game_Import_Controller.php:69
 #: includes/REST/Import_Controller.php:133
-#: includes/REST/Submissions_Controller.php:681
+#: includes/REST/Submissions_Controller.php:715
 #: includes/REST/Translations_Controller.php:436
 msgid "The uploaded file could not be read."
 msgstr "Não foi possível ler o arquivo enviado."
@@ -4216,7 +4251,7 @@ msgstr ""
 #: includes/REST/Game_Import_Controller.php:163
 #: includes/REST/Import_Controller.php:193
 #: includes/REST/Import_Controller.php:209
-#: includes/REST/Import_Controller.php:1742
+#: includes/REST/Import_Controller.php:1763
 msgid "No import job found with that id - it may have expired."
 msgstr ""
 "Nenhum trabalho de importação encontrado com esse id - ele pode ter expirado."
@@ -4258,7 +4293,7 @@ msgstr ""
 msgid "This file is not a recognized Grapevine exchange file."
 msgstr "Este arquivo não é um arquivo de intercâmbio do Grapevine reconhecido."
 
-#: includes/REST/Import_Controller.php:261
+#: includes/REST/Import_Controller.php:268
 msgid ""
 "This import is already being committed. Wait a moment, then open the job "
 "again to see its result."
@@ -4266,7 +4301,7 @@ msgstr ""
 "Esta importação já está sendo confirmada. Aguarde um momento e abra o "
 "trabalho novamente para ver o resultado."
 
-#: includes/REST/Import_Controller.php:278
+#: includes/REST/Import_Controller.php:285
 #, php-format
 msgid ""
 "%d trait(s) still need review before this import can be committed - %d "
@@ -4277,7 +4312,7 @@ msgstr ""
 "este trabalho novamente para vê-los."
 
 #. translators: %s: comma-separated character names
-#: includes/REST/Import_Controller.php:303
+#: includes/REST/Import_Controller.php:310
 #, php-format
 msgid ""
 "These characters already exist in another chronicle on this site, so they "
@@ -4288,7 +4323,7 @@ msgstr ""
 "ser sobrescritos por aqui - ignore-os ou importe-os como novos personagens: "
 "%s."
 
-#: includes/REST/Import_Controller.php:313
+#: includes/REST/Import_Controller.php:320
 #, php-format
 msgid ""
 "%d character(s) already exist in this chronicle and need a decision before "
@@ -4297,7 +4332,7 @@ msgstr ""
 "%d personagem(ns) já existem nesta crônica e precisam de uma decisão antes "
 "que esta importação possa ser confirmada: %s."
 
-#: includes/REST/Import_Controller.php:335
+#: includes/REST/Import_Controller.php:342
 #, php-format
 msgid ""
 "%d item(s)/location(s)/rote(s) already exist in this chronicle and need a "
@@ -4306,7 +4341,7 @@ msgstr ""
 "%d item(ns)/local(is)/ritual(is) já existem nesta crônica e precisam de uma "
 "decisão antes que esta importação possa ser confirmada: %s."
 
-#: includes/REST/Import_Controller.php:367
+#: includes/REST/Import_Controller.php:374
 msgid ""
 "This rumor targets more than one condition at once, which this install "
 "cannot represent as a single rule."
@@ -4314,7 +4349,7 @@ msgstr ""
 "Este boato tem mais de uma condição ao mesmo tempo, o que esta instalação "
 "não consegue representar como uma única regra."
 
-#: includes/REST/Import_Controller.php:375
+#: includes/REST/Import_Controller.php:382
 msgid ""
 "This rumor targets everyone who does NOT match a condition, which this "
 "install can't represent."
@@ -4322,11 +4357,11 @@ msgstr ""
 "Este boato tem como alvo quem NÃO corresponde a uma condição, o que esta "
 "instalação não consegue representar."
 
-#: includes/REST/Import_Controller.php:383
+#: includes/REST/Import_Controller.php:390
 msgid "This rumor uses a comparison this install doesn't recognize."
 msgstr "Este boato usa uma comparação que esta instalação não reconhece."
 
-#: includes/REST/Import_Controller.php:389
+#: includes/REST/Import_Controller.php:396
 msgid ""
 "This rumor needs both a trait name and a count, which this install cannot "
 "combine into one rule."
@@ -4335,29 +4370,29 @@ msgstr ""
 "que esta instalação não consegue combinar em uma única regra."
 
 #. translators: %s: the narrator's name as Grapevine recorded it
-#: includes/REST/Import_Controller.php:443
+#: includes/REST/Import_Controller.php:450
 #, php-format
 msgid "Grapevine's own narrator: %s"
 msgstr "Narrador do próprio Grapevine: %s"
 
-#: includes/REST/Import_Controller.php:472
+#: includes/REST/Import_Controller.php:479
 msgid "Plot Cast"
 msgstr "Elenco da Trama"
 
 #. translators: %s: comma-separated cast names Grapevine listed that matched no character
-#: includes/REST/Import_Controller.php:483
+#: includes/REST/Import_Controller.php:490
 #, php-format
 msgid "Cast names matching no character: %s"
 msgstr "Nomes do elenco sem personagem correspondente: %s"
 
 #. translators: %s: the affected item, location or character's name
-#: includes/REST/Import_Controller.php:497
+#: includes/REST/Import_Controller.php:504
 #, php-format
 msgid "Affects: %s"
 msgstr "Afeta: %s"
 
 #. translators: %s: why the Grapevine query could not become a target rule
-#: includes/REST/Import_Controller.php:569
+#: includes/REST/Import_Controller.php:576
 #, php-format
 msgid "Could not target this rumor precisely: %s"
 msgstr "Não foi possível direcionar este boato com precisão: %s"
@@ -4366,26 +4401,26 @@ msgstr "Não foi possível direcionar este boato com precisão: %s"
 #. translators: 1: sheet section name, 2: number of audited lines in it
 #. translators: 1: queue name, 2: number of items waiting in it
 #. translators: 1: a group's name, 2: how many entries it holds
-#: includes/REST/Import_Controller.php:640 build/431.js:42 build/520.js:61
+#: includes/REST/Import_Controller.php:647 build/431.js:42 build/520.js:61
 #: build/545.js:84 build/545.js:145
 #, php-format
 msgid "%1$s (%2$d)"
 msgstr "%1$s (%2$d)"
 
 #. translators: %s: Grapevine's own recorded result text
-#: includes/REST/Import_Controller.php:650
+#: includes/REST/Import_Controller.php:657
 #, php-format
 msgid "Result: %s"
 msgstr "Resultado: %s"
 
 #. translators: %s: a creature type's display name, named twice
-#: includes/REST/Import_Controller.php:1568
+#: includes/REST/Import_Controller.php:1589
 #, php-format
 msgid "%1$s: there is no %1$s creature type on this site."
 msgstr "%1$s: não existe o tipo de criatura %1$s neste site."
 
 #. translators: 1: character, item, location, or rote name, 2: how many entries in the file carry it
-#: includes/REST/Import_Controller.php:1929
+#: includes/REST/Import_Controller.php:1950
 #, php-format
 msgid ""
 "%1$s appears %2$d times in this file. Overwrite replaces the one already "
@@ -4395,7 +4430,7 @@ msgstr ""
 "existe aqui pelo primeiro e importa o restante separadamente; Ignorar ignora "
 "todos eles."
 
-#: includes/REST/Import_Controller.php:1936
+#: includes/REST/Import_Controller.php:1957
 msgid ""
 "If this file was exported with ST filtering on, hidden text has already been "
 "removed and cannot be recovered."
@@ -4404,7 +4439,7 @@ msgstr ""
 "oculto já foi removido e não pode ser recuperado."
 
 #. translators: 1: character name, 2: comma-separated item and location names
-#: includes/REST/Import_Controller.php:1968
+#: includes/REST/Import_Controller.php:1989
 #, php-format
 msgid ""
 "%1$s holds items or locations this chronicle's catalog does not have yet; "
@@ -4414,7 +4449,7 @@ msgstr ""
 "importar os adiciona pelo nome: %2$s."
 
 #: includes/REST/Join_Requests_Controller.php:102
-#: includes/REST/Submissions_Controller.php:206
+#: includes/REST/Submissions_Controller.php:236
 #: includes/Services/Join_Gate.php:37
 msgid "This chronicle is not taking join requests right now."
 msgstr "Esta crônica não está aceitando pedidos para entrar no momento."
@@ -5182,25 +5217,25 @@ msgstr ""
 msgid "Could not save the change."
 msgstr "Não foi possível salvar a alteração."
 
-#: includes/REST/Submissions_Controller.php:128
-#: includes/REST/Submissions_Controller.php:173
+#: includes/REST/Submissions_Controller.php:154
+#: includes/REST/Submissions_Controller.php:203
 msgid "This file doesn't hold a character."
 msgstr "Este arquivo não contém um personagem."
 
-#: includes/REST/Submissions_Controller.php:163
+#: includes/REST/Submissions_Controller.php:193
 msgid "arrival must be \"joining\" or \"visiting\"."
 msgstr "arrival deve ser \"joining\" ou \"visiting\"."
 
-#: includes/REST/Submissions_Controller.php:179
+#: includes/REST/Submissions_Controller.php:209
 msgid "This file holds several characters. Pick yours."
 msgstr "Este arquivo contém vários personagens. Escolha o seu."
 
-#: includes/REST/Submissions_Controller.php:184
+#: includes/REST/Submissions_Controller.php:214
 msgid "character_index does not match this file."
 msgstr "character_index não corresponde a este arquivo."
 
-#: includes/REST/Submissions_Controller.php:201
-#: includes/REST/Submissions_Controller.php:211
+#: includes/REST/Submissions_Controller.php:231
+#: includes/REST/Submissions_Controller.php:241
 #: includes/Services/Join_Gate.php:58
 msgid ""
 "Your character is already waiting for this chronicle's Storytellers to "
@@ -5209,7 +5244,7 @@ msgstr ""
 "Seu personagem já está aguardando os Narradores desta crônica aprovarem."
 
 #. translators: %s: chronicle name
-#: includes/REST/Submissions_Controller.php:222
+#: includes/REST/Submissions_Controller.php:252
 #, php-format
 msgid ""
 "%s has too many sheets waiting for review. Try again once its Storytellers "
@@ -5218,7 +5253,7 @@ msgstr ""
 "%s tem fichas demais aguardando revisão. Tente novamente quando os "
 "Narradores estiverem em dia."
 
-#: includes/REST/Submissions_Controller.php:246
+#: includes/REST/Submissions_Controller.php:276
 msgid ""
 "Part of this file isn't readable text. Re-export it from Grapevine and try "
 "again."
@@ -5227,7 +5262,7 @@ msgstr ""
 "tente de novo."
 
 #. translators: %s: chronicle name
-#: includes/REST/Submissions_Controller.php:275
+#: includes/REST/Submissions_Controller.php:305
 #, php-format
 msgid ""
 "You already have a sheet waiting for %s. Withdraw it first, or wait for an "
@@ -5236,22 +5271,22 @@ msgstr ""
 "Você já tem uma ficha aguardando por %s. Retire-a primeiro, ou aguarde uma "
 "resposta."
 
-#: includes/REST/Submissions_Controller.php:284
-#: includes/REST/Submissions_Controller.php:308
-#: includes/REST/Submissions_Controller.php:430
-#: includes/REST/Submissions_Controller.php:609
+#: includes/REST/Submissions_Controller.php:314
+#: includes/REST/Submissions_Controller.php:338
+#: includes/REST/Submissions_Controller.php:460
+#: includes/REST/Submissions_Controller.php:643
 msgid "Submission not found."
 msgstr "Envio não encontrado."
 
 #. translators: %s: the submission's actual current state
-#: includes/REST/Submissions_Controller.php:315
-#: includes/REST/Submissions_Controller.php:616
+#: includes/REST/Submissions_Controller.php:345
+#: includes/REST/Submissions_Controller.php:650
 #, php-format
 msgid "This submission is no longer waiting - it is \"%s\"."
 msgstr "Este envio não está mais aguardando - o status é \"%s\"."
 
 #. translators: %s: the reason this character can no longer be created here
-#: includes/REST/Submissions_Controller.php:377
+#: includes/REST/Submissions_Controller.php:407
 #, php-format
 msgid ""
 "%s It was allowed when this was sent. Accepting will be refused until that "
@@ -5260,8 +5295,8 @@ msgstr ""
 "%s Isso era permitido quando o arquivo foi enviado. A aceitação será "
 "recusada até que isso mude."
 
-#: includes/REST/Submissions_Controller.php:433
-#: includes/REST/Submissions_Controller.php:458
+#: includes/REST/Submissions_Controller.php:463
+#: includes/REST/Submissions_Controller.php:492
 msgid ""
 "This sheet was already answered by someone else. Reload to see where it "
 "stands."
@@ -5269,7 +5304,7 @@ msgstr ""
 "Esta ficha já foi respondida por outra pessoa. Recarregue para ver a "
 "situação atual."
 
-#: includes/REST/Submissions_Controller.php:478
+#: includes/REST/Submissions_Controller.php:512
 msgid ""
 "Skipping the character leaves nothing to accept - refuse the sheet instead."
 msgstr ""
@@ -5277,7 +5312,7 @@ msgstr ""
 "disso."
 
 #. translators: 1: character name, 2: the account that owns the existing character
-#: includes/REST/Submissions_Controller.php:490
+#: includes/REST/Submissions_Controller.php:524
 #, php-format
 msgid ""
 "%1$s here belongs to %2$s. Import it as a new character, or refuse the sheet."
@@ -5285,23 +5320,23 @@ msgstr ""
 "%1$s aqui pertence a %2$s. Importe-o como um novo personagem, ou recuse a "
 "ficha."
 
-#: includes/REST/Submissions_Controller.php:492 build/162.js:8 build/450.js:43
+#: includes/REST/Submissions_Controller.php:526 build/162.js:8 build/450.js:43
 msgid "someone else"
 msgstr "outra pessoa"
 
-#: includes/REST/Submissions_Controller.php:534
+#: includes/REST/Submissions_Controller.php:568
 msgid "Arrived with a Grapevine file its player sent in."
 msgstr "Chegou com um arquivo do Grapevine enviado pelo próprio jogador."
 
-#: includes/REST/Submissions_Controller.php:631
+#: includes/REST/Submissions_Controller.php:665
 msgid "an NPC"
 msgstr "um NPC"
 
-#: includes/REST/Submissions_Controller.php:639
+#: includes/REST/Submissions_Controller.php:673
 msgid "no player"
 msgstr "nenhum jogador"
 
-#: includes/REST/Submissions_Controller.php:673
+#: includes/REST/Submissions_Controller.php:707
 msgid ""
 "This file is larger than 5 MB. Export just your character from Grapevine and "
 "try again."
@@ -5309,7 +5344,7 @@ msgstr ""
 "Este arquivo tem mais de 5 MB. Exporte apenas o seu personagem do Grapevine "
 "e tente novamente."
 
-#: includes/REST/Submissions_Controller.php:688
+#: includes/REST/Submissions_Controller.php:722
 msgid ""
 "This is a whole game file. Export just your character as an exchange file "
 "(.gex) and send that."
@@ -5317,25 +5352,25 @@ msgstr ""
 "Este é um arquivo de jogo completo. Exporte apenas o seu personagem como um "
 "arquivo de intercâmbio (.gex) e envie esse."
 
-#: includes/REST/Submissions_Controller.php:693
+#: includes/REST/Submissions_Controller.php:727
 msgid "This isn't a Grapevine exchange file."
 msgstr "Este não é um arquivo de intercâmbio do Grapevine."
 
 #. translators: %s: creature type raw slug
-#: includes/REST/Submissions_Controller.php:723
-#: includes/REST/Submissions_Controller.php:738
+#: includes/REST/Submissions_Controller.php:757
+#: includes/REST/Submissions_Controller.php:772
 #, php-format
 msgid "This site doesn't have %s set up."
 msgstr "Este site não tem %s configurado."
 
 #. translators: 1: creature type name, 2: chronicle name
-#: includes/REST/Submissions_Controller.php:728
+#: includes/REST/Submissions_Controller.php:762
 #, php-format
 msgid "%1$s characters aren't part of %2$s."
 msgstr "Personagens %1$s não fazem parte de %2$s."
 
 #. translators: 1: identity field name, 2: the disallowed value
-#: includes/REST/Submissions_Controller.php:748
+#: includes/REST/Submissions_Controller.php:782
 #, php-format
 msgid "%1$s \"%2$s\" isn't allowed in %3$s."
 msgstr "%1$s \"%2$s\" não é permitido em %3$s."
@@ -5366,23 +5401,23 @@ msgstr "Não é possível excluir um modelo do sistema."
 msgid "Failed to delete template."
 msgstr "Falha ao excluir modelo."
 
-#: includes/REST/Temporary_State_Controller.php:96
+#: includes/REST/Temporary_State_Controller.php:121
 msgid "block_slug, pool_name and a non-zero whole-number delta are required."
 msgstr ""
 "block_slug, pool_name e um delta inteiro diferente de zero são obrigatórios."
 
-#: includes/REST/Temporary_State_Controller.php:112
-#: includes/REST/Temporary_State_Controller.php:158
-#: includes/REST/Temporary_State_Controller.php:228
+#: includes/REST/Temporary_State_Controller.php:137
+#: includes/REST/Temporary_State_Controller.php:183
+#: includes/REST/Temporary_State_Controller.php:253
 msgid "The change could not be applied."
 msgstr "Não foi possível aplicar a alteração."
 
-#: includes/REST/Temporary_State_Controller.php:137
+#: includes/REST/Temporary_State_Controller.php:162
 msgid "block_slug and pool_name are required."
 msgstr "block_slug e pool_name são obrigatórios."
 
 #. translators: %s: the three valid wound types, comma-separated
-#: includes/REST/Temporary_State_Controller.php:208
+#: includes/REST/Temporary_State_Controller.php:233
 #, php-format
 msgid "type must be one of %s, and amount must be a positive whole number."
 msgstr ""
@@ -5390,76 +5425,94 @@ msgstr ""
 "positivo."
 
 #. translators: 1: the amount absorbed by armor, 2: the character's own stated reason, if any
-#: includes/REST/Temporary_State_Controller.php:218
+#: includes/REST/Temporary_State_Controller.php:243
 #, php-format
 msgid "%1$d to armor. %2$s"
 msgstr "%1$d para a armadura. %2$s"
 
-#: includes/REST/Temporary_State_Controller.php:250
-#: includes/REST/Temporary_State_Controller.php:302
+#: includes/REST/Temporary_State_Controller.php:275
+#: includes/REST/Temporary_State_Controller.php:327
 msgid "kind (trait or ability), block_slug and name are required."
 msgstr "kind (trait ou ability), block_slug e name são obrigatórios."
 
 #. translators: %s: the name of a Trait or Ability
-#: includes/REST/Temporary_State_Controller.php:268
+#: includes/REST/Temporary_State_Controller.php:293
 #, php-format
 msgid "There is not enough of %s left to spend tonight."
 msgstr "Não resta o bastante de %s para gastar hoje à noite."
 
-#: includes/REST/Temporary_State_Controller.php:280
-#: includes/Services/Change_Engine.php:2415
+#: includes/REST/Temporary_State_Controller.php:305
+#: includes/Services/Change_Engine.php:2421
 msgid "The loss could not be recorded."
 msgstr "Não foi possível registrar a perda."
 
-#: includes/REST/Temporary_State_Controller.php:309
-#: includes/Services/Change_Engine.php:2477
+#: includes/REST/Temporary_State_Controller.php:334
+#: includes/Services/Change_Engine.php:2483
 msgid "The loss could not be put back."
 msgstr "Não foi possível devolver a perda."
 
-#: includes/REST/Temporary_State_Controller.php:332
-#: includes/Services/Change_Engine.php:2533
+#: includes/REST/Temporary_State_Controller.php:357
+#: includes/Services/Change_Engine.php:2539
 msgid "The losses could not be cleared."
 msgstr "Não foi possível limpar as perdas."
 
-#: includes/REST/Transfers_Controller.php:147
+#: includes/REST/Transfers_Controller.php:154
 msgid "A demo chronicle cannot send characters to another site."
 msgstr ""
 "Uma crônica de demonstração não pode enviar personagens para outro site."
 
-#: includes/REST/Transfers_Controller.php:216
+#: includes/REST/Transfers_Controller.php:223
 msgid "Waiting for the host chronicle's Storytellers to accept it."
 msgstr "Aguardando os Narradores da crônica anfitriã aceitarem."
 
-#: includes/REST/Transfers_Controller.php:334
-#: includes/REST/Transfers_Controller.php:1057
+#: includes/REST/Transfers_Controller.php:283
+msgid ""
+"This chronicle holds visits only. A visiting character goes home; it is "
+"never kept here."
+msgstr ""
+"Esta crônica só recebe visitas. Um personagem visitante volta para casa; "
+"nunca fica aqui."
+
+#: includes/REST/Transfers_Controller.php:349
+#: includes/REST/Transfers_Controller.php:1094
 msgid "Transfer not found for this chronicle."
 msgstr "Transferência não encontrada para esta crônica."
 
-#: includes/REST/Transfers_Controller.php:337
-#: includes/REST/Transfers_Controller.php:655
+#: includes/REST/Transfers_Controller.php:352
+#: includes/REST/Transfers_Controller.php:689
 msgid "This visit is not open."
 msgstr "Esta visita não está aberta."
 
-#: includes/REST/Transfers_Controller.php:386
+#: includes/REST/Transfers_Controller.php:401
 msgid "A demo chronicle cannot receive a transfer offer."
 msgstr ""
 "Uma crônica de demonstração não pode receber uma oferta de transferência."
 
-#: includes/REST/Transfers_Controller.php:390
+#. translators: %s: the host chronicle's name
+#: includes/REST/Transfers_Controller.php:408
+#, php-format
+msgid ""
+"%s takes visits kept current with home only. Tick Keep current and send "
+"again."
+msgstr ""
+"%s só recebe visitas mantidas atualizadas com a origem. Marque Manter "
+"atualizado e envie de novo."
+
+#: includes/REST/Transfers_Controller.php:416
 msgid "Too many transfer requests. Please try again shortly."
 msgstr "Muitas solicitações de transferência. Tente novamente em breve."
 
-#: includes/REST/Transfers_Controller.php:398
+#: includes/REST/Transfers_Controller.php:424
 msgid "A transfer payload, code, and home site are required."
 msgstr "Um payload de transferência, código e site de origem são obrigatórios."
 
-#: includes/REST/Transfers_Controller.php:415
+#: includes/REST/Transfers_Controller.php:441
 msgid "A transfer document carries exactly one character, with its identity."
 msgstr ""
 "Um documento de transferência carrega exatamente um personagem, com sua "
 "identidade."
 
-#: includes/REST/Transfers_Controller.php:422
+#: includes/REST/Transfers_Controller.php:448
 msgid ""
 "This chronicle has too many transfers waiting for review. Try again once its "
 "Storytellers have caught up."
@@ -5467,11 +5520,19 @@ msgstr ""
 "Esta crônica tem transferências demais aguardando revisão. Tente novamente "
 "quando os Narradores estiverem em dia."
 
-#: includes/REST/Transfers_Controller.php:503
+#: includes/REST/Transfers_Controller.php:530
+msgid ""
+"This chronicle takes visits kept current with home only. Refuse this offer "
+"and ask home to send it again with Keep current on."
+msgstr ""
+"Esta crônica só recebe visitas mantidas atualizadas com a origem. Recuse "
+"esta oferta e peça à origem que a envie de novo com Manter atualizado ligado."
+
+#: includes/REST/Transfers_Controller.php:537
 msgid "This transfer carries no verification code."
 msgstr "Esta transferência não carrega nenhum código de verificação."
 
-#: includes/REST/Transfers_Controller.php:524
+#: includes/REST/Transfers_Controller.php:558
 msgid ""
 "Skipping the character leaves nothing to accept - refuse the transfer "
 "instead."
@@ -5479,7 +5540,7 @@ msgstr ""
 "Ignorar o personagem não deixa nada para aceitar - recuse a transferência em "
 "vez disso."
 
-#: includes/REST/Transfers_Controller.php:533
+#: includes/REST/Transfers_Controller.php:567
 msgid ""
 "This offer was already answered by someone else. Reload to see where it "
 "stands."
@@ -5487,41 +5548,41 @@ msgstr ""
 "Esta oferta já foi respondida por outra pessoa. Recarregue para ver a "
 "situação atual."
 
-#: includes/REST/Transfers_Controller.php:581
-#: includes/REST/Transfers_Controller.php:821
+#: includes/REST/Transfers_Controller.php:615
+#: includes/REST/Transfers_Controller.php:855
 #: includes/REST/Verify_Controller.php:46
 msgid "Too many requests. Please try again shortly."
 msgstr "Muitas solicitações. Tente novamente em breve."
 
-#: includes/REST/Transfers_Controller.php:592
-#: includes/REST/Transfers_Controller.php:831
+#: includes/REST/Transfers_Controller.php:626
+#: includes/REST/Transfers_Controller.php:865
 msgid "A visit identity and verification code are required."
 msgstr "É necessária a identidade da visita e um código de verificação."
 
-#: includes/REST/Transfers_Controller.php:602
-#: includes/REST/Transfers_Controller.php:836
+#: includes/REST/Transfers_Controller.php:636
+#: includes/REST/Transfers_Controller.php:870
 msgid "No open visit matches this call."
 msgstr "Nenhuma visita aberta corresponde a esta chamada."
 
-#: includes/REST/Transfers_Controller.php:607
+#: includes/REST/Transfers_Controller.php:641
 msgid "This visit is not waiting to be accepted."
 msgstr "Esta visita não está esperando para ser aceita."
 
-#: includes/REST/Transfers_Controller.php:626
-#: includes/REST/Transfers_Controller.php:841
+#: includes/REST/Transfers_Controller.php:660
+#: includes/REST/Transfers_Controller.php:875
 msgid "This visit is not open to end."
 msgstr "Esta visita não está aberta para ser finalizada."
 
-#: includes/REST/Transfers_Controller.php:631
-#: includes/REST/Transfers_Controller.php:846
+#: includes/REST/Transfers_Controller.php:665
+#: includes/REST/Transfers_Controller.php:880
 msgid "Unknown ending state."
 msgstr "Estado de finalização desconhecido."
 
-#: includes/REST/Transfers_Controller.php:669
+#: includes/REST/Transfers_Controller.php:703
 msgid "A new chronicle slug is required."
 msgstr "É necessário um novo slug de crônica."
 
-#: includes/REST/Transfers_Controller.php:698
+#: includes/REST/Transfers_Controller.php:732
 msgid ""
 "This chronicle has too many items waiting from that host. Try again once its "
 "Storytellers have caught up."
@@ -5529,25 +5590,25 @@ msgstr ""
 "Esta crônica tem itens demais aguardando daquele anfitrião. Tente novamente "
 "quando os Narradores dele estiverem em dia."
 
-#: includes/REST/Transfers_Controller.php:702
+#: includes/REST/Transfers_Controller.php:736
 msgid "That kind of change cannot be forwarded."
 msgstr "Esse tipo de alteração não pode ser encaminhado."
 
-#: includes/REST/Transfers_Controller.php:718
-#: includes/REST/Transfers_Controller.php:779
+#: includes/REST/Transfers_Controller.php:752
+#: includes/REST/Transfers_Controller.php:813
 msgid "Failed to record this."
 msgstr "Falha ao registrar isto."
 
-#: includes/REST/Transfers_Controller.php:724
-#: includes/REST/Transfers_Controller.php:912
+#: includes/REST/Transfers_Controller.php:758
+#: includes/REST/Transfers_Controller.php:949
 msgid "Unknown call type."
 msgstr "Tipo de chamada desconhecido."
 
-#: includes/REST/Transfers_Controller.php:755
+#: includes/REST/Transfers_Controller.php:789
 msgid "The file this request names is not one this chronicle issued."
 msgstr "O arquivo citado neste pedido não foi emitido por esta crônica."
 
-#: includes/REST/Transfers_Controller.php:759
+#: includes/REST/Transfers_Controller.php:793
 msgid ""
 "A request from this chronicle to keep this character current is already "
 "waiting."
@@ -5555,110 +5616,110 @@ msgstr ""
 "Um pedido desta crônica para manter este personagem atualizado já está "
 "aguardando."
 
-#: includes/REST/Transfers_Controller.php:797
+#: includes/REST/Transfers_Controller.php:831
 msgid "This visit is not an agreed keep-current visit."
 msgstr "Esta não é uma visita com manter-atual acordado por ambos os lados."
 
-#: includes/REST/Transfers_Controller.php:802
+#: includes/REST/Transfers_Controller.php:836
 msgid "A note is required."
 msgstr "É necessária uma nota."
 
-#: includes/REST/Transfers_Controller.php:888
+#: includes/REST/Transfers_Controller.php:925
 msgid "This visit is not an open, agreed keep-current visit."
 msgstr ""
 "Esta não é uma visita aberta com manter-atual acordado por ambos os lados."
 
-#: includes/REST/Transfers_Controller.php:893
+#: includes/REST/Transfers_Controller.php:930
 msgid "This update is older than what was already applied here."
 msgstr "Esta atualização é mais antiga do que a que já foi aplicada aqui."
 
-#: includes/REST/Transfers_Controller.php:904
+#: includes/REST/Transfers_Controller.php:941
 msgid "The visiting character no longer exists here."
 msgstr "O personagem visitante não existe mais aqui."
 
-#: includes/REST/Transfers_Controller.php:980
-#: includes/REST/Transfers_Controller.php:1098
+#: includes/REST/Transfers_Controller.php:1017
+#: includes/REST/Transfers_Controller.php:1135
 msgid "That site address cannot be reached from here."
 msgstr "Não é possível acessar esse endereço de site daqui."
 
-#: includes/REST/Transfers_Controller.php:984
+#: includes/REST/Transfers_Controller.php:1021
 msgid "Could not reach the other chronicle's site to verify this call."
 msgstr ""
 "Não foi possível contatar o site da outra crônica para verificar esta "
 "chamada."
 
-#: includes/REST/Transfers_Controller.php:989
+#: includes/REST/Transfers_Controller.php:1026
 msgid "The other chronicle's site does not recognize this verification code."
 msgstr "O site da outra crônica não reconhece este código de verificação."
 
-#: includes/REST/Transfers_Controller.php:994
+#: includes/REST/Transfers_Controller.php:1031
 msgid ""
 "The other chronicle's site returned an unreadable verification response."
 msgstr "O site da outra crônica retornou uma resposta de verificação ilegível."
 
-#: includes/REST/Transfers_Controller.php:997
+#: includes/REST/Transfers_Controller.php:1034
 msgid "This verification code is no longer valid."
 msgstr "Este código de verificação não é mais válido."
 
-#: includes/REST/Transfers_Controller.php:1000
+#: includes/REST/Transfers_Controller.php:1037
 msgid "The other chronicle's site did not issue this code for this call."
 msgstr "O site da outra crônica não emitiu este código para esta chamada."
 
-#: includes/REST/Transfers_Controller.php:1003
+#: includes/REST/Transfers_Controller.php:1040
 msgid "The verifying site does not match the claimed site."
 msgstr "O site verificador não corresponde ao site alegado."
 
-#: includes/REST/Transfers_Controller.php:1008
+#: includes/REST/Transfers_Controller.php:1045
 msgid "This call does not match what the other chronicle's site attested to."
 msgstr "Esta chamada não corresponde ao que o site da outra crônica atestou."
 
 #. translators: 1: the state required for this action, 2: the transfer's actual current state
-#: includes/REST/Transfers_Controller.php:1064
+#: includes/REST/Transfers_Controller.php:1101
 #, php-format
 msgid "This action requires the transfer to be \"%1$s\", but it is \"%2$s\"."
 msgstr ""
 "Esta ação requer que a transferência esteja \"%1$s\", mas está \"%2$s\"."
 
-#: includes/REST/Transfers_Controller.php:1106
+#: includes/REST/Transfers_Controller.php:1143
 msgid "Could not reach the home chronicle to verify this transfer."
 msgstr ""
 "Não foi possível contatar a crônica de origem para verificar esta "
 "transferência."
 
-#: includes/REST/Transfers_Controller.php:1111
+#: includes/REST/Transfers_Controller.php:1148
 msgid "The home chronicle does not recognize this verification code."
 msgstr "A crônica de origem não reconhece este código de verificação."
 
-#: includes/REST/Transfers_Controller.php:1116
+#: includes/REST/Transfers_Controller.php:1153
 msgid "The home chronicle returned an unreadable verification response."
 msgstr "A crônica de origem retornou uma resposta de verificação ilegível."
 
-#: includes/REST/Transfers_Controller.php:1120
+#: includes/REST/Transfers_Controller.php:1157
 msgid "This transfer is no longer valid according to the home chronicle."
 msgstr ""
 "Esta transferência não é mais válida de acordo com a crônica de origem."
 
-#: includes/REST/Transfers_Controller.php:1125
+#: includes/REST/Transfers_Controller.php:1162
 msgid "The home chronicle did not issue this code for a transfer."
 msgstr "A crônica de origem não emitiu este código para uma transferência."
 
-#: includes/REST/Transfers_Controller.php:1132
+#: includes/REST/Transfers_Controller.php:1169
 msgid "This payload does not match what the home chronicle attested to."
 msgstr "Este payload não corresponde ao que a crônica de origem atestou."
 
-#: includes/REST/Transfers_Controller.php:1136
+#: includes/REST/Transfers_Controller.php:1173
 msgid "The verifying site does not match the claimed home site."
 msgstr "O site verificador não corresponde ao site de origem alegado."
 
-#: includes/REST/Transfers_Controller.php:1146
+#: includes/REST/Transfers_Controller.php:1183
 msgid "This character already has an open outbound transfer."
 msgstr "Este personagem já tem uma transferência de saída em aberto."
 
-#: includes/REST/Transfers_Controller.php:1153
+#: includes/REST/Transfers_Controller.php:1190
 msgid "This character is already waiting for review or visiting here."
 msgstr "Este personagem já está aguardando revisão ou visitando aqui."
 
-#: includes/REST/Transfers_Controller.php:1160
+#: includes/REST/Transfers_Controller.php:1197
 msgid "Failed to create transfer."
 msgstr "Falha ao criar transferência."
 
@@ -6006,64 +6067,64 @@ msgstr ""
 "hospedeira."
 
 #. translators: 1: a pool's name (Balance), 2: the most the book allows
-#: includes/Services/Change_Engine.php:1595
+#: includes/Services/Change_Engine.php:1601
 #, php-format
 msgid "%1$s is above the book's maximum of %2$d."
 msgstr "%1$s está acima do máximo de %2$d do livro."
 
-#: includes/Services/Change_Engine.php:1808
-#: includes/Services/Change_Engine.php:1897
-#: includes/Services/Change_Engine.php:2000
-#: includes/Services/Change_Engine.php:2161
-#: includes/Services/Change_Engine.php:2339
-#: includes/Services/Change_Engine.php:2395
-#: includes/Services/Change_Engine.php:2444
-#: includes/Services/Change_Engine.php:2505
+#: includes/Services/Change_Engine.php:1814
+#: includes/Services/Change_Engine.php:1903
+#: includes/Services/Change_Engine.php:2006
+#: includes/Services/Change_Engine.php:2167
+#: includes/Services/Change_Engine.php:2345
+#: includes/Services/Change_Engine.php:2401
+#: includes/Services/Change_Engine.php:2450
+#: includes/Services/Change_Engine.php:2511
 msgid "That character no longer exists."
 msgstr "Esse personagem não existe mais."
 
-#: includes/Services/Change_Engine.php:1817
+#: includes/Services/Change_Engine.php:1823
 msgid "That would take XP Earned below zero."
 msgstr "Isso deixaria o XP Ganho abaixo de zero."
 
-#: includes/Services/Change_Engine.php:1842
+#: includes/Services/Change_Engine.php:1848
 msgid "The award could not be saved."
 msgstr "A concessão não pôde ser salva."
 
-#: includes/Services/Change_Engine.php:1907
-#: includes/Services/Change_Engine.php:2019
+#: includes/Services/Change_Engine.php:1913
+#: includes/Services/Change_Engine.php:2025
 msgid "That character doesn't hold that pool."
 msgstr "Esse personagem não possui essa reserva."
 
 #. translators: %s: a pool's name, such as Morality
-#: includes/Services/Change_Engine.php:1919
+#: includes/Services/Change_Engine.php:1925
 #, php-format
 msgid "%s has no temporary points."
 msgstr "%s não tem pontos temporários."
 
-#: includes/Services/Change_Engine.php:2009
+#: includes/Services/Change_Engine.php:2015
 msgid "The books don't spend that pool permanently."
 msgstr "Os livros não gastam essa reserva de forma permanente."
 
-#: includes/Services/Change_Engine.php:2029
+#: includes/Services/Change_Engine.php:2035
 msgid "That pool has no permanent rating left to spend."
 msgstr "Essa reserva não tem mais classificação permanente para gastar."
 
-#: includes/Services/Change_Engine.php:2047
+#: includes/Services/Change_Engine.php:2053
 msgid "A permanent spend lowers a rating, and this chronicle approves those."
 msgstr ""
 "Um gasto permanente reduz uma classificação, e esta crônica aprova esse tipo "
 "de mudança."
 
-#: includes/Services/Change_Engine.php:2128
+#: includes/Services/Change_Engine.php:2134
 msgid "Nothing in that set can be undone."
 msgstr "Nada nesse conjunto pode ser desfeito."
 
-#: includes/Services/Change_Engine.php:2156
+#: includes/Services/Change_Engine.php:2162
 msgid "This change cannot be undone."
 msgstr "Esta alteração não pode ser desfeita."
 
-#: includes/Services/Change_Engine.php:2165
+#: includes/Services/Change_Engine.php:2171
 msgid ""
 "This sheet is kept current from the character's home chronicle. Change the "
 "kept-current copy there too."
@@ -6071,63 +6132,63 @@ msgstr ""
 "Esta ficha é mantida atualizada a partir da crônica de origem do personagem. "
 "Altere também a cópia mantida atualizada lá."
 
-#: includes/Services/Change_Engine.php:2176
+#: includes/Services/Change_Engine.php:2182
 msgid "That XP has been spent. Undo what it bought first."
 msgstr "Esse XP já foi gasto. Desfaça primeiro o que ele comprou."
 
 #. translators: %s: the name of a trait that is on the sheet again
-#: includes/Services/Change_Engine.php:2217
+#: includes/Services/Change_Engine.php:2223
 #, php-format
 msgid "%s is back on the sheet."
 msgstr "%s voltou para a ficha."
 
 #. translators: %s: the name of a trait that is no longer on the sheet
-#: includes/Services/Change_Engine.php:2220
+#: includes/Services/Change_Engine.php:2226
 #, php-format
 msgid "%s is no longer on the sheet."
 msgstr "%s não está mais na ficha."
 
 #. translators: 1: the name of a trait, 2: its dots now
-#: includes/Services/Change_Engine.php:2223
+#: includes/Services/Change_Engine.php:2229
 #, php-format
 msgid "%1$s is x%2$s now."
 msgstr "%1$s agora é x%2$s."
 
 #. translators: 1: the name of a power, 2: its level now
-#: includes/Services/Change_Engine.php:2226
+#: includes/Services/Change_Engine.php:2232
 #, php-format
 msgid "%1$s is level %2$s now."
 msgstr "%1$s agora está no nível %2$s."
 
 #. translators: 1: the name of a pool, 2: its rating now
 #. translators: 1: the name of a field, 2: its value now
-#: includes/Services/Change_Engine.php:2229
-#: includes/Services/Change_Engine.php:2232
+#: includes/Services/Change_Engine.php:2235
+#: includes/Services/Change_Engine.php:2238
 #, php-format
 msgid "%1$s is %2$s now."
 msgstr "%1$s agora é %2$s."
 
 #. translators: %s: the name of a trait or field
-#: includes/Services/Change_Engine.php:2235
+#: includes/Services/Change_Engine.php:2241
 #, php-format
 msgid "%s has changed since."
 msgstr "%s mudou desde então."
 
-#: includes/Services/Change_Engine.php:2240
+#: includes/Services/Change_Engine.php:2246
 msgid "Undo the later change first."
 msgstr "Desfaça primeiro a alteração posterior."
 
 #. translators: %s: what the later change did, such as "Occult 4 -> 5"
-#: includes/Services/Change_Engine.php:2243
+#: includes/Services/Change_Engine.php:2249
 #, php-format
 msgid "Undo the later change first: %s."
 msgstr "Desfaça primeiro a alteração posterior: %s."
 
-#: includes/Services/Change_Engine.php:2326
+#: includes/Services/Change_Engine.php:2332
 msgid "type must be bashing, lethal or aggravated."
 msgstr "type deve ser um dos seguintes: bashing, lethal, aggravated."
 
-#: includes/Services/Change_Engine.php:2453
+#: includes/Services/Change_Engine.php:2459
 msgid "There is nothing lost tonight to put back."
 msgstr "Não há nada perdido hoje à noite para devolver."
 
@@ -6940,18 +7001,18 @@ msgstr "Referência"
 msgid "The rumors could not be saved. Nothing was changed."
 msgstr "Os rumores não puderam ser salvos. Nada foi alterado."
 
-#: includes/Services/Setup_Status.php:84
+#: includes/Services/Setup_Status.php:85
 msgid "Creature types"
 msgstr "Tipos de criatura"
 
 #. translators: %1$d: number of enabled creature types. %2$d: how many exist to choose from.
-#: includes/Services/Setup_Status.php:88
+#: includes/Services/Setup_Status.php:89
 #, php-format
 msgid "%1$d of %2$d creature types are enabled."
 msgstr "%1$d de %2$d tipos de criatura estão habilitados."
 
 #. translators: %d: how many creature types exist to choose from.
-#: includes/Services/Setup_Status.php:94
+#: includes/Services/Setup_Status.php:95
 #, php-format
 msgid ""
 "All %d creature types are available. Narrow this to what your chronicle "
@@ -6960,30 +7021,30 @@ msgstr ""
 "Todos os %d tipos de criatura estão disponíveis. Restrinja isso ao que a sua "
 "crônica realmente usa."
 
-#: includes/Services/Setup_Status.php:117
+#: includes/Services/Setup_Status.php:118
 msgid "Storytellers"
 msgstr "Narradores"
 
-#: includes/Services/Setup_Status.php:119
+#: includes/Services/Setup_Status.php:120
 msgid "At least one Head or Assistant Storyteller is assigned."
 msgstr "Pelo menos um Narrador Chefe ou Assistente está atribuído."
 
-#: includes/Services/Setup_Status.php:120
+#: includes/Services/Setup_Status.php:121
 msgid "No Storyteller is assigned to this chronicle yet."
 msgstr "Nenhum Narrador está atribuído a esta crônica ainda."
 
-#: includes/Services/Setup_Status.php:134
+#: includes/Services/Setup_Status.php:135
 msgid "New-character approval"
 msgstr "Aprovação de novo personagem"
 
-#: includes/Services/Setup_Status.php:137
+#: includes/Services/Setup_Status.php:138
 msgid ""
 "A player-created character starts pending, awaiting Storyteller approval."
 msgstr ""
 "Um personagem criado por jogador começa pendente, aguardando aprovação do "
 "Narrador."
 
-#: includes/Services/Setup_Status.php:138
+#: includes/Services/Setup_Status.php:139
 msgid ""
 "A player-created character starts active immediately, with no Storyteller "
 "review."
@@ -6991,7 +7052,7 @@ msgstr ""
 "Um personagem criado por jogador começa ativo imediatamente, sem revisão do "
 "Narrador."
 
-#: includes/Services/Setup_Status.php:139
+#: includes/Services/Setup_Status.php:140
 msgid ""
 "Not chosen yet. Today, unset means a new character goes active immediately "
 "with no Storyteller ever seeing it."
@@ -6999,11 +7060,11 @@ msgstr ""
 "Ainda não escolhido. Hoje, não definido significa que um novo personagem "
 "fica ativo imediatamente sem nenhum Narrador vê-lo."
 
-#: includes/Services/Setup_Status.php:154
+#: includes/Services/Setup_Status.php:155
 msgid "Join requests"
 msgstr "Pedidos para entrar"
 
-#: includes/Services/Setup_Status.php:156
+#: includes/Services/Setup_Status.php:157
 msgid ""
 "On. Anyone signed in can ask to join from My Chronicle; nothing is granted "
 "without a Storyteller's approval."
@@ -7011,7 +7072,7 @@ msgstr ""
 "Ativado. Qualquer pessoa autenticada pode pedir para entrar em Minha "
 "Crônica; nada é concedido sem a aprovação de um Narrador."
 
-#: includes/Services/Setup_Status.php:157
+#: includes/Services/Setup_Status.php:158
 msgid ""
 "Off. This chronicle does not appear in the join list, and asking to join is "
 "refused."
@@ -7019,7 +7080,7 @@ msgstr ""
 "Desativado. Esta crônica não aparece na lista para entrar, e pedidos para "
 "entrar são recusados."
 
-#: includes/Services/Setup_Status.php:170
+#: includes/Services/Setup_Status.php:171
 msgid ""
 "Off. Players cannot log what their characters learned or tell a secret to "
 "another character."
@@ -7027,7 +7088,7 @@ msgstr ""
 "Desligado. Jogadores não podem registrar o que seus personagens aprenderam "
 "nem contar um segredo a outro personagem."
 
-#: includes/Services/Setup_Status.php:171
+#: includes/Services/Setup_Status.php:172
 msgid ""
 "Needs a Storyteller. A logged claim or a passed secret waits for a "
 "Storyteller before it reaches anyone."
@@ -7035,7 +7096,7 @@ msgstr ""
 "Precisa de um Narrador. Um registro ou um segredo repassado espera um "
 "Narrador antes de chegar a alguém."
 
-#: includes/Services/Setup_Status.php:172
+#: includes/Services/Setup_Status.php:173
 msgid ""
 "Immediate. A passed secret reaches its recipient right away; a Storyteller "
 "still reviews it afterward."
@@ -7043,21 +7104,21 @@ msgstr ""
 "Imediato. Um segredo repassado chega ao destinatário imediatamente; um "
 "Narrador ainda o revisa depois."
 
-#: includes/Services/Setup_Status.php:178
+#: includes/Services/Setup_Status.php:179
 msgid "Players and secrets"
 msgstr "Jogadores e segredos"
 
-#: includes/Services/Setup_Status.php:193
+#: includes/Services/Setup_Status.php:194
 msgid "Discord"
 msgstr "Discord"
 
 #. translators: %s: the connected Discord server's name
-#: includes/Services/Setup_Status.php:196 build/295.js:21 build/915.js:34
+#: includes/Services/Setup_Status.php:197 build/295.js:21 build/915.js:34
 #, php-format
 msgid "Connected to %s."
 msgstr "Conectado a %s."
 
-#: includes/Services/Setup_Status.php:197
+#: includes/Services/Setup_Status.php:198
 msgid ""
 "Not connected. Connecting lets your players read their sheets and link their "
 "accounts from Discord."
@@ -7065,7 +7126,7 @@ msgstr ""
 "Não conectado. Conectar deixa seus jogadores lerem as próprias fichas e "
 "vincularem as contas pelo Discord."
 
-#: includes/Services/Setup_Status.php:212
+#: includes/Services/Setup_Status.php:213
 msgid ""
 "On. A Storyteller can see what sending a Coordinator approval to the "
 "Archivist Toolkit would do. The demo sends nothing."
@@ -7073,7 +7134,7 @@ msgstr ""
 "Ativado. Um Narrador pode ver o que enviar uma aprovação do Coordenador ao "
 "Kit de Ferramentas do Arquivista faria. A demonstração não envia nada."
 
-#: includes/Services/Setup_Status.php:213
+#: includes/Services/Setup_Status.php:214
 msgid ""
 "Off. Turn it on to see what sending a Coordinator approval to the Archivist "
 "Toolkit would do. The demo sends nothing."
@@ -7082,7 +7143,7 @@ msgstr ""
 "de Ferramentas do Arquivista faria. A demonstração não envia nada."
 
 #. translators: %s: why this chronicle cannot send to the Archivist Toolkit
-#: includes/Services/Setup_Status.php:217
+#: includes/Services/Setup_Status.php:218
 #, php-format
 msgid ""
 "Not available. %s A Coordinator approval stays a Storyteller's decision here."
@@ -7091,7 +7152,7 @@ msgstr ""
 "Narrador aqui."
 
 #. translators: %s: the Archivist Toolkit's address
-#: includes/Services/Setup_Status.php:223
+#: includes/Services/Setup_Status.php:224
 #, php-format
 msgid ""
 "On. A Storyteller approving a change that needs a Coordinator can send it to "
@@ -7101,7 +7162,7 @@ msgstr ""
 "pode enviá-la ao Kit de Ferramentas do Arquivista por %s."
 
 #. translators: %s: the Archivist Toolkit's address
-#: includes/Services/Setup_Status.php:229
+#: includes/Services/Setup_Status.php:230
 #, php-format
 msgid ""
 "Off. This chronicle can send through %s. Turn it on to offer Storytellers "
@@ -7110,31 +7171,31 @@ msgstr ""
 "Desativado. Esta crônica pode enviar por %s. Ative para dar aos Narradores a "
 "escolha quando aprovarem uma mudança que precisa de um Coordenador."
 
-#: includes/Services/Setup_Status.php:237
+#: includes/Services/Setup_Status.php:238
 msgid "Coordinator approvals"
 msgstr "Aprovações do Coordenador"
 
-#: includes/Services/Setup_Status.php:260 build/295.js:24 build/915.js:37
+#: includes/Services/Setup_Status.php:261 build/295.js:24 build/915.js:37
 msgid "Staff email"
 msgstr "E-mail da equipe"
 
 #. translators: 1: the staff address, 2: how often it hears of changes waiting
-#: includes/Services/Setup_Status.php:264
+#: includes/Services/Setup_Status.php:265
 #, php-format
 msgid "Staff mail goes to %1$s, which hears of changes waiting %2$s."
 msgstr ""
 "O e-mail da equipe vai para %1$s, que é avisado das alterações aguardando "
 "%2$s."
 
-#: includes/Services/Setup_Status.php:266
+#: includes/Services/Setup_Status.php:267
 msgid "once a day"
 msgstr "uma vez por dia"
 
-#: includes/Services/Setup_Status.php:266
+#: includes/Services/Setup_Status.php:267
 msgid "at each submission"
 msgstr "a cada envio"
 
-#: includes/Services/Setup_Status.php:268
+#: includes/Services/Setup_Status.php:269
 msgid ""
 "Staff mail goes to each HST and AST. Name one address, such as a position "
 "address, and it goes there instead, so a successor inherits it."
@@ -7143,22 +7204,22 @@ msgstr ""
 "um cargo, e ele passará a ir para lá, de modo que um sucessor o herde."
 
 #. translators: %d: how much experience a new character starts with
-#: includes/Services/Setup_Status.php:285
+#: includes/Services/Setup_Status.php:286
 #, php-format
 msgid "A new character starts with %d experience, which its build can spend."
 msgstr ""
 "Um novo personagem começa com %d de experiência, que sua construção pode "
 "gastar."
 
-#: includes/Services/Setup_Status.php:286
+#: includes/Services/Setup_Status.php:287
 msgid "A new character starts with no experience beyond its build."
 msgstr "Um novo personagem não começa com experiência além da sua construção."
 
-#: includes/Services/Setup_Status.php:306
+#: includes/Services/Setup_Status.php:307
 msgid "Front-end pages"
 msgstr "Páginas do front-end"
 
-#: includes/Services/Setup_Status.php:308
+#: includes/Services/Setup_Status.php:309
 msgid ""
 "My Chronicle, Storyteller Toolkit, and the print/verify pages are all "
 "provisioned."
@@ -7167,28 +7228,28 @@ msgstr ""
 "verificação estão todas provisionadas."
 
 #. translators: %s: comma-separated list of missing page titles
-#: includes/Services/Setup_Status.php:309
+#: includes/Services/Setup_Status.php:310
 #, php-format
 msgid "Missing: %s."
 msgstr "Ausente: %s."
 
 #. translators: %d: number of characters
-#: includes/Services/Setup_Status.php:325
+#: includes/Services/Setup_Status.php:326
 #, php-format
 msgid "%d character(s) exist in this chronicle."
 msgstr "%d personagem(ns) existem nesta crônica."
 
 #. translators: %d: number of characters
-#: includes/Services/Setup_Status.php:326
+#: includes/Services/Setup_Status.php:327
 msgid "No characters exist in this chronicle yet."
 msgstr "Nenhum personagem existe nesta crônica ainda."
 
-#: includes/Services/Setup_Status.php:340
+#: includes/Services/Setup_Status.php:341
 msgid "Everything requires Storyteller approval until a rule says otherwise."
 msgstr "Tudo requer aprovação do Narrador até que uma regra diga o contrário."
 
 #. translators: %d: number of approval rules
-#: includes/Services/Setup_Status.php:343
+#: includes/Services/Setup_Status.php:344
 #, php-format
 msgid ""
 "%d approval rule(s) set for this chronicle. A change no rule covers is "
@@ -7198,7 +7259,7 @@ msgstr ""
 "nenhuma regra cobre é aprovada automaticamente."
 
 #. translators: %d: number of approval rules
-#: includes/Services/Setup_Status.php:344
+#: includes/Services/Setup_Status.php:345
 #, php-format
 msgid ""
 "%d approval rule(s) set for this chronicle. A change no rule covers waits "
@@ -7207,14 +7268,14 @@ msgstr ""
 "%d regra(s) de aprovação definida(s) para esta crônica. Uma mudança que "
 "nenhuma regra cobre aguarda a aprovação do Narrador."
 
-#: includes/Services/Setup_Status.php:347
+#: includes/Services/Setup_Status.php:348
 msgid ""
 "No individual rules yet. A change no rule covers is approved automatically."
 msgstr ""
 "Nenhuma regra individual ainda. Uma mudança que nenhuma regra cobre é "
 "aprovada automaticamente."
 
-#: includes/Services/Setup_Status.php:348
+#: includes/Services/Setup_Status.php:349
 msgid ""
 "No individual rules yet. A change no rule covers waits for Storyteller "
 "approval."
@@ -7222,12 +7283,12 @@ msgstr ""
 "Nenhuma regra individual ainda. Uma mudança que nenhuma regra cobre aguarda "
 "a aprovação do Narrador."
 
-#: includes/Services/Setup_Status.php:354
+#: includes/Services/Setup_Status.php:355
 msgid "Approval rules"
 msgstr "Regras de aprovação"
 
 #. translators: %d: number of changes this chronicle made where the book has changed since
-#: includes/Services/Setup_Status.php:378
+#: includes/Services/Setup_Status.php:379
 #, php-format
 msgid "%d book correction to review."
 msgid_plural "%d book corrections to review."
@@ -7235,7 +7296,7 @@ msgstr[0] "%d correção do livro para revisar."
 msgstr[1] "%d correções do livro para revisar."
 
 #. translators: %d: number of forked schema blocks and creature types
-#: includes/Services/Setup_Status.php:382
+#: includes/Services/Setup_Status.php:383
 #, php-format
 msgid ""
 "%d schema block(s) or creature type(s) are customised for this chronicle."
@@ -7243,11 +7304,11 @@ msgstr ""
 "%d bloco(s) de esquema ou tipo(s) de criatura estão personalizados para esta "
 "crônica."
 
-#: includes/Services/Setup_Status.php:384
+#: includes/Services/Setup_Status.php:385
 msgid "This chronicle uses the shared catalog with no customisation."
 msgstr "Esta crônica usa o catálogo compartilhado sem personalização."
 
-#: includes/Services/Setup_Status.php:390
+#: includes/Services/Setup_Status.php:391
 msgid "Catalog customisation"
 msgstr "Personalização do catálogo"
 
@@ -7256,7 +7317,7 @@ msgstr "Personalização do catálogo"
 #. translators: 1: "Not sent", 2: why, such as "They turned off email from Beyond Elysium"
 #. translators: 1: "Failed", 2: what the mail system said
 #. translators: 1: a health level's name, 2: the damage in its box, or Undamaged
-#: includes/Services/Setup_Status.php:407 build/295.js:20 build/501.js:11
+#: includes/Services/Setup_Status.php:408 build/295.js:20 build/501.js:11
 #: build/501.js:12 build/507.js:56 build/507.js:57 build/520.js:150
 #: build/520.js:256 build/520.js:257 build/545.js:216 build/545.js:217
 #: build/722.js:25 build/722.js:26 build/887.js:28 build/887.js:29
@@ -7265,26 +7326,26 @@ msgstr "Personalização do catálogo"
 msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
 
-#: includes/Services/Setup_Status.php:415
+#: includes/Services/Setup_Status.php:416
 msgid "Book variants"
 msgstr "Variantes do livro"
 
-#: includes/Services/Setup_Status.php:418
+#: includes/Services/Setup_Status.php:419
 msgid "This chronicle uses the book with no variants."
 msgstr "Esta crônica usa o livro sem variantes."
 
-#: includes/Services/Setup_Status.php:434
+#: includes/Services/Setup_Status.php:435
 msgid "Sheet templates"
 msgstr "Modelos de ficha"
 
 #. translators: %d: number of overridden templates
-#: includes/Services/Setup_Status.php:436
+#: includes/Services/Setup_Status.php:437
 #, php-format
 msgid "%d template(s) are overridden for this chronicle."
 msgstr "%d modelo(s) estão substituídos para esta crônica."
 
 #. translators: %d: number of overridden templates
-#: includes/Services/Setup_Status.php:437
+#: includes/Services/Setup_Status.php:438
 msgid ""
 "This chronicle uses the shared templates. Customize one to give this "
 "chronicle its own layout."
@@ -7292,62 +7353,100 @@ msgstr ""
 "Esta crônica usa os modelos compartilhados. Personalize um para dar a esta "
 "crônica seu próprio layout."
 
-#: includes/Services/Setup_Status.php:452
+#: includes/Services/Setup_Status.php:453
 msgid "Downtime actions & rumors"
 msgstr "Ações de tempo livre e rumores"
 
-#: includes/Services/Setup_Status.php:454
+#: includes/Services/Setup_Status.php:455
 msgid "This chronicle has its own downtime and rumor settings."
 msgstr "Esta crônica tem suas próprias configurações de tempo livre e rumor."
 
-#: includes/Services/Setup_Status.php:455
+#: includes/Services/Setup_Status.php:456
 msgid "Using Beyond Elysium's default downtime and rumor settings."
 msgstr ""
 "Usando as configurações padrão de tempo livre e rumor do Beyond Elysium."
 
-#: includes/Services/Setup_Status.php:469
+#: includes/Services/Setup_Status.php:470
 msgid "Plot features"
 msgstr "Recursos de trama"
 
-#: includes/Services/Setup_Status.php:471
+#: includes/Services/Setup_Status.php:472
 msgid "Faction Goals, plot categories and timeline dates are on."
 msgstr ""
 "Objetivos de Facção, categorias de trama e datas de linha do tempo estão "
 "ativados."
 
-#: includes/Services/Setup_Status.php:472
+#: includes/Services/Setup_Status.php:473
 msgid "Off. Turn on to add Faction Goals, plot categories and timeline dates."
 msgstr ""
 "Desativado. Ative para adicionar Objetivos de Facção, categorias de trama e "
 "datas de linha do tempo."
 
-#: includes/Services/Setup_Status.php:486 build/259.js:146
+#: includes/Services/Setup_Status.php:486
+msgid ""
+"Off. Turn on for a chronicle that holds only its own NPCs, with player "
+"characters visiting from their home chronicle."
+msgstr ""
+"Desligado. Ligue para uma crônica que guarda só os próprios NPCs, com "
+"personagens de jogadores visitando a partir da crônica de origem."
+
+#. translators: %d: how many of this chronicle's own characters are not NPCs
+#: includes/Services/Setup_Status.php:490
+#, php-format
+msgid ""
+"Visits only. Its own characters are NPCs and player characters visit from "
+"home. %d character here is not an NPC and stays as it is."
+msgid_plural ""
+"Visits only. Its own characters are NPCs and player characters visit from "
+"home. %d characters here are not NPCs and stay as they are."
+msgstr[0] ""
+"Só visitas. Os personagens dela são NPCs e os personagens de jogadores "
+"visitam a partir da origem. %d personagem daqui não é NPC e continua como "
+"está."
+msgstr[1] ""
+"Só visitas. Os personagens dela são NPCs e os personagens de jogadores "
+"visitam a partir da origem. %d personagens daqui não são NPCs e continuam "
+"como estão."
+
+#: includes/Services/Setup_Status.php:499
+msgid ""
+"Visits only. Its own characters are NPCs and player characters visit from "
+"home."
+msgstr ""
+"Só visitas. Os personagens dela são NPCs e os personagens de jogadores "
+"visitam a partir da origem."
+
+#: includes/Services/Setup_Status.php:505
+msgid "Visits only"
+msgstr "Só visitas"
+
+#: includes/Services/Setup_Status.php:520 build/259.js:146
 msgid "Branding"
 msgstr "Identidade Visual"
 
 #. translators: %s: a hex color such as #8b0000
-#: includes/Services/Setup_Status.php:488
+#: includes/Services/Setup_Status.php:522
 #, php-format
 msgid "This chronicle has its own accent color (%s)."
 msgstr "Esta crônica tem sua própria cor de destaque (%s)."
 
 #. translators: %s: a hex color such as #8b0000
-#: includes/Services/Setup_Status.php:489
+#: includes/Services/Setup_Status.php:523
 msgid "Using the site-wide accent color."
 msgstr "Usando a cor de destaque de todo o site."
 
-#: includes/Services/Setup_Status.php:512
+#: includes/Services/Setup_Status.php:546
 msgid "Sub-faction restrictions"
 msgstr "Restrições de subfacção"
 
 #. translators: %d: number of catalog fields with their own list of allowed values
-#: includes/Services/Setup_Status.php:514
+#: includes/Services/Setup_Status.php:548
 #, php-format
 msgid "%d field(s) have their own list of allowed values."
 msgstr "%d campo(s) têm sua própria lista de valores permitidos."
 
 #. translators: %d: number of catalog fields with their own list of allowed values
-#: includes/Services/Setup_Status.php:515
+#: includes/Services/Setup_Status.php:549
 msgid ""
 "Every value of every field is open. Narrow a field such as Clan or Tribe to "
 "what this chronicle runs."
@@ -7355,39 +7454,39 @@ msgstr ""
 "Todos os valores de todos os campos estão abertos. Restrinja um campo como "
 "Clã ou Tribo ao que esta crônica usa."
 
-#: includes/Services/Setup_Status.php:527
+#: includes/Services/Setup_Status.php:561
 msgid "Merits and Flaws"
 msgstr "Qualidades e Defeitos"
 
-#: includes/Services/Setup_Status.php:539
+#: includes/Services/Setup_Status.php:573
 msgid "Purchase lists"
 msgstr "Listas de compra"
 
 #. translators: %s: comma-separated list of the areas that are open, such as Abilities, Backgrounds
-#: includes/Services/Setup_Status.php:541
+#: includes/Services/Setup_Status.php:575
 #, php-format
 msgid "Open to every creature type: %s."
 msgstr "Aberto a todos os tipos de criatura: %s."
 
 #. translators: %s: comma-separated list of the areas that are open, such as Abilities, Backgrounds
-#: includes/Services/Setup_Status.php:542
+#: includes/Services/Setup_Status.php:576
 msgid "All three lists are off, so each creature type buys from its own."
 msgstr ""
 "As três listas estão desativadas, então cada tipo de criatura compra da sua "
 "própria."
 
-#: includes/Services/Setup_Status.php:556
+#: includes/Services/Setup_Status.php:590
 msgid "Players' Grapevine files"
 msgstr "Arquivos do Grapevine dos jogadores"
 
 #. translators: %d: number of files players have sent
-#: includes/Services/Setup_Status.php:558
+#: includes/Services/Setup_Status.php:592
 #, php-format
 msgid "%d player file(s) have come in through the link."
 msgstr "%d arquivo(s) de jogadores chegaram pelo link."
 
 #. translators: %d: number of files players have sent
-#: includes/Services/Setup_Status.php:559
+#: includes/Services/Setup_Status.php:593
 msgid ""
 "Share the link so players can send their Grapevine files. Nothing is added "
 "until a Storyteller accepts."
@@ -7395,11 +7494,11 @@ msgstr ""
 "Compartilhe o link para que os jogadores enviem seus arquivos do Grapevine. "
 "Nada é adicionado até que um Narrador aceite."
 
-#: includes/Services/Setup_Status.php:571 build/259.js:17 build/981.js:2
+#: includes/Services/Setup_Status.php:605 build/259.js:17 build/981.js:2
 msgid "Demo chronicle"
 msgstr "Crônica de demonstração"
 
-#: includes/Services/Setup_Status.php:572
+#: includes/Services/Setup_Status.php:606
 msgid ""
 "This is sample data. Safe to delete once you have your own chronicle set up."
 msgstr ""
@@ -7937,6 +8036,11 @@ msgstr "Mantido atualizado a partir de %s."
 #: build/596.js:15
 msgid "Visiting from %1$s since %2$s."
 msgstr "Visitando de %1$s desde %2$s."
+
+#: build/76.js:15 build/431.js:149 build/520.js:321 build/545.js:266
+#: build/596.js:15
+msgid "It is read-only here until it is kept current with home."
+msgstr "Ele é somente leitura aqui até ser mantido atualizado com a origem."
 
 #. translators: 1: the lowest amount accepted, 2: the highest amount accepted
 #: build/76.js:16 build/520.js:322 build/545.js:267 build/596.js:16
@@ -9397,7 +9501,10 @@ msgid ""
 "Every role added, changed or removed in this chronicle, newest first, with "
 "who made the change. \"The site\" means nobody was signed in: an upgrade, a "
 "scheduled job or the command line."
-msgstr "Cada papel adicionado, alterado ou removido nesta crônica, do mais recente ao mais antigo, com quem fez a mudança. \"O site\" significa que ninguém estava conectado: uma atualização, uma tarefa agendada ou a linha de comando."
+msgstr ""
+"Cada papel adicionado, alterado ou removido nesta crônica, do mais recente "
+"ao mais antigo, com quem fez a mudança. \"O site\" significa que ninguém "
+"estava conectado: uma atualização, uma tarefa agendada ou a linha de comando."
 
 #: build/189.js:13 build/915.js:13
 msgid "No seat changes recorded yet."
@@ -12480,6 +12587,24 @@ msgstr ""
 
 #: build/295.js:24 build/915.js:37
 msgid ""
+"For a chronicle that holds its own NPCs and nothing else. A player character "
+"visits from its home chronicle, kept current from there, and is never kept "
+"here; only Storytellers create characters here, every one an NPC. Join "
+"requests and Grapevine files players send in are closed. Characters already "
+"here stay as they are."
+msgstr ""
+"Para uma crônica que guarda os próprios NPCs e nada mais. O personagem de um "
+"jogador visita a partir da crônica de origem, mantido atualizado de lá, e "
+"nunca fica aqui de vez; só Narradores criam personagens aqui, todos NPCs. "
+"Pedidos para entrar e arquivos do Grapevine enviados por jogadores ficam "
+"fechados. Os personagens que já estão aqui continuam como estão."
+
+#: build/295.js:24 build/915.js:37
+msgid "This chronicle takes visits only"
+msgstr "Esta crônica só recebe visitas"
+
+#: build/295.js:24 build/915.js:37
+msgid ""
 "This chronicle's own accent color, used for the Storyteller Toolkit's and My "
 "Chronicle's own chrome (buttons, highlights). Leave unset to use the site-"
 "wide default."
@@ -13963,6 +14088,18 @@ msgstr "URL do site anfitrião"
 #: build/431.js:51 build/520.js:70
 msgid "Host chronicle slug"
 msgstr "Slug da crônica anfitriã"
+
+#: build/431.js:51 build/520.js:70
+msgid "Keep current"
+msgstr "Manter atualizado"
+
+#: build/431.js:51 build/520.js:70
+msgid ""
+"The host's copy follows this one as you change the character, once the host "
+"agrees. A chronicle that takes visits only needs this."
+msgstr ""
+"A cópia da anfitriã acompanha esta conforme você muda o personagem, depois "
+"que a anfitriã concorda. Uma crônica que só recebe visitas exige isso."
 
 #: build/431.js:51 build/520.js:70 build/520.js:138 build/520.js:179
 #: build/520.js:184 build/520.js:186 build/520.js:187

@@ -290,6 +290,15 @@ export function AdminChronicleSetup() {
 			.catch( saveFailed );
 	}
 
+	function saveVisitsOnly( enabled: boolean ) {
+		setSavingRow( 'visits_only' );
+		setSaveError( null );
+		api.games
+			.update( gameSlug, { settings: { visits_only: enabled } } )
+			.then( applySaved )
+			.catch( saveFailed );
+	}
+
 	function saveExpandedPlots( enabled: boolean ) {
 		setSavingRow( 'plots_expanded_enabled' );
 		setSaveError( null );
@@ -640,6 +649,28 @@ export function AdminChronicleSetup() {
 				</label>
 			</>
 		),
+		visits_only: (
+			<>
+				<p className="description">
+					{ __(
+						'For a chronicle that holds its own NPCs and nothing else. A player character visits from its home chronicle, kept current from there, and is never kept here; only Storytellers create characters here, every one an NPC. Join requests and Grapevine files players send in are closed. Characters already here stay as they are.',
+						'beyond-elysium'
+					) }
+				</p>
+				<label className="be-chronicle-setup__checkbox">
+					<input
+						type="checkbox"
+						checked={ settings?.visits_only === true }
+						onChange={ ( e ) => saveVisitsOnly( e.target.checked ) }
+						disabled={ savingRow === 'visits_only' }
+					/>
+					{ __(
+						'This chronicle takes visits only',
+						'beyond-elysium'
+					) }
+				</label>
+			</>
+		),
 		branding: (
 			<>
 				<p className="description">
@@ -767,7 +798,7 @@ export function AdminChronicleSetup() {
 	};
 
 	const noteFor = ( id: string ) =>
-		id === 'plot_features'
+		id === 'plot_features' || id === 'visits_only'
 			? __( 'A site administrator sets this.', 'beyond-elysium' )
 			: __( "Your chronicle's HST sets these.", 'beyond-elysium' );
 

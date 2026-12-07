@@ -228,6 +228,11 @@ class Changes_Controller extends Base_Controller {
 			return $this->error( 'ownership_denied', __( 'You do not have permission to submit changes for this character.', 'beyond-elysium' ), 403 );
 		}
 
+		$locked = $this->visits_only_lock_refusal( $character );
+		if ( $locked !== null ) {
+			return $locked;
+		}
+
 		if ( ! $is_manager ) {
 			$refusal = $this->host_copy_edit_refusal( $character );
 			if ( $refusal !== null ) {
@@ -300,6 +305,11 @@ class Changes_Controller extends Base_Controller {
 		$is_manager = \BeyondElysium\Core\Authorization::can( 'be_manage_characters' );
 		if ( ! $is_manager && (int) $character->wp_user_id !== get_current_user_id() ) {
 			return $this->error( 'ownership_denied', __( 'You do not have permission to submit changes for this character.', 'beyond-elysium' ), 403 );
+		}
+
+		$locked = $this->visits_only_lock_refusal( $character );
+		if ( $locked !== null ) {
+			return $locked;
 		}
 
 		if ( ! $is_manager ) {
@@ -804,6 +814,11 @@ class Changes_Controller extends Base_Controller {
 			$short = $this->approval_shortfall_error( $change, $set_cost );
 			if ( $short !== null ) {
 				return $short;
+			}
+			$change_character = Character::find( (int) $change->character_id );
+			$locked           = $change_character ? $this->visits_only_lock_refusal( $change_character ) : null;
+			if ( $locked !== null ) {
+				return $locked;
 			}
 			$result = Change_Engine::approve( (int) $request['id'], get_current_user_id(), $notes, $token, $set_cost, $secret_choice );
 		} else {

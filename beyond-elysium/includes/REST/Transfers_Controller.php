@@ -14,6 +14,7 @@ use BeyondElysium\Services\Character_Exporter;
 use BeyondElysium\Services\GEX_Xml_Parser;
 use BeyondElysium\Services\Keep_Current;
 use BeyondElysium\Services\Not_Exportable_Exception;
+use BeyondElysium\Services\Visits_Only;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -128,7 +129,13 @@ class Transfers_Controller extends Base_Controller {
 			return $game;
 		}
 
-		return $this->success( Transfer::for_game( $game->slug ) );
+		$visits_only = Visits_Only::is_on( $game );
+		$rows        = Transfer::for_game( $game->slug );
+		foreach ( $rows as $row ) {
+			$row->visits_only = $visits_only;
+		}
+
+		return $this->success( $rows );
 	}
 
 	/**
@@ -269,6 +276,14 @@ class Transfers_Controller extends Base_Controller {
 	 * @return \WP_REST_Response|\WP_Error
 	 */
 	public function retain( $request ) {
+		$game = $this->resolve_game( $request['game_slug'] );
+		if ( ! is_wp_error( $game ) && Visits_Only::is_on( $game ) ) {
+			return $this->error(
+				'visits_only',
+				__( 'This chronicle holds visits only. A visiting character goes home; it is never kept here.', 'beyond-elysium' ),
+				403
+			);
+		}
 		return $this->manual_transition( $request, 'host', 'visiting', 'retained', [], true );
 	}
 
@@ -385,6 +400,17 @@ class Transfers_Controller extends Base_Controller {
 		if ( \BeyondElysium\Services\Demo_Chronicle::is_demo( $game ) ) {
 			return $this->error( 'demo_locked', __( 'A demo chronicle cannot receive a transfer offer.', 'beyond-elysium' ), 403 );
 		}
+		if ( Visits_Only::is_on( $game ) && ! $request->get_param( 'keep_current' ) ) {
+			return $this->error(
+				'visits_only_keep_current',
+				sprintf(
+					/* translators: %s: the host chronicle's name */
+					__( '%s takes visits kept current with home only. Tick Keep current and send again.', 'beyond-elysium' ),
+					$game->name
+				),
+				422
+			);
+		}
 
 		if ( self::is_rate_limited() ) {
 			return $this->error( 'rate_limited', __( 'Too many transfer requests. Please try again shortly.', 'beyond-elysium' ), 429 );
@@ -498,6 +524,14 @@ class Transfers_Controller extends Base_Controller {
 			return $offer;
 		}
 
+		if ( Visits_Only::is_on( $game ) && ! $offer->keep_current ) {
+			return $this->error(
+				'visits_only_keep_current',
+				__( 'This chronicle takes visits kept current with home only. Refuse this offer and ask home to send it again with Keep current on.', 'beyond-elysium' ),
+				422
+			);
+		}
+
 		$payload = (string) $offer->payload;
 		if ( ! preg_match( '/code=([A-Za-z0-9-]+)/', $payload, $m ) ) {
 			return $this->error( 'verify_failed', __( 'This transfer carries no verification code.', 'beyond-elysium' ), 400 );
@@ -541,7 +575,7 @@ class Transfers_Controller extends Base_Controller {
 			}
 
 			$accept_extra = [ 'character_id' => (int) $character['id'], 'payload' => null ];
-			if ( $offer->keep_current && $request->get_param( 'keep_current_accepted' ) ) {
+			if ( $offer->keep_current && ( $request->get_param( 'keep_current_accepted' ) || Visits_Only::is_on( $game ) ) ) {
 				$accept_extra['keep_current_accepted'] = 1;
 			}
 			Transfer::transition( (int) $offer->id, 'visiting', $accept_extra );
@@ -848,6 +882,9 @@ class Transfers_Controller extends Base_Controller {
 			$verified = $this->verify_visit_code( $home_site, $code, self::visit_hash( $uuid, $home_site, $home_slug, $type, $their_state ) );
 			if ( is_wp_error( $verified ) ) {
 				return $verified;
+			}
+			if ( $mapped === 'retained' && Visits_Only::is_on( $game ) ) {
+				$mapped = 'ended';
 			}
 			Transfer::transition( (int) $transfer->id, $mapped );
 			if ( $mapped === 'ended' && $transfer->character_id !== null ) {

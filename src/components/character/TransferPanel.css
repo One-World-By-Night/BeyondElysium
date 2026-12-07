@@ -21,6 +21,19 @@
 	font-size: 0.85rem;
 }
 
+.be-transfer-panel__form label.be-transfer-panel__keep-current-option {
+	flex-direction: row;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+@media ( max-width: 768px ), ( pointer: coarse ) {
+
+	.be-transfer-panel__form label.be-transfer-panel__keep-current-option {
+		min-height: var(--be-tap);
+	}
+}
+
 .be-transfer-panel__form input {
 	padding: 0.4rem 0.5rem;
 	border: 1px solid var(--be-gray-14);

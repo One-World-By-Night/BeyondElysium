@@ -21,6 +21,9 @@ class Join_Request {
 	 * @return bool
 	 */
 	public static function open_on( object $game ): bool {
+		if ( \BeyondElysium\Services\Visits_Only::is_on( $game ) ) {
+			return false;
+		}
 		return ! isset( $game->settings->join_requests ) || (bool) $game->settings->join_requests;
 	}
 

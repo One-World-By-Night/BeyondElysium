@@ -18,6 +18,7 @@ use BeyondElysium\Services\GV_Binary_Reader;
 use BeyondElysium\Services\Keep_Current;
 use BeyondElysium\Services\Sheet_Verification;
 use BeyondElysium\Services\St_Visibility;
+use BeyondElysium\Services\Visits_Only;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -107,6 +108,27 @@ class Submissions_Controller extends Base_Controller {
 	}
 
 	/**
+	 * The refusal a visits-only chronicle gives a file a player sends in, or null when this chronicle takes them.
+	 *
+	 * @param object $game A games row.
+	 * @return \WP_Error|null
+	 */
+	private function visits_only_refusal( object $game ): ?\WP_Error {
+		if ( ! Visits_Only::is_on( $game ) ) {
+			return null;
+		}
+		return $this->error(
+			'visits_only',
+			sprintf(
+				/* translators: %s: the chronicle's name */
+				__( '%s holds visits only. A character visits from its home chronicle, sent by a Storyteller there.', 'beyond-elysium' ),
+				$game->name
+			),
+			403
+		);
+	}
+
+	/**
 	 * Reads an uploaded Grapevine file and reports what it holds.
 	 *
 	 * @param \WP_REST_Request $request
@@ -116,6 +138,10 @@ class Submissions_Controller extends Base_Controller {
 		$game = $this->resolve_game( $request['game_slug'] );
 		if ( is_wp_error( $game ) ) {
 			return $game;
+		}
+		$closed = $this->visits_only_refusal( $game );
+		if ( $closed !== null ) {
+			return $closed;
 		}
 
 		$read = $this->read_upload( $request );
@@ -156,6 +182,10 @@ class Submissions_Controller extends Base_Controller {
 		$game = $this->resolve_game( $request['game_slug'] );
 		if ( is_wp_error( $game ) ) {
 			return $game;
+		}
+		$closed = $this->visits_only_refusal( $game );
+		if ( $closed !== null ) {
+			return $closed;
 		}
 
 		$arrival = (string) $request->get_param( 'arrival' );
@@ -431,6 +461,10 @@ class Submissions_Controller extends Base_Controller {
 		}
 		if ( $pre->state !== 'waiting' ) {
 			return $this->error( 'submission_already_answered', __( 'This sheet was already answered by someone else. Reload to see where it stands.', 'beyond-elysium' ), 409 );
+		}
+		$closed = $this->visits_only_refusal( $game );
+		if ( $closed !== null ) {
+			return $closed;
 		}
 
 		$stored    = json_decode( (string) $pre->parsed, true );

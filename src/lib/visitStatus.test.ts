@@ -1,6 +1,7 @@
 import {
 	alsoActiveAt,
 	travellingBadgeLabel,
+	visitReadOnlyNote,
 	visitSummary,
 	visitingFromSummary,
 } from './visitStatus';
@@ -125,5 +126,25 @@ describe( 'travellingBadgeLabel', () => {
 				visit( { unreachable_since: '2026-10-01 00:00:00' } ),
 			] )
 		).toBe( "Can't reach a visit" );
+	} );
+} );
+
+describe( 'visitReadOnlyNote', () => {
+	it( 'says a visitor is read-only when the chronicle holds visits only and home does not keep it current', () => {
+		expect( visitReadOnlyNote( true, visitingFrom() ) ).toBe(
+			'It is read-only here until it is kept current with home.'
+		);
+	} );
+
+	it( 'says nothing once home keeps the visitor current', () => {
+		expect(
+			visitReadOnlyNote( true, visitingFrom( { keep_current: true } ) )
+		).toBeNull();
+	} );
+
+	it( 'says nothing in an ordinary chronicle or for a character that is not visiting', () => {
+		expect( visitReadOnlyNote( false, visitingFrom() ) ).toBeNull();
+		expect( visitReadOnlyNote( true, null ) ).toBeNull();
+		expect( visitReadOnlyNote( true, undefined ) ).toBeNull();
 	} );
 } );

@@ -29,7 +29,7 @@ What you see here depends on whether this character has any open visits, and fro
 - **Ask to keep current**, if neither side has - home's own Storytellers agree to it from here or from their own copy, whichever side asks.
 - Once home has asked: **Agree to keep current**. Once agreed: **Turn off keep current**, which tells home too.
 - A kept-current visit also shows **Share a note with home** (a free-text message, no sheet effect - see [Common tasks](#send-a-free-text-note-home) below) and an **Update log**, listing when a sheet update last landed and what it changed.
-- While **visiting**: **Send home** and **Keep for good**.
+- While **visiting**: **Send home** and **Keep for good** - on a chronicle that [takes visits only](chronicle-setup.md), **Send home** alone.
 
 An "Also active at ..." notice appears above the character's header any time it has an open visit elsewhere, whether or not this panel is open; a locally-hosted visiting character gets its own "Visiting from ..." notice instead. The character roster carries the same signal as a badge on the character's name - "Also active elsewhere," or "Can't reach a visit" once one has gone quiet.
 
@@ -39,8 +39,9 @@ An "Also active at ..." notice appears above the character's header any time it 
 
 1. Open the character's Sheet, pick **Send Sheet**, and click **Go**.
 2. Fill in **Host site URL** and **Host chronicle slug** if you know them, or leave both blank to just download the file.
-3. Click **Initiate Transfer**.
-4. If you left the host fields blank, click **Download transfer document** and send the file to the other chronicle yourself.
+3. Tick **Keep current** if the host's copy should follow this one as you change the character. A chronicle that [takes visits only](chronicle-setup.md) needs it.
+4. Click **Initiate Transfer**.
+5. If you left the host fields blank, click **Download transfer document** and send the file to the other chronicle yourself.
 
 ### Cancel a visit you haven't sent yet
 
@@ -80,6 +81,7 @@ An "Also active at ..." notice appears above the character's header any time it 
 - **Both ends approve.** Sending is your own approval on the home side. Nothing is added to the other chronicle until one of their Storytellers reviews the offer and accepts it - there's no automatic acceptance, no matter who sends it.
 - **A visit never takes the character away.** It stays active in your own chronicle the whole time a visit is open elsewhere - it can be active at any number of chronicles at once, one visit per host.
 - **Keeping current needs both sides.** Either side can ask; the visit only starts actually syncing once the other side agrees. Turning it off, from either side, tells the other and stops it immediately.
+- **A chronicle that takes visits only never keeps a visitor.** It takes a visit only when it is kept current with home: the home side is told to tick **Keep current** and send again, and accepting an offer agrees to keep current at once. **Keep for good** is refused there, and when home releases the character the visit just ends and the character goes home. If keep current is turned off, from either side, the host's copy is read-only to everyone until it is on again or the visit ends.
 - **A kept-current host's own edits don't land directly.** While a visit is kept current and agreed, the host's copy is read-only to a player there - a Storyteller's own change or XP award still goes through, but is forwarded to home as a pending change rather than applied locally. A host's free-text note works the same way.
 - **A returning character shows what changed.** When a character comes back to a chronicle that already holds a copy of them, the review lists what's different - details, experience totals, and every trait added, removed, or changed - so you know what accepting will do before you do it.
 - **A transfer carries the sheet, items, and locations - not everything.** Equipment and Locations connect to the receiving chronicle's own catalog by name; boons stay in the character's import history rather than being recreated. Portraits, sheet style, plot history, and the background-use ledger don't travel.
@@ -92,6 +94,7 @@ An "Also active at ..." notice appears above the character's header any time it 
 ## Troubleshooting
 
 - **"This character already has an open outbound transfer."** It already has an open visit to that same host - finish or cancel it before sending there again. A visit to a *different* host is unaffected; any number can be open at once.
+- **"[Chronicle] takes visits kept current with home only. Tick Keep current and send again."** The host takes visits only. Click **Cancel transfer** on the offer that was turned away, tick **Keep current** on the **Initiate Transfer** form and send again.
 - **"This character's creature type has no Grapevine equivalent, so it cannot be exported or transferred."** This creature type has no matching export format. Nothing can be done from here.
 - **The host never confirmed anything.** The document downloads regardless, so you can still send it yourself - the host site may be unreachable, or the transfer may be waiting for their Storytellers under their own Waiting for Review.
 - **Accept Transfer won't click.** The review still has decisions outstanding - the count needed is shown; make each one first.

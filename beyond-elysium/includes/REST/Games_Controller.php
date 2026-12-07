@@ -450,6 +450,9 @@ class Games_Controller extends Base_Controller {
 					$incoming['enabled_factions']
 				);
 			}
+			if ( array_key_exists( 'visits_only', $incoming ) ) {
+				$incoming['visits_only'] = filter_var( $incoming['visits_only'], FILTER_VALIDATE_BOOLEAN );
+			}
 			if ( isset( $incoming['demo'] ) ) {
 				$demo_error = self::validate_demo_settings( $incoming['demo'] );
 				if ( $demo_error !== null ) {

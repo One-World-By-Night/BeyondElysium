@@ -12,7 +12,7 @@ My Chronicle → **Send a Grapevine file** (beside **+ New Character** on the Ch
 
 ## The screen
 
-- **Chronicle** - every chronicle on the site, grouped into **Your chronicles** and **Other chronicles**. A link from a Storyteller starts you on their chronicle already.
+- **Chronicle** - every chronicle on the site that takes a file, grouped into **Your chronicles** and **Other chronicles**. A link from a Storyteller starts you on their chronicle already.
 - **Grapevine file** - pick a `.gex` file. Nothing is sent yet - this just reads it.
 - Once read: the character it holds (or, for a file with several, a list to pick yours from), each with a reason if it can't be sent to this chronicle.
 - **Are you joining or visiting?** - **Joining** the chronicle for good, or **Visiting for a game** (with an optional **Home chronicle** to tell the Storyteller where you're from, and a **Keep this current with my home chronicle** checkbox).
@@ -48,6 +48,7 @@ My Chronicle → **Send a Grapevine file** (beside **+ New Character** on the Ch
 - **Accepting makes you a player there.** Once accepted, the character is yours in that chronicle - active immediately, since a Storyteller's acceptance is itself the approval.
 - **A verification code travels with the file, if it has one.** A `.gex` exported from Beyond Elysium with its verification code included lets the Storyteller see whether it still matches what was exported.
 - **"Keep this current" only applies to a visit, and only really works with a verified file.** It asks the host, once it accepts you, to try pairing the character with its real home so the two copies stay in sync - that only succeeds if the file carries a verification code pointing at a real, reachable home chronicle. Without one, the request is recorded but nothing can actually be paired.
+- **A chronicle that takes visits only isn't on the list.** Its characters visit from home, sent by a Storyteller there, so a file from a player is refused - see [Send Sheet](transfer.md).
 - **An unanswered file expires after 60 days.**
 
 ## Troubleshooting
@@ -56,6 +57,7 @@ My Chronicle → **Send a Grapevine file** (beside **+ New Character** on the Ch
 - **"This file doesn't hold a character."** The file parsed, but has nothing in it to send.
 - **"This isn't a Grapevine exchange file." / "This is a whole game file."** Export just your character as a `.gex` exchange file from Grapevine, not a whole chronicle file.
 - **"This file is larger than 5 MB."** Export just your character, not everything.
+- **"[Chronicle] holds visits only. A character visits from its home chronicle, sent by a Storyteller there."** That chronicle doesn't take a player's own file. Ask your home chronicle's Storyteller to send your character as a visit.
 - **A character shows a reason instead of a Send option.** That creature type, or one of its values, isn't allowed in this chronicle right now.
 - **I don't see this page at all.** It needs a signed-in account - anyone has one.
 

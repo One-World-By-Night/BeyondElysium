@@ -9,6 +9,7 @@ import BlockEditor from '../editors/BlockEditor';
 import CartMeter from './CartMeter';
 import TraitPanel from './TraitPanel';
 import { compendiumHref } from '../../lib/compendiumLinks';
+import { useVisitsOnly } from '../../lib/useVisitsOnly';
 import CreationTallyPanel from './CreationTallyPanel';
 import HelpButton from '../shared/HelpButton';
 import AssigneePicker from '../shared/AssigneePicker';
@@ -122,6 +123,12 @@ export function CharacterEditor( {
 	const [ creating, setCreating ] = useState( false );
 	const [ createError, setCreateError ] = useState< string | null >( null );
 	const [ createIsNpc, setCreateIsNpc ] = useState( startAsNpc );
+	const visitsOnly = useVisitsOnly( gameSlug );
+	useEffect( () => {
+		if ( visitsOnly ) {
+			setCreateIsNpc( true );
+		}
+	}, [ visitsOnly ] );
 	const [ createExistingCharacter, setCreateExistingCharacter ] =
 		useState( false );
 	// Whether a new NPC is created as a Quick or a Full one.
@@ -477,6 +484,7 @@ export function CharacterEditor( {
 								id="be-character-editor-is-npc"
 								type="checkbox"
 								checked={ createIsNpc }
+								disabled={ visitsOnly }
 								onChange={ ( e ) =>
 									setCreateIsNpc( e.target.checked )
 								}
@@ -777,7 +785,9 @@ export function CharacterEditor( {
 							<input
 								type="checkbox"
 								checked={ isNpc }
-								disabled={ savingNpc }
+								disabled={
+									savingNpc || ( visitsOnly && isNpc )
+								}
 								onChange={ ( e ) =>
 									toggleNpc( e.target.checked )
 								}

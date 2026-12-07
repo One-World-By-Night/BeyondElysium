@@ -40,6 +40,7 @@ import HelpButton from '../shared/HelpButton';
 import { AppFrame } from '../app/AppFrame';
 import { NoticeBell } from '../app/NoticeBell';
 import { isAppLayout, otherPage } from '../../lib/appNav';
+import { useVisitsOnly } from '../../lib/useVisitsOnly';
 import './StorytellerToolkitPage.css';
 
 export function StorytellerToolkitPage() {
@@ -158,6 +159,7 @@ export function StorytellerToolkitPage() {
 		// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, [ tabs.map( ( t ) => t.key ).join( ',' ) ] );
 
+	const visitsOnly = useVisitsOnly( gameSlug );
 	const ready = !! gameSlug && capabilitiesFor === gameSlug;
 
 	const switcher = (
@@ -222,15 +224,21 @@ export function StorytellerToolkitPage() {
 						{ tab === STORYTELLER_TABS.characters && (
 							<>
 								<p className="be-storyteller-toolkit-page__new-character">
-									<a
-										className="be-storyteller-toolkit-page__new-character-link"
-										href={ newCharacterUrl( gameSlug ) }
-									>
-										{ __(
-											'+ New Character',
-											'beyond-elysium'
-										) }
-									</a>{ ' ' }
+									{ ! visitsOnly && (
+										<>
+											<a
+												className="be-storyteller-toolkit-page__new-character-link"
+												href={ newCharacterUrl(
+													gameSlug
+												) }
+											>
+												{ __(
+													'+ New Character',
+													'beyond-elysium'
+												) }
+											</a>{ ' ' }
+										</>
+									) }
 									<a
 										className="be-storyteller-toolkit-page__new-character-link"
 										href={ newCharacterUrl( gameSlug, {

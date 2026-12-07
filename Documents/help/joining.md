@@ -53,11 +53,12 @@ Open [My Chronicle](my-chronicle.md) and use **Chronicles you can ask to join**,
 - **Three asks a day per chronicle.** After asking three times in a day, a fourth is refused until the next day, even if you withdrew the others.
 - **Starting a character or sending a file doesn't need a message first.** Each is its own complete way to ask; you don't have to send a message and then also start a character.
 - **A network account becomes a subscriber on this site the moment you ask**, even before a Storyteller answers - that's what lets the character editor and the build tally work for you as an applicant.
+- **A chronicle that takes visits only has no join requests.** Its own characters are NPCs, and a player's character visits from its home chronicle instead - see [Send Sheet](transfer.md).
 - **Approval is the moment you become a player.** Nothing is granted while a request, a character, or a file is still waiting.
 
 ## Troubleshooting
 
-- **The chronicle I want isn't listed.** It may have turned join requests off, or you may already be a member of it.
+- **The chronicle I want isn't listed.** It may have turned join requests off, it may take visits only, or you may already be a member of it.
 - **"This chronicle is not taking join requests right now."** Its Storytellers turned the switch off. Ask them directly.
 - **"You already have a request waiting for this chronicle."** Open the Join panel - the waiting view with **Withdraw** is there instead of the ask form.
 - **"You are already a member of this chronicle."** Check [My Chronicle](my-chronicle.md)'s own chronicle dropdown; it's already there.

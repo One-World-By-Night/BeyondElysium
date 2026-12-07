@@ -4555,7 +4555,8 @@ export const transfers = ( gameSlug: string ) => ( {
 	initiate: (
 		characterId: number,
 		hostSite?: string,
-		hostSlug?: string
+		hostSlug?: string,
+		keepCurrent?: boolean
 	): Promise< InitiateTransferResponse > =>
 		apiFetch( {
 			path: `${ BASE }/${ gameSlug }/transfers/outbound`,
@@ -4564,6 +4565,7 @@ export const transfers = ( gameSlug: string ) => ( {
 				character_id: characterId,
 				host_site: hostSite ?? '',
 				host_slug: hostSlug ?? '',
+				keep_current: keepCurrent ? 1 : 0,
 			},
 		} ),
 

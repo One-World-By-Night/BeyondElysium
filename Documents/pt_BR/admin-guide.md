@@ -129,6 +129,16 @@ Um HST pode deixar os seus Narradores enviarem uma mudança que precisa de um Co
 - **A leitura de volta.** Uma tarefa a cada hora (`be_coordinator_check`, no máximo vinte pedidos, um segundo entre eles, parando no primeiro que o Kit não responder) lê cada pedido enviado como o Narrador que o enviou. Aplica a mudança quando o pedido chega à Revisão do Arquivista, e a rejeita quando o Kit a nega ou cancela.
 - **A demonstração** mostra o que seria registrado e não registra nada.
 
+## Crônicas Só de Visitas
+
+Uma crônica pode guardar só os próprios NPCs, com personagens de jogadores chegando em visita da crônica de origem. A chave é `settings.visits_only` (Configuração da Crônica → **Só visitas**, `be_manage_games`, desligada por padrão; um HST a vê somente leitura). Os personagens que já estão na crônica não são tocados quando ela liga ou desliga.
+
+- **Visitas.** Uma oferta precisa pedir para manter atualizado, e aceitá-la já concorda em manter atualizado. Com manter atualizado desligado, a cópia da anfitriã é somente leitura para todos até ser ligado de novo ou a visita terminar. **Manter permanentemente** é recusado, e uma liberação da origem encerra a visita na anfitriã em vez de fazer a anfitriã ficar com o personagem.
+- **Personagens.** Pedidos para entrar são recusados seja qual for a chave de entrada, e arquivos do Grapevine que um jogador envia também. Só um Narrador com `be_manage_characters` cria um personagem aqui, todo um NPC; a marca de NPC não pode ser removida, um personagem não pode ser atribuído a uma conta fora dos Narradores desta crônica, e uma Importação traz todo personagem como NPC.
+- **Sem mudança.** Os NPCs desta crônica visitam outras crônicas como sempre visitaram.
+
+Veja [Configuração da Crônica](help/chronicle-setup.md) e [Enviar Ficha](help/transfer.md).
+
 ## Tradução de Termos do Catálogo
 
 Em **Beyond Elysium → Configuração do Sistema → Traduções**, uma tela gerencia a tradução de todo termo do catálogo - nomes de traços, nomes de poderes, rótulos e opções de campos de identidade - para os idiomas de que uma crônica de fato precisa. Isto é separado da tradução da própria interface do plugin (os rótulos, botões e mensagens de que a interface é feita, que se instalam por um pacote de idioma comum do WordPress): um termo do catálogo como "Fortitude" ou "Alertness" nunca aparece como uma sequência literal em nenhum arquivo-fonte, só como uma linha do banco de dados, então o `wp i18n make-pot` nunca pode vê-lo e um arquivo `.po` nunca pode levá-lo.

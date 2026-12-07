@@ -36,6 +36,10 @@ export interface Transfer {
 	delivered_at: string | null;
 	unreachable_since: string | null;
 	update_log: UpdateLogEntry[];
+	/**
+	 * Present on the rows of a chronicle's own list: whether that chronicle holds visits only.
+	 */
+	visits_only?: boolean;
 }
 
 /**

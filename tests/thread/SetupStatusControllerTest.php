@@ -311,8 +311,8 @@ class SetupStatusControllerTest extends WP_UnitTestCase {
 		$this->assertSame( 'ok', $this->status_of( 'catalog_customisation' ) );
 	}
 
-	public function test_the_five_setting_rows_read_info_until_the_chronicle_sets_something(): void {
-		foreach ( [ 'plot_features', 'branding', 'faction_restrictions', 'purchase_lists', 'grapevine_files' ] as $id ) {
+	public function test_the_setting_rows_read_info_until_the_chronicle_sets_something(): void {
+		foreach ( [ 'plot_features', 'visits_only', 'branding', 'faction_restrictions', 'purchase_lists', 'grapevine_files' ] as $id ) {
 			$this->assertSame( 'info', $this->status_of( $id ), $id );
 		}
 	}
@@ -375,21 +375,21 @@ class SetupStatusControllerTest extends WP_UnitTestCase {
 	public function test_the_summary_counts_every_row_and_the_rows_there_are_to_do(): void {
 		$summary = $this->dispatch( $this->admin_id )->get_data()['summary'];
 
-		$this->assertSame( 21, $summary['total'] );
+		$this->assertSame( 22, $summary['total'] );
 		$this->assertSame( $summary['total'], $summary['attention'] + $summary['ok'] + $summary['info'] );
 
 		Game::update( $this->game_slug, [ 'settings' => [ 'accent_color' => '#123456' ] ] );
 		$after = $this->dispatch( $this->admin_id )->get_data()['summary'];
 		$this->assertSame( $summary['ok'] + 1, $after['ok'] );
-		$this->assertSame( 21, $after['total'] );
+		$this->assertSame( 22, $after['total'] );
 	}
 
 	public function test_the_demo_chronicles_own_row_is_not_something_to_do(): void {
 		$data = $this->dispatch_for_game( $this->admin_id, 'be-demo' )->get_data();
 
-		$this->assertCount( 22, $data['items'] );
-		$this->assertSame( 21, $data['summary']['total'], 'the demo row asks for nothing' );
-		$this->assertSame( 22, $data['summary']['attention'] + $data['summary']['ok'] + $data['summary']['info'] );
+		$this->assertCount( 23, $data['items'] );
+		$this->assertSame( 22, $data['summary']['total'], 'the demo row asks for nothing' );
+		$this->assertSame( 23, $data['summary']['attention'] + $data['summary']['ok'] + $data['summary']['info'] );
 	}
 
 	public function test_an_hst_can_act_on_the_setting_rows_a_site_administrator_does_not_have_to_be_for(): void {
@@ -402,6 +402,7 @@ class SetupStatusControllerTest extends WP_UnitTestCase {
 			$this->assertTrue( $this->row( $items, $id )['actionable'], $id );
 		}
 		$this->assertFalse( $this->row( $items, 'plot_features' )['actionable'], 'Plot features stay a site administrator\'s alone' );
+		$this->assertFalse( $this->row( $items, 'visits_only' )['actionable'], 'Visits only stays a site administrator\'s alone' );
 	}
 
 	public function test_an_ast_reads_the_setting_rows_and_can_only_copy_the_grapevine_link(): void {
@@ -411,7 +412,7 @@ class SetupStatusControllerTest extends WP_UnitTestCase {
 
 		$items = $this->dispatch( $ast_id )->get_data()['items'];
 
-		foreach ( [ 'purchase_lists', 'faction_restrictions', 'branding', 'plot_features' ] as $id ) {
+		foreach ( [ 'purchase_lists', 'faction_restrictions', 'branding', 'plot_features', 'visits_only' ] as $id ) {
 			$this->assertFalse( $this->row( $items, $id )['actionable'], $id );
 		}
 		$this->assertTrue( $this->row( $items, 'grapevine_files' )['actionable'] );

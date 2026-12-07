@@ -642,7 +642,7 @@ class Change_Engine {
 
 		// A permanent spend lowers one pool's permanent rating by one, the change itself costing nothing.
 		if ( $change->change_type === 'pool_permanent_spent' ) {
-			if ( ! self::apply_permanent_spend( $character, $change ) ) {
+			if ( Visits_Only::copy_locked( $character ) || ! self::apply_permanent_spend( $character, $change ) ) {
 				Transaction::rollback( $savepoint );
 				return false;
 			}
@@ -715,6 +715,12 @@ class Change_Engine {
 				Keep_Current::notify_pairing_accepted( $visit, (string) ( $data['host_uuid'] ?? '' ) );
 			}
 			return true;
+		}
+
+		// A visiting copy on a visits-only chronicle takes no change here until its home keeps it current.
+		if ( Visits_Only::copy_locked( $character ) ) {
+			Transaction::rollback( $savepoint );
+			return false;
 		}
 
 		// A change on a visiting copy whose own home keeps it current is forwarded there instead of applied here.

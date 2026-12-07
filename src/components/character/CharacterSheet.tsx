@@ -29,7 +29,12 @@ import { stackableProseTables } from '../../lib/stackableProseTables';
 import { canIn } from '../../lib/chronicleCapabilities';
 import { sectionCount } from '../../lib/sectionTotal';
 import { readCollapsed, setCollapsed } from '../../lib/panelCollapse';
-import { alsoActiveAt, visitingFromSummary } from '../../lib/visitStatus';
+import {
+	alsoActiveAt,
+	visitingFromSummary,
+	visitReadOnlyNote,
+} from '../../lib/visitStatus';
+import { useVisitsOnly } from '../../lib/useVisitsOnly';
 import { heldTraits } from '../../lib/heldTraits';
 import { traitLabel } from '../../lib/traitPanel';
 import { useCharacterSheet } from '../../lib/useCharacterSheet';
@@ -71,6 +76,7 @@ export function CharacterSheet( {
 		gameSlug,
 		templateType
 	);
+	const visitsOnly = useVisitsOnly( gameSlug );
 
 	// This same component also renders the dedicated print-canvas page, using these URL params.
 	const urlParams = new URLSearchParams( window.location.search );
@@ -315,7 +321,15 @@ export function CharacterSheet( {
 					className="be-character-sheet__chrome be-character-sheet__travelling-notice"
 					role="status"
 				>
-					{ visitingFromSummary( character.visiting_from ) }
+					{ [
+						visitingFromSummary( character.visiting_from ),
+						visitReadOnlyNote(
+							visitsOnly,
+							character.visiting_from
+						),
+					]
+						.filter( Boolean )
+						.join( ' ' ) }
 				</div>
 			) }
 

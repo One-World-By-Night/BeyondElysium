@@ -7,6 +7,7 @@ import { useEffect, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 import type { CSSProperties } from 'react';
 import { useChronicleSwitcher } from '../../lib/useChronicleSwitcher';
+import { useVisitsOnly } from '../../lib/useVisitsOnly';
 import { ChronicleSwitcher } from '../shared/ChronicleSwitcher';
 import { JoinChronicle } from '../game/JoinChronicle';
 import { DiscordLinkPanel } from '../game/DiscordLinkPanel';
@@ -97,6 +98,7 @@ export function MyChroniclePage() {
 	} );
 	const [ appLayout ] = useState( isAppLayout );
 	const creatureTypes = useCreatureTypeNames( appLayout ? gameSlug : '' );
+	const visitsOnly = useVisitsOnly( gameSlug );
 
 	const [ reportCharacters, setReportCharacters ] = useState< Character[] >(
 		[]
@@ -303,28 +305,30 @@ export function MyChroniclePage() {
 
 					{ tab === PLAYER_TABS.characters && (
 						<>
-							<p className="be-my-chronicle-page__new-character">
-								<a href={ builderUrl( gameSlug ) }>
-									{ __(
-										'+ New Character',
-										'beyond-elysium'
-									) }
-								</a>{ ' ' }
-								<a
-									href={ playerTabUrl(
-										PLAYER_TABS.sendFile
-									) }
-									onClick={ ( e ) => {
-										e.preventDefault();
-										setTab( PLAYER_TABS.sendFile );
-									} }
-								>
-									{ __(
-										'Send a Grapevine file',
-										'beyond-elysium'
-									) }
-								</a>
-							</p>
+							{ ! visitsOnly && (
+								<p className="be-my-chronicle-page__new-character">
+									<a href={ builderUrl( gameSlug ) }>
+										{ __(
+											'+ New Character',
+											'beyond-elysium'
+										) }
+									</a>{ ' ' }
+									<a
+										href={ playerTabUrl(
+											PLAYER_TABS.sendFile
+										) }
+										onClick={ ( e ) => {
+											e.preventDefault();
+											setTab( PLAYER_TABS.sendFile );
+										} }
+									>
+										{ __(
+											'Send a Grapevine file',
+											'beyond-elysium'
+										) }
+									</a>
+								</p>
+							) }
 							<CharacterList
 								key={ gameSlug }
 								gameSlug={ gameSlug }

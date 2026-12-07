@@ -36,6 +36,7 @@ class Setup_Status {
 			self::row_sheet_templates( $game ),
 			self::row_downtime_and_rumors( $game ),
 			self::row_plot_features( $game ),
+			self::row_visits_only( $game ),
 			self::row_branding( $game ),
 			self::row_faction_restrictions( $game ),
 			self::row_purchase_lists( $game ),
@@ -470,6 +471,39 @@ class Setup_Status {
 			'detail' => $on
 				? __( 'Faction Goals, plot categories and timeline dates are on.', 'beyond-elysium' )
 				: __( 'Off. Turn on to add Faction Goals, plot categories and timeline dates.', 'beyond-elysium' ),
+			'fix'    => [ 'kind' => 'inline', 'capability' => 'be_manage_games' ],
+		];
+	}
+
+	/**
+	 * @return array<string,mixed>
+	 */
+	private static function row_visits_only( object $game ): array {
+		$on   = Visits_Only::is_on( $game );
+		$held = $on ? Visits_Only::own_player_character_count( $game ) : 0;
+
+		if ( ! $on ) {
+			$detail = __( 'Off. Turn on for a chronicle that holds only its own NPCs, with player characters visiting from their home chronicle.', 'beyond-elysium' );
+		} elseif ( $held > 0 ) {
+			$detail = sprintf(
+				/* translators: %d: how many of this chronicle's own characters are not NPCs */
+				_n(
+					'Visits only. Its own characters are NPCs and player characters visit from home. %d character here is not an NPC and stays as it is.',
+					'Visits only. Its own characters are NPCs and player characters visit from home. %d characters here are not NPCs and stay as they are.',
+					$held,
+					'beyond-elysium'
+				),
+				$held
+			);
+		} else {
+			$detail = __( 'Visits only. Its own characters are NPCs and player characters visit from home.', 'beyond-elysium' );
+		}
+
+		return [
+			'id'     => 'visits_only',
+			'status' => $on ? 'ok' : 'info',
+			'title'  => __( 'Visits only', 'beyond-elysium' ),
+			'detail' => $detail,
 			'fix'    => [ 'kind' => 'inline', 'capability' => 'be_manage_games' ],
 		];
 	}

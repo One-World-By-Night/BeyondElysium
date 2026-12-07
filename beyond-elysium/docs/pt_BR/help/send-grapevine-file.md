@@ -12,7 +12,7 @@ Minha Crônica → **Enviar um arquivo do Grapevine** (ao lado de **+ Novo Perso
 
 ## A tela
 
-- **Crônica** - toda crônica do site, agrupada em **Suas crônicas** e **Outras crônicas**. Um link de um Narrador começa você na crônica dele já escolhida.
+- **Crônica** - toda crônica do site que recebe um arquivo, agrupada em **Suas crônicas** e **Outras crônicas**. Um link de um Narrador começa você na crônica dele já escolhida.
 - **Arquivo do Grapevine** - escolha um arquivo `.gex`. Nada é enviado ainda - isto só o lê.
 - Depois de lido: o personagem que ele contém (ou, para um arquivo com vários, uma lista para você escolher o seu), cada um com um motivo se não pode ser enviado a esta crônica.
 - **Você está entrando ou visitando?** - **Entrando** na crônica de vez, ou **Visitando para um jogo** (com uma **Crônica de origem** opcional para dizer ao Narrador de onde você vem, e uma caixa **Manter isto atualizado com minha crônica de origem**).
@@ -48,6 +48,7 @@ Minha Crônica → **Enviar um arquivo do Grapevine** (ao lado de **+ Novo Perso
 - **Aceitar faz de você jogador lá.** Depois de aceito, o personagem é seu naquela crônica - ativo na hora, já que a aceitação de um Narrador é em si a aprovação.
 - **Um código de verificação viaja com o arquivo, se ele tem um.** Um `.gex` exportado do Beyond Elysium com o código de verificação incluído deixa o Narrador ver se ele ainda combina com o que foi exportado.
 - **"Manter isto atualizado" só vale para uma visita, e só funciona de verdade com um arquivo verificado.** Ele pede ao anfitrião, depois que aceita você, que tente parear o personagem com o lar verdadeiro dele para que as duas cópias fiquem em sincronia - isso só dá certo se o arquivo traz um código de verificação apontando para uma crônica de origem real e alcançável. Sem um, o pedido é registrado, mas nada pode ser pareado de fato.
+- **Uma crônica que só recebe visitas não está na lista.** Os personagens dela visitam a partir da origem, enviados por um Narrador de lá, então um arquivo de um jogador é recusado - veja [Enviar Ficha](transfer.md).
 - **Um arquivo sem resposta expira em 60 dias.**
 
 ## Solução de problemas
@@ -56,6 +57,7 @@ Minha Crônica → **Enviar um arquivo do Grapevine** (ao lado de **+ Novo Perso
 - **"Este arquivo não contém um personagem."** O arquivo foi lido, mas não tem nada nele para enviar.
 - **"Este não é um arquivo de intercâmbio do Grapevine." / "Este é um arquivo de jogo completo."** Exporte só o seu personagem como um arquivo de intercâmbio `.gex` do Grapevine, não um arquivo de crônica inteiro.
 - **"Este arquivo tem mais de 5 MB."** Exporte só o seu personagem, não tudo.
+- **"[Crônica] só recebe visitas. Um personagem visita a partir da crônica de origem, enviado por um Narrador de lá."** Essa crônica não recebe o arquivo do próprio jogador. Peça ao Narrador da sua crônica de origem que envie o seu personagem como visita.
 - **Um personagem mostra um motivo em vez de uma opção Enviar.** Esse tipo de criatura, ou um dos valores dele, não é permitido nesta crônica no momento.
 - **Não vejo esta página de jeito nenhum.** Ela precisa de uma conta autenticada - qualquer pessoa tem uma.
 

@@ -7,7 +7,11 @@ import { __, sprintf } from '@wordpress/i18n';
 import api from '../../api/client';
 import { readGameSlugFromUrl } from '../../lib/useChronicleSwitcher';
 import { characterSheetUrl } from '../../lib/pluginPages';
-import { otherChroniclesFor } from '../../lib/sendGrapevineFile';
+import {
+	chroniclesTakingFiles,
+	myChroniclesTakingFiles,
+	otherChroniclesFor,
+} from '../../lib/sendGrapevineFile';
 import { pickList } from '../../lib/searchableSelect';
 import { SearchableSelect } from '../shared/SearchableSelect';
 import type { MyGame, Game } from '../../types';
@@ -182,11 +186,16 @@ export function SendGrapevineFile() {
 		}
 	}
 
-	const otherChronicles = otherChroniclesFor( myChronicles, allChronicles );
+	const openChronicles = chroniclesTakingFiles( allChronicles );
+	const myOpenChronicles = myChroniclesTakingFiles(
+		myChronicles,
+		allChronicles
+	);
+	const otherChronicles = otherChroniclesFor( myChronicles, openChronicles );
 	const chroniclePick = pickList( [
 		{
 			label: __( 'Your chronicles', 'beyond-elysium' ),
-			items: myChronicles.map( ( g ) => ( {
+			items: myOpenChronicles.map( ( g ) => ( {
 				key: g.slug,
 				label: g.name,
 			} ) ),

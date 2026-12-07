@@ -225,7 +225,14 @@ class Import_Controller extends Base_Controller {
 			$savepoint = Transaction::begin( 'be_import_commit' );
 
 			try {
-				$result = self::apply_import( (int) $game->id, $game->slug, $parsed, (string) $job['source_file'], $resolutions );
+				$result = self::apply_import(
+					(int) $game->id,
+					$game->slug,
+					$parsed,
+					(string) $job['source_file'],
+					$resolutions,
+					[ 'force_npc' => \BeyondElysium\Services\Visits_Only::is_on( $game ) ]
+				);
 			} catch ( \Throwable $e ) {
 				Transaction::rollback( $savepoint );
 				return $this->error( 'commit_failed', $e->getMessage(), 500 );
@@ -680,6 +687,9 @@ class Import_Controller extends Base_Controller {
 	 *                              player's own submission, not a Storyteller's upload - every
 	 *                              character created or overwritten is forced to that account
 	 *                              (never NPC, never a bare player_name, always active).
+	 *                              `force_npc` (bool): the chronicle only holds visits, so every character
+	 *                              created is an NPC held by no one or by a Storyteller here, and an
+	 *                              overwrite keeps the NPC flag it has.
 	 * @return array<string,mixed>
 	 */
 	public static function apply_import( int $game_id, string $game_slug, array $parsed, string $source_file, array $resolutions, array $options = [] ): array {
@@ -806,7 +816,8 @@ class Import_Controller extends Base_Controller {
 				$player_emails_by_name,
 				$trait_resolutions,
 				$action === 'overwrite' ? $existing : null,
-				isset( $options['submitted_by'] ) ? (int) $options['submitted_by'] : null
+				isset( $options['submitted_by'] ) ? (int) $options['submitted_by'] : null,
+				! empty( $options['force_npc'] )
 			);
 			foreach ( $imported['added_to_catalog'] as $object ) {
 				$created[ $object['type'] === 'item' ? 'items' : 'locations' ][] = [ 'id' => $object['id'], 'name' => $object['name'], 'action' => 'created' ];
@@ -965,9 +976,10 @@ class Import_Controller extends Base_Controller {
 	 * @param object|null            $existing A real duplicate row to update in place instead of creating a new character.
 	 * @param int|null               $submitted_by Set when the file came from this player's own submission: the character
 	 *                               always belongs to them, is never an NPC or a bare player_name, and starts active.
+	 * @param bool                   $force_npc The chronicle only holds visits: a new character is an NPC, and an overwrite keeps the flag it has.
 	 * @return array<string,mixed>
 	 */
-	private static function import_character( int $game_id, string $game_slug, array $character, string $source_file, array $player_emails_by_name, array $trait_resolutions, ?object $existing, ?int $submitted_by = null ): array {
+	private static function import_character( int $game_id, string $game_slug, array $character, string $source_file, array $player_emails_by_name, array $trait_resolutions, ?object $existing, ?int $submitted_by = null, bool $force_npc = false ): array {
 		$stack_slug = $character['race'];
 		$sheet_data = [];
 		$fuzzy_or_custom = [];
@@ -1067,6 +1079,15 @@ class Import_Controller extends Base_Controller {
 			$status      = 'active';
 			$is_npc      = false;
 			$narrator    = null;
+		}
+
+		if ( $force_npc ) {
+			$is_npc = $existing !== null ? (bool) $existing->is_npc : true;
+			$home   = Game::find_by_slug( $game_slug );
+			if ( $home !== null && ! \BeyondElysium\Services\Visits_Only::may_hold( $home, $wp_user_id ? (int) $wp_user_id : null ) ) {
+				$wp_user_id  = null;
+				$player_name = '';
+			}
 		}
 
 		if ( $existing !== null ) {

@@ -518,31 +518,34 @@ export function WaitingForReview( { gameSlug }: WaitingForReviewProps ) {
 														'beyond-elysium'
 													) }
 												</button>{ ' ' }
-												<button
-													type="button"
-													disabled={ working }
-													onClick={ () =>
-														act(
-															entry.row as Transfer,
-															'retain',
-															sprintf(
-																/* translators: %s: character name. */
-																__(
-																	'Keep %s in this chronicle for good?',
-																	'beyond-elysium'
-																),
-																nameOf(
-																	entry.row
+												{ ! ( entry.row as Transfer )
+													.visits_only && (
+													<button
+														type="button"
+														disabled={ working }
+														onClick={ () =>
+															act(
+																entry.row as Transfer,
+																'retain',
+																sprintf(
+																	/* translators: %s: character name. */
+																	__(
+																		'Keep %s in this chronicle for good?',
+																		'beyond-elysium'
+																	),
+																	nameOf(
+																		entry.row
+																	)
 																)
 															)
-														)
-													}
-												>
-													{ __(
-														'Keep for good',
-														'beyond-elysium'
-													) }
-												</button>
+														}
+													>
+														{ __(
+															'Keep for good',
+															'beyond-elysium'
+														) }
+													</button>
+												) }
 											</>
 										) : (
 											<>

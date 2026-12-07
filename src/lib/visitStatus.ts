@@ -98,3 +98,20 @@ export function visitingFromSummary( visitingFrom: VisitingFrom ): string {
 		visitingFrom.since
 	);
 }
+
+/**
+ * Why a visiting copy cannot be changed here: the chronicle only holds visits, and its home does not keep the
+ * character current. Null when the copy can be changed.
+ */
+export function visitReadOnlyNote(
+	visitsOnly: boolean,
+	visitingFrom: VisitingFrom | null | undefined
+): string | null {
+	if ( ! visitsOnly || ! visitingFrom || visitingFrom.keep_current ) {
+		return null;
+	}
+	return __(
+		'It is read-only here until it is kept current with home.',
+		'beyond-elysium'
+	);
+}

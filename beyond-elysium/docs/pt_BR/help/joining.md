@@ -53,11 +53,12 @@ Abra [Minha Crônica](my-chronicle.md) e use **Crônicas que você pode pedir pa
 - **Três pedidos por dia por crônica.** Depois de pedir três vezes num dia, um quarto é recusado até o dia seguinte, mesmo que você tenha retirado os outros.
 - **Começar um personagem ou enviar um arquivo não precisa de uma mensagem antes.** Cada um é um jeito completo de pedir; você não precisa enviar uma mensagem e depois também começar um personagem.
 - **Uma conta da rede vira assinante neste site no instante em que você pede**, antes mesmo de um Narrador responder - é isso que faz o editor de personagem e o cálculo da construção funcionarem para você como candidato.
+- **Uma crônica que só recebe visitas não tem pedidos para entrar.** Os personagens dela são NPCs, e o personagem de um jogador visita a partir da crônica de origem - veja [Enviar Ficha](transfer.md).
 - **A aprovação é o momento em que você vira jogador.** Nada é concedido enquanto um pedido, um personagem ou um arquivo ainda espera.
 
 ## Solução de problemas
 
-- **A crônica que eu quero não está na lista.** Ela pode ter desligado os pedidos de entrada, ou você pode já ser membro dela.
+- **A crônica que eu quero não está na lista.** Ela pode ter desligado os pedidos de entrada, pode só receber visitas, ou você pode já ser membro dela.
 - **"Esta crônica não está aceitando pedidos para entrar no momento."** Os Narradores dela desligaram a chave. Pergunte a eles diretamente.
 - **"Você já tem um pedido aguardando para esta crônica."** Abra o painel de entrada - a visão de espera com **Retirar** está lá no lugar do formulário de pedido.
 - **"Você já é membro desta crônica."** Confira a própria lista suspensa de crônicas de [Minha Crônica](my-chronicle.md); ela já está lá.

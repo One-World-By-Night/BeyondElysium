@@ -29,7 +29,7 @@ O que você vê aqui depende de este personagem ter visitas abertas e de qual la
 - **Pedir para manter atualizado**, se nenhum dos lados pediu - os próprios Narradores da origem concordam a partir daqui ou da cópia deles, seja qual for o lado que pede.
 - Depois que a origem pediu: **Aceitar manter atualizado**. Depois de aceito: **Desativar manter atualizado**, que avisa a origem também.
 - Uma visita mantida atualizada também mostra **Compartilhar uma nota com a crônica de origem** (uma mensagem de texto livre, sem efeito na ficha - veja [Tarefas comuns](#enviar-uma-nota-de-texto-livre-para-casa) abaixo) e um **Histórico de atualizações**, que lista quando uma atualização da ficha chegou por último e o que mudou.
-- Enquanto **visitando**: **Mandar para casa** e **Manter permanentemente**.
+- Enquanto **visitando**: **Mandar para casa** e **Manter permanentemente** - numa crônica que [só recebe visitas](chronicle-setup.md), só **Mandar para casa**.
 
 Um aviso "Também ativo em ..." aparece acima do cabeçalho do personagem sempre que ele tem uma visita aberta em outro lugar, esteja este painel aberto ou não; um personagem visitante hospedado localmente recebe no lugar o seu próprio aviso "Visitando de ...". A lista de personagens traz o mesmo sinal como um selo no nome do personagem - "Também ativo em outro lugar", ou "Não é possível contatar uma visita" depois que uma ficou em silêncio.
 
@@ -39,8 +39,9 @@ Um aviso "Também ativo em ..." aparece acima do cabeçalho do personagem sempre
 
 1. Abra a Ficha do personagem, escolha **Enviar Ficha** e clique em **Ir**.
 2. Preencha **URL do site anfitrião** e **Slug da crônica anfitriã** se souber, ou deixe os dois em branco para só baixar o arquivo.
-3. Clique em **Iniciar Transferência**.
-4. Se você deixou os campos da anfitriã em branco, clique em **Baixar documento de transferência** e envie o arquivo à outra crônica você mesmo.
+3. Marque **Manter atualizado** se a cópia da anfitriã deve acompanhar esta conforme você muda o personagem. Uma crônica que [só recebe visitas](chronicle-setup.md) exige isso.
+4. Clique em **Iniciar Transferência**.
+5. Se você deixou os campos da anfitriã em branco, clique em **Baixar documento de transferência** e envie o arquivo à outra crônica você mesmo.
 
 ### Cancelar uma visita que você ainda não enviou
 
@@ -80,6 +81,7 @@ Um aviso "Também ativo em ..." aparece acima do cabeçalho do personagem sempre
 - **Os dois lados aprovam.** Enviar é a sua própria aprovação do lado de origem. Nada é adicionado à outra crônica até um dos Narradores de lá revisar a oferta e aceitá-la - não há aceitação automática, não importa quem envia.
 - **Uma visita nunca tira o personagem.** Ele continua ativo na sua própria crônica o tempo todo em que uma visita está aberta em outro lugar - pode estar ativo em qualquer número de crônicas ao mesmo tempo, uma visita por anfitriã.
 - **Manter atualizado exige os dois lados.** Qualquer um pode pedir; a visita só começa a sincronizar de verdade depois que o outro lado concorda. Desligar, de qualquer lado, avisa o outro e para na hora.
+- **Uma crônica que só recebe visitas nunca fica com um visitante.** Ela só aceita uma visita mantida atualizada com a origem: o lado de origem é avisado para marcar **Manter atualizado** e enviar de novo, e aceitar uma oferta já concorda em manter atualizado. **Manter permanentemente** é recusado lá, e quando a origem libera o personagem a visita simplesmente termina e o personagem volta para casa. Se manter atualizado for desligado, de qualquer lado, a cópia da anfitriã fica somente leitura para todos até ser ligado de novo ou a visita terminar.
 - **As edições de uma anfitriã mantida atualizada não chegam direto.** Enquanto uma visita é mantida atualizada e combinada, a cópia da anfitriã é somente leitura para um jogador de lá - a mudança ou prêmio de XP de um Narrador ainda passa, mas é encaminhada à origem como uma mudança pendente em vez de aplicada localmente. A nota de texto livre de uma anfitriã funciona do mesmo jeito.
 - **Um personagem que volta mostra o que mudou.** Quando um personagem volta a uma crônica que já guarda uma cópia dele, a revisão lista o que é diferente - detalhes, totais de experiência e todo traço adicionado, removido ou mudado - para você saber o que aceitar vai fazer antes de fazê-lo.
 - **Uma transferência leva a ficha, os itens e os locais - não tudo.** Equipamento e Locais se ligam ao catálogo da própria crônica receptora pelo nome; os favores ficam no histórico de importação do personagem em vez de recriados. Retratos, estilo da ficha, histórico de tramas e o registro de usos de antecedente não viajam.
@@ -92,6 +94,7 @@ Um aviso "Também ativo em ..." aparece acima do cabeçalho do personagem sempre
 ## Solução de problemas
 
 - **"Este personagem já tem uma transferência de saída em aberto."** Ele já tem uma visita aberta a essa mesma anfitriã - termine-a ou cancele-a antes de enviar para lá de novo. Uma visita a uma anfitriã *diferente* não é afetada; qualquer número pode estar aberto ao mesmo tempo.
+- **"[Crônica] só recebe visitas mantidas atualizadas com a origem. Marque Manter atualizado e envie de novo."** A anfitriã só recebe visitas. Clique em **Cancelar transferência** na oferta que foi recusada, marque **Manter atualizado** no formulário **Iniciar Transferência** e envie de novo.
 - **"O tipo de criatura deste personagem não tem equivalente no Grapevine, então ele não pode ser exportado ou transferido."** Este tipo de criatura não tem formato de exportação correspondente. Nada pode ser feito daqui.
 - **A anfitriã nunca confirmou nada.** O documento baixa de qualquer modo, então você ainda pode enviá-lo você mesmo - o site da anfitriã pode estar fora de alcance, ou a transferência pode estar esperando os Narradores dela em Aguardando Revisão.
 - **Aceitar Transferência não clica.** A revisão ainda tem decisões pendentes - a contagem necessária é mostrada; tome cada uma primeiro.

@@ -63,6 +63,7 @@ export function TransferPanel( {
 	const [ loading, setLoading ] = useState( true );
 	const [ hostSite, setHostSite ] = useState( '' );
 	const [ hostSlug, setHostSlug ] = useState( '' );
+	const [ keepCurrentOnSend, setKeepCurrentOnSend ] = useState( false );
 	const [ working, setWorking ] = useState( false );
 	const [ notice, setNotice ] = useState< string | null >( null );
 	const [ noteText, setNoteText ] = useState( '' );
@@ -118,7 +119,8 @@ export function TransferPanel( {
 				.initiate(
 					characterId,
 					hostSite.trim() || undefined,
-					hostSlug.trim() || undefined
+					hostSlug.trim() || undefined,
+					keepCurrentOnSend
 				);
 			setOutboundRows( ( rows ) => [ ...rows, result.transfer ] );
 			setDownloadXml( {
@@ -471,15 +473,17 @@ export function TransferPanel( {
 							>
 								{ __( 'Send home', 'beyond-elysium' ) }
 							</button>
-							<button
-								type="button"
-								disabled={ working }
-								onClick={ () =>
-									handleInboundAction( 'retain' )
-								}
-							>
-								{ __( 'Keep for good', 'beyond-elysium' ) }
-							</button>
+							{ ! inboundRow?.visits_only && (
+								<button
+									type="button"
+									disabled={ working }
+									onClick={ () =>
+										handleInboundAction( 'retain' )
+									}
+								>
+									{ __( 'Keep for good', 'beyond-elysium' ) }
+								</button>
+							) }
 						</div>
 					</>
 				) }
@@ -625,6 +629,22 @@ export function TransferPanel( {
 						onChange={ ( e ) => setHostSlug( e.target.value ) }
 					/>
 				</label>
+				<label className="be-transfer-panel__keep-current-option">
+					<input
+						type="checkbox"
+						checked={ keepCurrentOnSend }
+						onChange={ ( e ) =>
+							setKeepCurrentOnSend( e.target.checked )
+						}
+					/>
+					{ __( 'Keep current', 'beyond-elysium' ) }
+				</label>
+				<p>
+					{ __(
+						"The host's copy follows this one as you change the character, once the host agrees. A chronicle that takes visits only needs this.",
+						'beyond-elysium'
+					) }
+				</p>
 				<button type="submit" disabled={ working }>
 					{ working
 						? __( 'Sending…', 'beyond-elysium' )

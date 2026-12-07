@@ -20,6 +20,7 @@ use BeyondElysium\Services\Creation_Tally;
 use BeyondElysium\Services\Join_Gate;
 use BeyondElysium\Services\Notices;
 use BeyondElysium\Services\St_Visibility;
+use BeyondElysium\Services\Visits_Only;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -628,10 +629,27 @@ class Characters_Controller extends Base_Controller {
 			);
 		}
 
-		$is_manager = \BeyondElysium\Core\Authorization::can( 'be_manage_characters' );
+		$is_manager  = \BeyondElysium\Core\Authorization::can( 'be_manage_characters' );
+		$visits_only = Visits_Only::is_on( $game );
+
+		if ( $visits_only && ! $is_manager ) {
+			return $this->error(
+				'visits_only',
+				sprintf(
+					/* translators: %s: the chronicle's name */
+					__( '%s holds visits only. A character visits from its home chronicle, sent by a Storyteller there.', 'beyond-elysium' ),
+					$game->name
+				),
+				403
+			);
+		}
 
 		// A non-manager's wp_user_id is always forced to their own id, never taken from the request.
 		$wp_user_id = $is_manager ? $request->get_param( 'wp_user_id' ) : get_current_user_id();
+
+		if ( $visits_only && ! Visits_Only::may_hold( $game, $wp_user_id ? (int) $wp_user_id : null ) ) {
+			return $this->error( 'visits_only_assignee', self::visits_only_assignee_message(), 400 );
+		}
 
 		// Only a Storyteller may mark a sheet as one already in play, taking neither the starting XP nor the build's charge.
 		$existing_character = $is_manager && $request->get_param( 'existing_character' );
@@ -764,7 +782,7 @@ class Characters_Controller extends Base_Controller {
 				: ( $request->get_param( 'player_name' ) ? sanitize_text_field( $request->get_param( 'player_name' ) ) : null ),
 			'status'      => $status,
 			// A non-manager's is_npc claim is never trusted.
-			'is_npc'      => $is_manager && $request->get_param( 'is_npc' ) ? 1 : 0,
+			'is_npc'      => $visits_only || ( $is_manager && $request->get_param( 'is_npc' ) ) ? 1 : 0,
 			// Whether a new NPC is quick or full.
 			'npc_detail'  => $is_manager && $request->get_param( 'npc_detail' ) === 'quick' ? 'quick' : 'full',
 			'narrator'    => $request->get_param( 'narrator' ) ? sanitize_text_field( $request->get_param( 'narrator' ) ) : null,
@@ -862,6 +880,11 @@ class Characters_Controller extends Base_Controller {
 			return $this->error( 'ownership_denied', __( 'You do not have permission to edit this character.', 'beyond-elysium' ), 403 );
 		}
 
+		$locked = $this->visits_only_lock_refusal( $character );
+		if ( $locked !== null ) {
+			return $locked;
+		}
+
 		$is_manager = \BeyondElysium\Core\Authorization::can( 'be_manage_characters' );
 
 		if ( ! $is_manager ) {
@@ -955,6 +978,18 @@ class Characters_Controller extends Base_Controller {
 			$data['is_npc'] = $data['is_npc'] ? 1 : 0;
 		}
 
+		if ( Visits_Only::is_on( $game ) ) {
+			if ( $character->is_npc && isset( $data['is_npc'] ) && ! $data['is_npc'] ) {
+				return $this->error( 'visits_only_npc', __( 'A character of this chronicle stays an NPC. Only visitors are player characters here.', 'beyond-elysium' ), 400 );
+			}
+			if ( ! empty( $data['wp_user_id'] ) && ! Visits_Only::may_hold( $game, (int) $data['wp_user_id'] ) ) {
+				return $this->error( 'visits_only_assignee', self::visits_only_assignee_message(), 400 );
+			}
+			if ( ! empty( $data['pending_player_email'] ) ) {
+				return $this->error( 'visits_only_assignee', self::visits_only_assignee_message(), 400 );
+			}
+		}
+
 		// Staff assignment for an NPC.
 		if ( $is_manager && $character->is_npc && $request->has_param( 'assigned_to' ) ) {
 			$raw = $request->get_param( 'assigned_to' );
@@ -981,6 +1016,13 @@ class Characters_Controller extends Base_Controller {
 			unset( $updated->rp_notes );
 		}
 		return $this->success( $updated );
+	}
+
+	/**
+	 * Why a visits-only chronicle refuses a player on one of its characters.
+	 */
+	private static function visits_only_assignee_message(): string {
+		return __( 'A character of this chronicle belongs to its Storytellers. Assign it to a Storyteller of this chronicle, or to no one.', 'beyond-elysium' );
 	}
 
 	/**

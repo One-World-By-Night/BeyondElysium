@@ -129,6 +129,16 @@ An HST can let their Storytellers send a change that needs a Coordinator to the 
 - **The read-back.** An hourly job (`be_coordinator_check`, twenty requests at most, a second apart, stopping at the first the Toolkit can't answer) reads each sent request as the Storyteller who sent it. It applies the change when the request reaches Archivist Review, and rejects it when the Toolkit denies or cancels it.
 - **The demo** shows what would be filed and files nothing.
 
+## Visits-Only Chronicles
+
+A chronicle can hold only its own NPCs, with player characters coming to it on a visit from their home chronicle. The switch is `settings.visits_only` (Chronicle Setup → **Visits only**, `be_manage_games`, off by default; an HST sees it read-only). Characters already in the chronicle are untouched when it goes on or off.
+
+- **Visits.** An offer has to ask to keep current, and accepting one agrees to keep current at once. With keep current off the host's copy is read-only to everyone until it is on again or the visit ends. **Keep for good** is refused, and a release from home ends the visit at the host instead of making the host keep the character.
+- **Characters.** Join requests are refused whatever the join switch says, and so are Grapevine files a player sends in. Only a Storyteller holding `be_manage_characters` creates a character here, every one an NPC; the NPC flag cannot be cleared, a character cannot be assigned to an account outside this chronicle's Storytellers, and an Import brings every character in as an NPC.
+- **Unchanged.** This chronicle's own NPCs visit other chronicles as they always did.
+
+See [Chronicle Setup](help/chronicle-setup.md) and [Send Sheet](help/transfer.md).
+
 ## Catalog Term Translation
 
 Under **Beyond Elysium → System Config → Translations**, one screen manages every catalog term's translation - trait names, power names, identity-field labels and options - for whichever languages a chronicle actually needs. This is separate from the plugin's own UI-chrome translation (the labels, buttons, and messages the interface itself is built from, which install through an ordinary WordPress language pack): a catalog term like "Fortitude" or "Alertness" never appears as a literal string in any source file, only as a database row, so `wp i18n make-pot` can never see it and a `.po` file can never carry it.

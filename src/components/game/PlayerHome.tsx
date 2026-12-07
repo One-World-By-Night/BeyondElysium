@@ -18,6 +18,7 @@ import { relativeDay } from '../../lib/relativeDays';
 import { formatStoredDay } from '../../lib/storedTime';
 import { standingLine } from '../../lib/standing';
 import { useCreatureTypeNames } from '../../lib/useCreatureTypeNames';
+import { useVisitsOnly } from '../../lib/useVisitsOnly';
 import type { Faction, Position } from '../../types/faction';
 import type { MyChangeAcrossGames } from '../../types/character';
 import type { HomeCharacter, PlayerHomeData } from '../../types/home';
@@ -52,6 +53,7 @@ export function PlayerHome( { gameSlug }: PlayerHomeProps ) {
 	const [ elsewhere, setElsewhere ] = useState< MyChangeAcrossGames[] >( [] );
 	const [ error, setError ] = useState< string | null >( null );
 	const creatureTypes = useCreatureTypeNames( gameSlug );
+	const visitsOnly = useVisitsOnly( gameSlug );
 
 	useEffect( () => {
 		setData( null );
@@ -169,27 +171,32 @@ export function PlayerHome( { gameSlug }: PlayerHomeProps ) {
 						<ul className="be-home__cards">
 							{ data.characters.map( card ) }
 						</ul>
-						<p className="be-home__actions">
-							<a
-								className="be-home__action"
-								href={ builderUrl( gameSlug ) }
-							>
-								{ __( '+ New character', 'beyond-elysium' ) }
-							</a>
-							<a
-								className="be-home__action"
-								href={ `${ playerTabUrl(
-									PLAYER_TABS.sendFile
-								) }&game_slug=${ encodeURIComponent(
-									gameSlug
-								) }` }
-							>
-								{ __(
-									'Send a Grapevine file',
-									'beyond-elysium'
-								) }
-							</a>
-						</p>
+						{ ! visitsOnly && (
+							<p className="be-home__actions">
+								<a
+									className="be-home__action"
+									href={ builderUrl( gameSlug ) }
+								>
+									{ __(
+										'+ New character',
+										'beyond-elysium'
+									) }
+								</a>
+								<a
+									className="be-home__action"
+									href={ `${ playerTabUrl(
+										PLAYER_TABS.sendFile
+									) }&game_slug=${ encodeURIComponent(
+										gameSlug
+									) }` }
+								>
+									{ __(
+										'Send a Grapevine file',
+										'beyond-elysium'
+									) }
+								</a>
+							</p>
+						) }
 					</section>
 
 					<section className="be-game-dashboard__section">

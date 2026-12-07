@@ -74,6 +74,23 @@ abstract class Base_Controller extends \WP_REST_Controller {
 	}
 
 	/**
+	 * A visiting copy on a visits-only chronicle is read-only for everyone while its home does not keep it current.
+	 *
+	 * @param object $character
+	 * @return \WP_Error|null Null when editing here is allowed.
+	 */
+	protected function visits_only_lock_refusal( object $character ): ?\WP_Error {
+		if ( ! \BeyondElysium\Services\Visits_Only::copy_locked( $character ) ) {
+			return null;
+		}
+		return $this->error(
+			'visits_only_locked',
+			__( 'This visiting character is read-only here until its home chronicle keeps it current again. Make changes at home.', 'beyond-elysium' ),
+			403
+		);
+	}
+
+	/**
 	 * The refusal of a change to the book: the catalog, creature types and sheet templates as released, which change for
 	 * a chronicle only.
 	 *
