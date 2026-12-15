@@ -1,0 +1,282 @@
+{
+  "abilities": {
+    "slug": "general-abilities",
+    "name": "General Abilities",
+    "grapevine_menus": [
+      "Abilities"
+    ],
+    "added": [
+      "Alertness",
+      "Area Knowledge",
+      "Artistic Expression",
+      "Astrology",
+      "Climbing",
+      "Cosmology",
+      "Culture",
+      "Dancing",
+      "Fast-Talk",
+      "Gunsmith",
+      "Hearth Wisdom",
+      "Heraldry",
+      "History",
+      "Hobby/Professional/Expert Ability",
+      "Hypnotism",
+      "Instruction",
+      "Lock Picking",
+      "Mimicry",
+      "Psychoanalysis",
+      "Psychology",
+      "Scan",
+      "Sign Language",
+      "Singing",
+      "Storytelling",
+      "Style",
+      "Swimming",
+      "Ventriloquism"
+    ],
+    "evidence": "Grapevine Menus XML.gvm's generic \"Abilities\" menu, which every creature's Abilities menu includes. Added: the 27 Abilities the owner accepted as General on 2026-12-11 from the MET-Mechanics review of names printed for three or more lines (mundane skills; Cosmology by the owner's own choice).",
+    "new_entries": [
+      {
+        "name": "Area Knowledge",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Fallen Tower Las Vegas, pg. 108; Mage the Ascension M20, pg. 298; Players Guide for Changeling the Dreaming, pg. 48; Players Guide to Garou, pg. 183; Werewolf Players Guide, pg. 33; The Players Guide, pg. 67; Wraith Players Guide, pg. 49",
+        "allow_multiples": true
+      },
+      {
+        "name": "Artistic Expression",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 34; The Players Guide, pg. 50; Wraith Players Guide, pg. 39"
+      },
+      {
+        "name": "Astrology",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 48; The Players Guide, pg. 67; Wraith Players Guide, pg. 50"
+      },
+      {
+        "name": "Climbing",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: The Sorcerer's Crusade Companion, pg. 115; Book of Secrets M20, pg. 22; Players Guide for Changeling the Dreaming, pg. 41; The Players Guide, pg. 56; Wraith Players Guide, pg. 44"
+      },
+      {
+        "name": "Dancing",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 41; Mage Sorcerer's Crusade, pg. 94; The Players Guide, pg. 56; Wraith Players Guide, pg. 45"
+      },
+      {
+        "name": "Fast-Talk",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 42; Book of Secrets M20, pg. 24; The Players Guide, pg. 58; Wraith Players Guide, pg. 45"
+      },
+      {
+        "name": "Gunsmith",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 43; Book of Secrets M20, pg. 25; The Players Guide, pg. 59"
+      },
+      {
+        "name": "Heraldry",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Libellus Sanguinis 1 Masters of State, pg. 95; The Players Guide, pg. 70; Players Guide for Changeling the Dreaming, pg. 48; Wraith Players Guide, pg. 51"
+      },
+      {
+        "name": "Hypnotism",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Werewolf Players Guide, pg. 30; Book of Secrets M20, pg. 26; Players Guide for Changeling the Dreaming, pg. 43; The Players Guide, pg. 60; Wraith Players Guide, pg. 46"
+      },
+      {
+        "name": "Lock Picking",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Breedbook Bastet, pg. 82; Players Guide for Changeling the Dreaming, pg. 44; The Players Guide, pg. 61; The Sorcerer's Crusade Companion, pg. 116; Wraith Players Guide, pg. 46"
+      },
+      {
+        "name": "Mimicry",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Werewolf Players Guide, pg. 28; Players Guide to Garou, pg. 178; Book of Secrets M20, pg. 21; Players Guide for Changeling the Dreaming, pg. 37; The Players Guide, pg. 51"
+      },
+      {
+        "name": "Psychoanalysis",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 45; Book of Secrets M20, pg. 28; The Players Guide, pg. 63; Wraith Players Guide, pg. 47"
+      },
+      {
+        "name": "Scan",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 38; Book of Secrets M20, pg. 21; The Players Guide, pg. 52; Wraith Players Guide, pg. 42"
+      },
+      {
+        "name": "Sign Language",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 50; The Players Guide, pg. 65; Wraith Players Guide, pg. 52"
+      },
+      {
+        "name": "Singing",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 45; Mage Sorcerer's Crusade, pg. 95; The Players Guide, pg. 53; Wraith Players Guide, pg. 48"
+      },
+      {
+        "name": "Storytelling",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Players Guide for Changeling the Dreaming, pg. 46; World of Darkness Gypsies, pg. 50; Wraith Players Guide, pg. 48"
+      },
+      {
+        "name": "Style",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Breedbook Bastet, pg. 81; Book of Secrets M20, pg. 22; Players Guide for Changeling the Dreaming, pg. 39; The Players Guide, pg. 65; Wraith Players Guide, pg. 42"
+      },
+      {
+        "name": "Swimming",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: The Sorcerer's Crusade Companion, pg. 117; Book of Secrets M20, pg. 30; Players Guide for Changeling the Dreaming, pg. 46; Players Guide to Garou, pg. 179; Werewolf Players Guide, pg. 32; The Players Guide, pg. 65; Wraith Players Guide, pg. 49"
+      },
+      {
+        "name": "Ventriloquism",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Werewolf Players Guide, pg. 29; Players Guide to Garou, pg. 179; Players Guide for Changeling the Dreaming, pg. 39; The Players Guide, pg. 53"
+      }
+    ],
+    "new_entries_evidence": "The owner chose on 2026-12-12 to add the accepted names the catalog lacked, with the MET-Mechanics sheet's cost and sources. Every Ability costs 1. Area Knowledge is bought once per area, by the same test as City Knowledge, so it carries allow_multiples."
+  },
+  "backgrounds": {
+    "slug": "general-backgrounds",
+    "name": "General Backgrounds",
+    "grapevine_menus": [
+      "Backgrounds",
+      "Influences"
+    ],
+    "added": [
+      "Influence: Bureaucracy",
+      "Influence: Church",
+      "Influence: Court",
+      "Influence: Espionage",
+      "Influence: Finance",
+      "Influence: Health",
+      "Influence: High Society",
+      "Influence: Industry",
+      "Influence: Larcenous",
+      "Influence: Law Enforcement",
+      "Influence: Learning",
+      "Influence: Legal",
+      "Influence: Lowdown",
+      "Influence: Media",
+      "Influence: Military",
+      "Influence: Newspapers",
+      "Influence: Occult",
+      "Influence: Police",
+      "Influence: Political",
+      "Influence: Railroad",
+      "Influence: Scholarly",
+      "Influence: Street",
+      "Influence: Transportation",
+      "Influence: Tribal",
+      "Influence: Underworld",
+      "Influence: University"
+    ],
+    "evidence": "Grapevine Menus XML.gvm's generic \"Backgrounds\" menu and its \"Influences\" menu (the 26 spheres by their bare names). Added: each sphere as \"Influence: <sphere>\", the spelling the catalog prices (the Politics sphere is the catalog's \"Influence: Political\"); the owner ruled every Influence a General Background on 2026-12-11.",
+    "new_entries": [
+      {
+        "name": "Influence: Court",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Faith and Fire"
+      },
+      {
+        "name": "Influence: Espionage",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Hunt"
+      },
+      {
+        "name": "Influence: Larcenous",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Wyld West"
+      },
+      {
+        "name": "Influence: Law Enforcement",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Wyld West"
+      },
+      {
+        "name": "Influence: Learning",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Faith and Fire"
+      },
+      {
+        "name": "Influence: Lowdown",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Wyld West"
+      },
+      {
+        "name": "Influence: Military",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Hunt; Laws of the Hunt Player's Guide"
+      },
+      {
+        "name": "Influence: Newspapers",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Wyld West"
+      },
+      {
+        "name": "Influence: Railroad",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Wyld West"
+      },
+      {
+        "name": "Influence: Scholarly",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Laws of the Wyld West"
+      }
+    ],
+    "new_entries_evidence": "The owner chose on 2026-12-12 to add the accepted names the catalog lacked: each sphere the catalog carried only by its bare Grapevine name gains the priced \"Influence: <sphere>\" entry the other spheres have, at 1, with the MET-Mechanics sheet's sources."
+  },
+  "merits": {
+    "slug": "general-merits",
+    "name": "General Merits",
+    "grapevine_menus": [
+      "Merits"
+    ],
+    "added": [
+      "Corporate CEO",
+      "Crack Driver",
+      "Language",
+      "Lucky",
+      "Self-Confident"
+    ],
+    "evidence": "Grapevine Menus XML.gvm's generic \"Merits\" menu, which every creature's Merits menu includes. Added: the five Merits the owner accepted as General on 2026-12-11 from the MET-Mechanics review of names printed for three or more lines.",
+    "new_entries": [
+      {
+        "name": "Corporate CEO",
+        "cost": "5",
+        "source": "MET-Mechanics.xlsx, General row: Changeling the Dreaming, pg. 167; Players Guide for Changeling the Dreaming, pg. 32; The Players Guide, pg. 44; Werewolf Players Guide, pg. 19"
+      },
+      {
+        "name": "Crack Driver",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Wraith Players Guide, pg. 21; Changeling the Dreaming, pg. 158; Players Guide for Changeling the Dreaming, pg. 23; The Players Guide, pg. 37"
+      },
+      {
+        "name": "Language",
+        "cost": "1",
+        "source": "MET-Mechanics.xlsx, General row: Book of Secrets M20, pg. 44; Mage the Ascension M20, pg. 643; Changeling the Dreaming C20, pg. 180; Vampire The Masquerade V20, pg. 484"
+      }
+    ],
+    "tie_costs": {
+      "Lucky": "4"
+    },
+    "new_entries_evidence": "The owner chose on 2026-12-12 to add the accepted names the catalog lacked, with the MET-Mechanics sheet's cost and sources. Self Confident is the catalog's Self-Confident.",
+    "tie_costs_evidence": "Lucky: the catalog's two copies disagree (3 and 4); the MET-Mechanics sheet's General row prices it 4."
+  },
+  "flaws": {
+    "slug": "general-flaws",
+    "name": "General Flaws",
+    "grapevine_menus": [
+      "Flaws"
+    ],
+    "added": [
+      "Anachronism",
+      "Short Fuse",
+      "Slow Healing"
+    ],
+    "evidence": "Grapevine Menus XML.gvm's generic \"Flaws\" menu, without its Derangement submenu (Derangements keep their own block). Added: the three Flaws the owner accepted as General on 2026-12-11 from the MET-Mechanics review of names printed for three or more lines.",
+    "tie_costs": {
+      "Anachronism": "1"
+    },
+    "tie_costs_evidence": "Anachronism: the catalog's three copies disagree (1, 1-3 and 5); the MET-Mechanics sheet's General row prices it 1."
+  }
+}

@@ -25,30 +25,40 @@
       "name": "Yantra",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 1,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "Also called a mandalla, a yantra is a complex, radially symmetric diagram that symbolically represents the universe. It serves as a focus of meditation that draws the mind to the center point, called the bindu. When inscribed onto an animal hide and made into a Fetish, a yantra's owner can activate it by meditating on the bindu for three turns; if successful, its owner will sense exactly where she is in the universe. This does not mean the Nagah learns how to get home (or anywhere else), simply that she knows where she is at that moment. Strange or extremely distant locations (such as the deep Umbra) may require longer meditation at the Storyteller's discretion. A spirit of knowledge must be bound into this Fetish."
       },
+      "description": "<p>Also called a mandalla, a yantra is a complex, radially symmetrical diagram that symbolically represents the universe. It serves as a focus of meditation that draws the mind to the center point, called the bindu. When inscribed onto an animal hide and made into a Fetish, a yantra’s owner can activate it by meditating on the bindu for three turns; if successful, its owner will sense exactly where she is in the universe. Note that this does not mean the Nagah learns how to get home (or anywhere else), simply that she knows where she is at that moment. Strange or extremely distant locations (such as the deep Umbra) may require the owner meditate for longer at Storyteller’s discretion. A spirit of knowledge must be bound into this Fetish.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 98 }
     },
     {
       "key": "spirit-rattler",
       "name": "Spirit Rattler",
+      "name_pt": "Chocalho Espiritual",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 2,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "A Spirit Rattler is a snake's rattle tied with sinew to a long bone of any medium-sized animal. When activated and shaken, all spirits within ten paces of the Spirit Rattler will immediately freeze in fear. Spirits with seven or more Gnosis Traits are allowed a Gnosis test against the Spirit Rattler's owner to flee; otherwise they remain nearly paralyzed with fear for three turns and can only defend themselves weakly (a two Trait penalty on all tests). An appropriate spirit servant of the Wani must be bound into this Fetish."
       },
+      "description": "<p>A Spirit Rattler is a snake’s rattle tied with sinew to a long bone of any medium-sized animal. When activated and shaken, all spirits within ten paces of the Spirit Rattler will immediately freeze in fear. Spirits with seven or more Gnosis Traits are allowed a Gnosis test against the Spirit Rattler’s owner to be able to flee; otherwise, the spirits remain nearly paralyzed with fear for three turns and can only defend themselves weakly (two Trait penalty on all tests). An appropriate spirit servant of the Wani must be bound into this Fetish.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 99 }
     },
     {
       "key": "jewel-of-the-river-spirit",
       "name": "Jewel of the River Spirit",
+      "name_pt": "Joia do Espírito do Rio",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 7 } ],
@@ -59,8 +69,11 @@
     {
       "key": "stranglers-scarves",
       "name": "Strangler's Scarves",
+      "name_pt": "Lenços do Estrangulador",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 7 } ],
@@ -71,44 +84,59 @@
     {
       "key": "danbhalahs-drum",
       "name": "Danbhalah's Drum",
+      "name_pt": "Tambor de Danbhalah",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "These Fetishes were first developed by Nagah from Africa, the Caribbean, and the Southeast United States. They are highly prized by the Nagah, and are generally more effective but far less subtle than Summon the Accused at getting a target to come to you. The drummer must activate the Fetish and concentrate on her would-be target while she pounds out a rhythm on the drum. If the drumming stops, the effect is wasted and can never be used on that target again. As long as the drumming continues, the target will do everything he can to get to the location of the drumming without knowing or even caring exactly why it is he is doing so, though survival instincts come first. The Drum can call a target from anywhere in the world, although it can take a long time for a target to reach a drumming location a continent away. Other members of the drummer's nest can help out - by making a Physical test (retest Performance) against a difficulty of six Traits, a nestmate can take over the drumming without interrupting the rhythm. This drumming must be extremely loud to work properly; if done inside a building, it resonates throughout the building's entire structure; if done outside, the sound can carry for a great distance, drawing a great deal of attention to the drummer."
       },
+      "description": "<p>These Fetishes were first developed by Nagah from Africa, the Caribbean, and the Southeast United States. They are highly prized by the Nagah, and are generally more effective but far less subtle than Summon the Accused at getting a target to come to you. The drummer must activate the Fetish and concentrate on her would-be target while she pounds out a rhythm on the drum. If the drumming stops, the effect is wasted and can never be used on that target again. As long as the drumming continues, the target will do everything he can to get to the location of the drumming without knowing or even caring exactly why it is he is doing so. Survival instincts come first, however — the Drum’s victim won’t do anything stupid or suicidal to fulfill this desire. Anything less than that is certainly fair game.</p><p>The Drum can call a target from anywhere in the world, although it can take a long time for a target to reach a drumming location a continent away. Luckily, other members of the drummer’s nest can help out — by making a Physical test (retest Performance) against a difficulty of six Traits, a nestmate can take over the drumming without interrupting the rhythm. Of course, this drumming must be extremely loud if the Fetish is to work properly; if done inside a building, it resonates throughout the building’s entire structure; if done outside, the sound can carry for a great distance indeed. This can serve to draw a great deal of attention to the drummer, so discretion is advised.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 100 }
     },
     {
       "key": "garland-of-skulls",
       "name": "Garland of Skulls",
+      "name_pt": "Guirlanda de Crânios",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 7 } ],
         "powers": "This powerful Fetish is crafted from the skulls or shrunken heads of a Nagah's victims - obviously not the type of thing one wears in public. All such Fetishes have at least eight skulls strung together on a thick piece of sinew, with one of the Wani's spirits of war bound into it. The end result is quite impressive: when activated during combat, the Fetish grants the wearer five temporary Rage Traits and the wearer grows two extra sets of arms right below her normal ones. These extra arms do not grant any extra attacks or Traits, but can be used for any sort of utility purposes - fighting with a full complement of weapons while also carrying an unconscious captive, for example."
       },
+      "description": "<p>This powerful Fetish is crafted from the skulls or shrunken heads of a Nagah’s victims — obviously not the type of thing one wears in public. All such Fetishes have at least eight skulls that are strung together on a thick piece of sinew; a one of the Wani’s spirits of war is then bound into it. The end result is quite impressive: when activated during combat, the Fetish grants the wearer five temporary Rage Traits and the wearer grows two extra sets of arms right below her normal ones. These extra arms do not grant any extra attacks or provide any extra traits, but can be used for any sort of utility purposes — fighting with a full complement of weapons while also carrying an unconscious captive, for example.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 100 }
     },
     {
       "key": "dart-of-nullity",
       "name": "Dart of Nullity",
+      "name_pt": "Dardo da Nulidade",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 5,
         "tempers": [ { "name": "Gnosis", "count": 7 } ],
         "powers": "This potent weapon is among the most prized tools of the Nagah; it is a small dart made from a bird bone, weighted with gold dust and fletched with peacock feathers. To use it, the owner activates the Fetish and throws it at a target (retest Athletics); as soon as it leaves its owner's hand, it becomes invisible to everyone but its owner. When it strikes, it deals no damage and the target feels nothing - as long as it remains in its target, however, he is unable to use Gnosis or Rage. Other creatures are denied their mystical energies, such as a vampire's Blood Traits, a mage's Quintessence and so on. Once a target grows suspicious, generally after a failed attempt to use these energies, he may attempt a Mental test (retest Enigmas) against a difficulty of eight Traits to discover the dart. Once found and removed, the next stage of the dart's effects begins: removal inflicts merely a single level of bashing damage, but all the pain that would have been felt by the victim suddenly hits all at once, and the victim acts as if he were at the Wounded health level for a number of turns equal to the number of turns the dart was lodged in his side."
       },
+      "description": "<p>This potent weapon is among the most prized tools of the Nagah; it is a small dart made from a bird bone, weighted with gold dust and fletched with peacock feathers. To use it, the owner activates the Fetish and throws it at a target (retest Athletics); as soon as it leaves its owner’s hand, it becomes invisible to everyone but its owner. When it strikes, it deals no damage and the target feels nothing.</p><p>Once found and removed, the next stage of the dart’s effects begins. The removal of the dart inflicts merely a single level of bashing damage; however, all the pain that would have been felt by the victim suddenly hits all at once. The longer the dart went unnoticed, the more the pain — the victim acts as if he were at the Wounded health level for a number of turns equal to the number of turns the dart was lodged in his side.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 100 }
     },
     {
       "key": "ascetics-ashes",
       "name": "Ascetic's Ashes",
+      "name_pt": "Cinzas do Asceta",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "uses_max": 4,
@@ -119,8 +147,11 @@
     {
       "key": "cloud-popper",
       "name": "Cloud Popper",
+      "name_pt": "Estourador de Nuvens",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "uses_max": 1,
@@ -131,8 +162,11 @@
     {
       "key": "flood-dust",
       "name": "Flood Dust",
+      "name_pt": "Pó da Inundação",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "tempers": [ { "name": "Gnosis", "count": 4 } ],
         "powers": "Flood Dust is dust taken from a dried-out riverbed into which a water elemental is bound. A single pinch of this dust will cause the water in a 30-foot radius to rise by five feet within five minutes of hitting the water; in large bodies of water, this may not even be noticeable, but it can cause floods along sections of beach and river. A talen of this sort is a bag with between five and ten pinches of this dust; it is highly recommended that an entire bag not be used unless absolutely necessary, since the floods that result can be rather devastating to the immediate area."
@@ -142,20 +176,27 @@
     {
       "key": "snake-oil",
       "name": "Snake Oil",
+      "name_pt": "Óleo de Cobra",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "uses_max": 1,
         "powers": "Snake oil has been the tool of many a con artist over the years, touted as the cure for ailments ranging from glaucoma to arthritis pain to allergies. It would likely surprise many of these grifters to discover that snake oil does, in fact, have some healing properties - it's just that those properties are only present for creatures with Gnosis. By drinking this mixture, the user can spend a number of Gnosis Traits to heal an equal number of bashing or lethal levels of damage."
       },
+      "description": "<p>Snake oil has been the tool of many a con artist over the years, toted as the cure for ailments ranging from glaucoma to arthritis pain to allergies. It would likely surprise many of these grifters to discover that snake oil does, in fact, have some healing properties — it’s just that those properties are only present for creatures with Gnosis. By drinking this mixture, the user can spend a number of Gnosis Traits to heal an equal number of bashing or lethal levels of damage.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 101 }
     },
     {
       "key": "venom-arrows",
       "name": "Venom Arrows",
+      "name_pt": "Flechas de Veneno",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "uses_max": 1,
@@ -166,56 +207,75 @@
     {
       "key": "bindhi-of-surya",
       "name": "Bindhi of Surya",
+      "name_pt": "Bindhi de Surya",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 1,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "Bindhi are a type of Fetish unique to the Nagah, appearing as small jewels worn on the forehead over the ajna, or third eye chakra, about an inch above the bridge of the nose. To wear one, a Nagah merely presses it to the third eye, where it remains in place on its own; only one Bindhi can be worn at a time, and each lasts for three turns when activated. This Bindhi is made from topaz or diamond. When activated, it shines with pure golden sunlight, illuminating the area with the light of full day; vampires caught within the glow take damage as from full sunlight."
       },
+      "description": "<p>This Bindhi is made from topaz or diamond. When activated, it shines with pure golden sunlight, illuminating the area with the light of full day. Vampires caught within the glow take damage as from full sunlight.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 102 }
     },
     {
       "key": "bindhi-of-disillusion",
       "name": "Bindhi of Disillusion",
+      "name_pt": "Bindhi da Desilusão",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 8 } ],
         "powers": "Bindhi are a type of Fetish unique to the Nagah, appearing as small jewels worn on the forehead over the ajna, or third eye chakra, about an inch above the bridge of the nose, worn one at a time and lasting three turns when activated. Usually made from moonstone or onyx, this Bindhi reveals to its wearer the presence of all illusions in sight when activated. The illusions are not dispelled - they merely become faint, translucent images that the wearer can automatically see for what they are."
       },
+      "description": "<p>Usually made from moonstone or onyx, when activated this Bindhi will reveal to its wearer the presence of all illusions in sight. The illusions are not dispelled — they merely become faint, translucent images that the wearer can automatically see for what they are.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 102 }
     },
     {
       "key": "indomitable-eye",
       "name": "Indomitable Eye",
+      "name_pt": "Olho Indomável",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 5,
         "tempers": [ { "name": "Gnosis", "count": 9 } ],
         "powers": "Bindhi are a type of Fetish unique to the Nagah, appearing as small jewels worn on the forehead over the ajna, or third eye chakra, worn one at a time and lasting three turns when activated. This rare type of Bindhi is always made from a deep red gem, often garnet. When activated, it puts the Nagah wearing it up ten Traits in any challenges defending against emotion or mind control powers of any sort. Additionally, anyone foolish enough to attempt to use such a power against the Nagah receives a number of levels of bashing damage equal to half his Gnosis, Arete, or the like (a maximum of three levels) due to the excruciating headache caused by the attempt."
       },
+      "description": "<p>This type of rare Bindhi is always made from a deep red gem, often garnet. When activated, this Bindhi puts the Nagah wearing it up ten Traits in any challenges when defending against emotion or mind control powers of any sort. Additionally, anyone foolish enough to attempt to use such a power against the Nagah receives a number of levels of bashing damage equal to half his Gnosis, Arete, or the like (a maximum of three levels) due to the excruciating headache caused by the attempt.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 102 }
     },
     {
       "key": "seas-garb",
       "name": "Sea's Garb",
+      "name_pt": "Traje do Mar",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 1,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "Rokea who swim ashore do so naked, so an innovative Dimwater discovered how to create Sea's Garb. This fetish appears to be a normal piece of human apparel - the Rokea creating it must first acquire an article of clothing, the exact type being unimportant. When activated, Sea's Garb clothes the Rokea in something appropriate to the place and season; a Rokea wearing only a Sea's Garb vest coming ashore along a southern California beach might find her clothing changed to a halter top and split skirt, with sandals, a sun hat and sunglasses. The clothes produced are considered dedicated and go with the Rokea into the Umbra. The fetish cannot create an entire wardrobe; the clothing remains the same so long as the Rokea stays on land, and she may change it by swimming out to sea and returning. The Rokea has no control over what kind of clothing is generated. Creating Sea's Garb requires binding either a stingray-spirit or eel-spirit into the article of clothing."
       },
+      "description": "<p>Rokea who swim ashore do so naked. Finding clothing becomes their first priority and sometimes involves stealing it from humans, risking trouble from the very beginning. To solve this problem, an innovative Dimwater discovered how to create Sea’s Garb.</p><p>This fetish appears to be a normal piece of human apparel, and, in fact, the Rokea creating the fetish must first acquire an article of clothing (the exact type of clothing is unimportant). When the fetish is activated, Sea’s Garb clothes the Rokea in something appropriate to the place and season. If a Rokea wearing only a Sea Garb vest comes ashore along a beach in southern California and activates her fetish, her clothing might change to a halter top and split skirt, with sandals, a flouncy sun hat and a pair of shades. The clothes produced are considered dedicated and go with the Rokea into the Umbra. The fetish cannot create an entire wardrobe; the clothing remains the same so long as the Rokea stays on land. She may change her clothing by swimming out to sea and then returning to land. The Rokea has no control over what kind of clothing is generated by the fetish. Creating Sea’s Garb requires binding either a stingray-spirit or eel-spirit into the article of clothing.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 205 }
     },
     {
       "key": "marlins-tail",
       "name": "Marlin's Tail",
+      "name_pt": "Cauda de Marlim",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 2,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
@@ -226,8 +286,11 @@
     {
       "key": "barnacle-necklace",
       "name": "Barnacle Necklace",
+      "name_pt": "Colar de Cracas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
@@ -238,25 +301,33 @@
     {
       "key": "net-of-vengeance",
       "name": "Net of Vengeance",
+      "name_pt": "Rede da Vingança",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 7 } ],
         "powers": "A Rokea who wishes to create this fetish must first steal a section of net from a fishing vessel. When imbued by both an air- and a sea-spirit, the Net of Vengeance drowns both air and water breathers ensnared in it. The Rokea must entangle his victim by making a Physical test against seven Traits (retest Melee). If the Rokea succeeds, his victim suffers the effects of drowning as described in Laws of the Wild. To free himself before dying, the trapped person must make three successive Physical tests against eight Traits (retest Survival or Swim) to tear free of the net, or three successive Mental tests (retest Enigmas) to work free of the net. If the victim succeeds, he begins to breathe normally. This fetish requires both an air-spirit and a sea-spirit."
       },
+      "description": "<p>A Rokea who wishes to create this fetish must first steal a section of net from a fishing vessel. When imbued by both an air- and a sea-spirit, the Net of Vengeance drowns both air and water breathers ensnared in it. The Rokea must entangle his victim by making a Physical test against seven Traits (retest Melee). If the Rokea succeeds, his victim suffers the effects of drowning as described in Laws of the Wild. To free himself before dying, the trapped person must make three successive Physical tests against eight Traits (retest Survival or Swim) to tear free of the net or three successive Mental tests (retest Enigmas) to work free of the net. If the victim succeeds, he begins to breathe normally. This fetish requires both an air-spirit and a sea-spirit.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 206 }
     },
     {
       "key": "fragment-of-oversea",
       "name": "Fragment of Oversea",
+      "name_pt": "Fragmento do Além-Mar",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 5,
         "tempers": [ { "name": "Gnosis", "count": 8 } ],
         "powers": "To Rokea, meteorites are pieces of Oversea's body that the Wound has burned so badly they have fallen into Sea (or Unsea, as the case may be). Made into fetishes, these items have wondrous powers - perhaps a dozen of them exist, and all have different effects. One such fetish may heal an individual completely when activated; another might blaze with a brilliant light mirroring that of the Wound, blinding any who look directly at it and affecting vampires as if they were struck by sunlight; the most famous, called Woundbringer, causes a fiery explosion like that of a hand grenade when tossed. The fragments may be gathered up again and reassembled for later use. These fetishes are allowed in a chronicle only with the Storyteller's permission; the player and Storyteller should work together to decide exactly what effect the Fragment has and what sort of spirit has been bound into it."
       },
+      "description": "<p>To Rokea, meteorites are pieces of Oversea’s body that the Wound has burned so badly they have fallen into Sea (or Unsea, as the case may be). Made into fetishes, these items have wondrous powers. Perhaps a dozen of them exist, and all have different effects. One such fetish may heal an individual completely when activated. Another might blaze with a brilliant light mirroring that of the Wound, blinding any who look directly at it and affecting vampires as if they were struck by sunlight. The most famous of these Fragments, called Woundbringer, causes a fiery explosion like that of a hand grenade when tossed. The fragments may be gathered up again and reassembled for later use.</p><p>These fetishes are allowed in a chronicle only with the Storyteller’s permission. The player and Storyteller should work together to decide exactly what effect the Fragment has and what sort of spirit has been bound into it.</p>",
       "source": { "book": "Changing Breeds 4", "code": "UN0070", "page": 206 }
     }
   ]

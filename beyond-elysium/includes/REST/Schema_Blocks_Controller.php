@@ -80,7 +80,7 @@ class Schema_Blocks_Controller extends Base_Controller {
 
 	/**
 	 * Returns a paginated list of schema blocks, optionally filtered by section_type, is_system, or a text search, and
-	 * ordered by the requested column and direction.
+	 * ordered by the requested column and direction. With `own`, each block carries its own entries alone.
 	 *
 	 * @param \WP_REST_Request $request
 	 * @return \WP_REST_Response
@@ -99,7 +99,7 @@ class Schema_Blocks_Controller extends Base_Controller {
 
 		// Optional; when omitted, only global blocks are returned.
 		$game_slug = (string) ( $request->get_param( 'game_slug' ) ?? '' );
-		$items     = Schema_Block::all_for_game( $args, $game_slug );
+		$items     = Schema_Block::all_for_game( $args, $game_slug, self::own( $request ) );
 		$total     = Schema_Block::count( $args );
 		St_Visibility::filter_catalog_blocks_for_viewer( $items, $game_slug );
 
@@ -108,7 +108,8 @@ class Schema_Blocks_Controller extends Base_Controller {
 	}
 
 	/**
-	 * Returns a single schema block by slug, substituting a game's own fork of the block when a game_slug is given.
+	 * Returns a single schema block by slug, substituting a game's own fork of the block when a game_slug is given. With
+	 * `own`, the block carries its own entries alone.
 	 *
 	 * @param \WP_REST_Request $request
 	 * @return \WP_REST_Response|\WP_Error
@@ -117,12 +118,21 @@ class Schema_Blocks_Controller extends Base_Controller {
 		// A read resolves the chronicle's own fork, falling back to the global definition; game_slug is a plain query
 		// param.
 		$game_slug = (string) ( $request->get_param( 'game_slug' ) ?? '' );
-		$block     = Schema_Block::find_for_game( $request['slug'], $game_slug );
+		$block     = self::own( $request )
+			? Schema_Block::find_own_for_game( $request['slug'], $game_slug )
+			: Schema_Block::find_for_game( $request['slug'], $game_slug );
 		if ( ! $block ) {
 			return $this->error( 'not_found', __( 'Schema block not found.', 'beyond-elysium' ), 404 );
 		}
 		St_Visibility::filter_catalog_blocks_for_viewer( [ $block ], $game_slug );
 		return $this->success( $block );
+	}
+
+	/**
+	 * Whether a request asks for each block's own entries alone, without the entries of the blocks it includes.
+	 */
+	private static function own( \WP_REST_Request $request ): bool {
+		return (bool) rest_sanitize_boolean( (string) ( $request->get_param( 'own' ) ?? '' ) );
 	}
 
 	/**
@@ -235,7 +245,11 @@ class Schema_Blocks_Controller extends Base_Controller {
 			}
 			Transaction::commit( $unit );
 		}
-		return $this->success( Schema_Block::find_for_game( $request['slug'], $game_slug ) );
+		return $this->success(
+			self::own( $request )
+				? Schema_Block::find_own_for_game( $request['slug'], $game_slug )
+				: Schema_Block::find_for_game( $request['slug'], $game_slug )
+		);
 	}
 
 	/**
@@ -334,6 +348,10 @@ class Schema_Blocks_Controller extends Base_Controller {
 				'default' => 20,
 				'minimum' => 1,
 				'maximum' => 100,
+			],
+			'own' => [
+				'type'    => 'boolean',
+				'default' => false,
 			],
 		];
 	}

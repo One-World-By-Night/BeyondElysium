@@ -11,12 +11,15 @@
 
 defined( 'ABSPATH' ) || define( 'ABSPATH', __DIR__ . '/' );
 
+require_once __DIR__ . '/../../beyond-elysium/includes/Services/Block_Includes.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Catalog_Validator.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Cost_Engine.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/In_Type.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Creation_Tally.php';
+require_once __DIR__ . '/../../beyond-elysium/includes/Services/Item_Catalog.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Catalog_Reader.php';
 
+use BeyondElysium\Services\Block_Includes;
 use BeyondElysium\Services\Catalog_Reader;
 
 function normalize( string $text ): string {
@@ -58,14 +61,16 @@ foreach ( glob( $stack_root . '/*.json' ) ?: [] as $file ) {
 
 $catalog = Catalog_Reader::load( __DIR__ . '/../../beyond-elysium/data/catalog' );
 
-// Every trait_list item's name, indexed by its normalized form -> every {family, name, block_slug} it's held as.
+// Every trait_list item's name, with the entries of the lists its block includes, indexed by its normalized form
+// -> every {family, name, block_slug} it's held as. A list another includes counts only through the lists that include it.
 $by_normalized = [];
+$included      = Block_Includes::included_slugs( $catalog['blocks'] );
 foreach ( $catalog['blocks'] as $block_slug => $block ) {
-	if ( ( $block['section_type'] ?? '' ) !== 'trait_list' ) {
+	if ( ( $block['section_type'] ?? '' ) !== 'trait_list' || in_array( $block_slug, $included, true ) ) {
 		continue;
 	}
 	$family = family_of( $block_slug, $known_prefixes );
-	foreach ( (array) ( $block['definition']['items'] ?? [] ) as $item ) {
+	foreach ( Block_Includes::entries_of( $catalog['blocks'], $block_slug ) as $item ) {
 		$name = (string) ( $item['name'] ?? '' );
 		if ( $name === '' ) {
 			continue;

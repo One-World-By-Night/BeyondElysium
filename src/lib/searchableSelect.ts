@@ -11,20 +11,34 @@ export interface OptionGroup {
 }
 
 /**
+ * Other text an option also answers to, by option: the English name of an option shown in Portuguese.
+ */
+export type OptionAliases = Readonly< Record< string, string > >;
+
+/**
  * One rendered line of the dropdown: a section heading, or a selectable option.
  */
 export type OptionRow =
 	{ kind: 'heading'; label: string } | { kind: 'option'; value: string };
 
 /**
- * Filters `options` down to the entries containing `query` as a case-insensitive substring match.
+ * Filters `options` down to the entries containing `query` as a case-insensitive substring match, in the option or in
+ * the alias it carries.
  */
-export function filterOptions( options: string[], query: string ): string[] {
+export function filterOptions(
+	options: string[],
+	query: string,
+	aliases: OptionAliases = {}
+): string[] {
 	const q = query.trim().toLowerCase();
 	if ( ! q ) {
 		return options;
 	}
-	return options.filter( ( option ) => option.toLowerCase().includes( q ) );
+	return options.filter(
+		( option ) =>
+			option.toLowerCase().includes( q ) ||
+			( aliases[ option ] ?? '' ).toLowerCase().includes( q )
+	);
 }
 
 /**
@@ -33,7 +47,8 @@ export function filterOptions( options: string[], query: string ): string[] {
 export function canUseCustomEntry(
 	query: string,
 	options: string[],
-	allowCustom: boolean
+	allowCustom: boolean,
+	aliases: OptionAliases = {}
 ): boolean {
 	if ( ! allowCustom ) {
 		return false;
@@ -43,7 +58,11 @@ export function canUseCustomEntry(
 		return false;
 	}
 	const lower = trimmed.toLowerCase();
-	return ! options.some( ( option ) => option.toLowerCase() === lower );
+	return ! options.some(
+		( option ) =>
+			option.toLowerCase() === lower ||
+			aliases[ option ]?.toLowerCase() === lower
+	);
 }
 
 /**
@@ -54,16 +73,23 @@ export function canUseCustomEntry(
 export function resolveBlurCommit(
 	query: string,
 	options: string[],
-	allowCustom: boolean
+	allowCustom: boolean,
+	aliases: OptionAliases = {}
 ): { value: string; isCustom: boolean } | null {
 	const trimmed = query.trim();
-	const exact = options.find(
-		( option ) => option.toLowerCase() === trimmed.toLowerCase()
-	);
+	const exact =
+		options.find(
+			( option ) => option.toLowerCase() === trimmed.toLowerCase()
+		) ??
+		options.find(
+			( option ) =>
+				aliases[ option ] !== undefined &&
+				aliases[ option ].toLowerCase() === trimmed.toLowerCase()
+		);
 	if ( exact !== undefined ) {
 		return { value: exact, isCustom: false };
 	}
-	if ( canUseCustomEntry( query, options, allowCustom ) ) {
+	if ( canUseCustomEntry( query, options, allowCustom, aliases ) ) {
 		return { value: trimmed, isCustom: true };
 	}
 	return null;
@@ -75,11 +101,12 @@ export function resolveBlurCommit(
  */
 export function buildOptionRows(
 	groups: OptionGroup[],
-	query: string
+	query: string,
+	aliases: OptionAliases = {}
 ): OptionRow[] {
 	const rows: OptionRow[] = [];
 	for ( const group of groups ) {
-		const matching = filterOptions( group.options, query );
+		const matching = filterOptions( group.options, query, aliases );
 		if ( matching.length === 0 ) {
 			continue;
 		}

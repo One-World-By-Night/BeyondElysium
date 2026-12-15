@@ -77,6 +77,6 @@ class DataFilesTest extends TestCase {
 		}
 		fclose( $handle );
 
-		$this->assertSame( 5227, $rows );
+		$this->assertSame( 9198, $rows );
 	}
 }

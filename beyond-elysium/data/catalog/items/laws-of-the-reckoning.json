@@ -21,8 +21,10 @@
     {
       "key": "broken-bottle",
       "name": "Broken Bottle",
+      "name_pt": "Garrafa Quebrada",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 1,
         "negatives": [ { "name": "Fragile" } ],
@@ -30,6 +32,7 @@
         "damage_amount": 1,
         "availability": [ { "name": "Any" } ]
       },
+      "description": "<p>One of many improvised weapons; use this as a guideline for grabbing random handheld artifacts and using them in a fight.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 250 }
     },
     {
@@ -37,6 +40,7 @@
       "name": "Cane",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 1,
         "negatives": [ { "name": "Clumsy" } ],
@@ -52,6 +56,7 @@
       "name": "Spear",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -65,8 +70,10 @@
     {
       "key": "molotov-cocktail",
       "name": "Molotov Cocktail",
+      "name_pt": "Coquetel Molotov",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 1,
         "negatives": [ { "name": "Clumsy" } ],
@@ -75,13 +82,16 @@
         "availability": [ { "name": "A sock and a bottle of liquor away" } ],
         "powers": "Incendiary"
       },
+      "description": "<p>Simple to make, these so-called “weapons of convenience” can nevertheless be quite effective in battle, especially given how much certain monsters are afraid of fire.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 251 }
     },
     {
       "key": "explosive-grenade",
       "name": "Explosive Grenade",
+      "name_pt": "Granada Explosiva",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 3,
         "negatives": [ { "name": "Loud", "count": 2 } ],
@@ -89,14 +99,16 @@
         "availability": [ { "name": "Arsenal x4. Alternately, Police x5 or Underworld x5, and even then there'd better be a hefty bribe or extremely plausible cover story involved" } ],
         "powers": "Blast Radius"
       },
-      "description": "Blast Radius: inflicts three levels of lethal damage on the target of the challenge and anyone touching the target at the time (even on a win, unless they specify taking cover); two levels on anyone within a pace of the target who fails a Simple Test (half on a success); one level on anyone within two paces who fails or ties a Simple Test. These ranges are not cumulative. Anyone who takes damage from the blast is knocked to the ground and must spend a turn getting up unless they possess exceptional strength or endurance.",
+      "description": "<p>Blast Radius: inflicts three levels of lethal damage on the target of the challenge and anyone touching the target at the time (even on a win, unless they specify taking cover); two levels on anyone within a pace of the target who fails a Simple Test (half on a success); one level on anyone within two paces who fails or ties a Simple Test. These ranges are not cumulative. Anyone who takes damage from the blast is knocked to the ground and must spend a turn getting up unless they possess exceptional strength or endurance.</p><p>Though few hunters have access to this kind of explosive hardware, truly hardcore (or insane) imbued have been known to use them against nests of monsters or even just one monumentally powerful target. Rest assured, however, that the authorities will stop at nothing to capture individuals who sport this kind of weaponry, and it’s next to impossible to explain why you have a crate of these things when the police pull you over.</p><p>Negative Traits: Loud x 2</p><p>Damage: Special (see below)</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 251 }
     },
     {
       "key": "crossbow",
       "name": "Crossbow",
+      "name_pt": "Besta",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Ranged",
         "bonus": 5,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -105,14 +117,16 @@
         "availability": [ { "name": "Arsenal x2" } ],
         "powers": "Armor-Piercing (ignores all armor except reinforced vests), Staking"
       },
-      "description": "Characters use the Athletics Ability for retests when using crossbows, and those without this Ability receive only half of the usual Bonus Traits (round down).",
+      "description": "<p>Characters use the Athletics Ability for retests when using crossbows, and those without this Ability receive only half of the usual Bonus Traits (round down).</p><p>These powerful weapons remain the one of the only armaments banned by an edict of the Catholic Church, who feared when they were first introduced that these weapons were so effective at killing that they would lead to the extinction of humanity. While those fears were a bit exaggerated, anyone who’s ever seen what one of these massively powerful weapons can do to even heavily armored targets understands what made the church so nervous. Crossbows gain their power from a winch mechanism, allowing them to build up a great amount of power with relatively little effort. Note: Characters use the Athletics Ability for retests when using crossbows, and those without this Ability receive only half of the usual Bonus Traits (round down) due to the difficulty of using these weapons.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 252 }
     },
     {
       "key": "longbow",
       "name": "Longbow",
+      "name_pt": "Arco Longo",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Ranged",
         "bonus": 6,
         "negatives": [ { "name": "Fragile" }, { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -121,14 +135,16 @@
         "availability": [ { "name": "Arsenal x1" } ],
         "powers": "Armor-Piercing (ignores chain or plate armor), Staking, Destroy Shield"
       },
-      "description": "Characters use the Athletics Ability for retests when using bows, and those without this Ability receive only half of the usual Bonus Traits (round down). Modern compound bows do not have the Negative Trait Clumsy, but give the user only five Bonus Traits.",
+      "description": "<p>Characters use the Athletics Ability for retests when using bows, and those without this Ability receive only half of the usual Bonus Traits (round down). Modern compound bows do not have the Negative Trait Clumsy, but give the user only five Bonus Traits.</p><p>These huge, powerful bows make mincemeat of many kinds of armor, and quite a few imbued who were game hunters before the Heralds touched them have adapted their skill with these weapons to hunt larger prey. Modern compound bows are smaller and use pulley systems to generate powerful pull; these bows do not have the Negative Trait Clumsy, but give the user only five Bonus Traits. Note: Characters use the Athletics Ability for retests when using bows, and those without this Ability receive only half of the usual Bonus Traits due to the difficulty of using these weapons.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 252 }
     },
     {
       "key": "pistol",
       "name": "Pistol",
+      "name_pt": "Pistola",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 2,
         "negatives": [ { "name": "Loud" } ],
@@ -136,13 +152,16 @@
         "damage_amount": 2,
         "availability": [ { "name": "Arsenal x1, if registered; Arsenal x2, Police x4, Street x3 or Underworld x2 otherwise" } ]
       },
+      "description": "<p>This designation covers nearly any sort of small- and medium-caliber handgun commonly encountered, from zip guns and holdout pieces to 9mms and standard police-issue sidearms.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 253 }
     },
     {
       "key": "heavy-pistol",
       "name": "Heavy Pistol",
+      "name_pt": "Pistola Pesada",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 2,
         "negatives": [ { "name": "Loud" } ],
@@ -151,13 +170,16 @@
         "availability": [ { "name": "Arsenal x1, if registered; Arsenal x2, Police x4, Street x4 or Underworld x3 otherwise" } ],
         "powers": "High-Caliber"
       },
+      "description": "<p>This designation covers the monsters of the handgun range, from the Desert Eagle to a .454 Cassull. These tremendous guns use high-caliber ammunition to punch large holes in their targets.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 253 }
     },
     {
       "key": "rifle",
       "name": "Rifle",
+      "name_pt": "Fuzil",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -166,13 +188,16 @@
         "availability": [ { "name": "Arsenal x1, if registered; Arsenal x2, Police x4, Street x4 or Underworld x3 otherwise" } ],
         "powers": "High-Caliber (only with ammunition acquired for it separately)"
       },
+      "description": "<p>Favored by many hunters and snipers.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 253 }
     },
     {
       "key": "shotgun",
       "name": "Shotgun",
+      "name_pt": "Espingarda",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -181,13 +206,16 @@
         "availability": [ { "name": "Arsenal x1, if registered; Arsenal x2, Police x4, Street x4 or Underworld x3 otherwise" } ],
         "powers": "Spray, Mass-Trauma"
       },
+      "description": "<p>This powerful weapon fires a spray of pellets, making targets easy to hit.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 253 }
     },
     {
       "key": "submachine-gun",
       "name": "Submachine Gun",
+      "name_pt": "Submetralhadora",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 2,
         "negatives": [ { "name": "Loud" } ],
@@ -196,13 +224,16 @@
         "availability": [ { "name": "Arsenal x3, if registered; Arsenal x4, Police x4, Street x4 or Underworld x3 otherwise" } ],
         "powers": "Spray, Fully Automatic"
       },
+      "description": "<p>These weapons are very powerful, and they fire a large number of bullets very quickly, making them the favorite weapons of many gangs, where accuracy isn’t as important as hitting a large number of targets at the same time. The law requires these guns be sold as non-automatic weapons, with only single-shot capability, but a use of the Repair Ability can convert them to fully automatic fire.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 253 }
     },
     {
       "key": "assault-rifle",
       "name": "Assault Rifle",
+      "name_pt": "Fuzil de Assalto",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -211,14 +242,16 @@
         "availability": [ { "name": "Arsenal x3, if registered and semiautomatic. Arsenal x4, Police x5 or Underworld x5 otherwise" } ],
         "powers": "Spray, Armor-Piercing (ignores all armor except reinforced vests), High-Caliber (acquired separately), Fully Automatic"
       },
-      "description": "Designed for infantry soldiers in conventional warfare; the bigger and scarier relatives of submachine guns.",
+      "description": "<p>Designed for infantry soldiers in conventional warfare; the bigger and scarier relatives of submachine guns.</p><p>The bigger and scarier relatives of submachine guns, these massively powerful firearms were designed for infantry soldiers in conventional warfare, and generate accordingly impressive results. They can take down targets in all but the heaviest conventional armor, employ powerful ammunition to inflict massive wounds and rake an area with a tremendous number of bullets. The law requires these guns be sold as non-automatic weapons, with only single-shot capability, but a gunsmith can convert them to fully automatic fire.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 254 }
     },
     {
       "key": "flamethrower",
       "name": "Flamethrower",
+      "name_pt": "Lança-Chamas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 6,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" }, { "name": "Loud" } ],
@@ -227,35 +260,39 @@
         "availability": [ { "name": "Arsenal x5, you wacko" } ],
         "powers": "Spray, Incendiary, Mass-Trauma"
       },
-      "description": "Anyone attempting to use one of these weapons without at least three levels of the Firearms Ability must make a Simple Test every time it is fired; on a loss, they accidentally light themselves on fire and must take measures to extinguish themselves.",
+      "description": "<p>Anyone attempting to use one of these weapons without at least three levels of the Firearms Ability must make a Simple Test every time it is fired; on a loss, they accidentally light themselves on fire and must take measures to extinguish themselves.</p><p>While something beyond the training (or madness) of most ordinary hunters, a few truly driven imbued have made use of these weapons to sweep out nests of creatures or just put the hurting on some unfortunate solitary creature. By their very nature, flamethrowers are tricky weapons to use at the very least; anyone attempting to use one of these weapons without at least three levels of the Firearms Ability must make a Simple Test every time it is fired. On a loss, they have accidentally lit themselves on fire and must take measures to extinguish themselves (quickly!) to avoid further harm, or worse having the gas tank explode.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 254 }
     },
     {
       "key": "bulletproof-vest",
       "name": "Bulletproof Vest",
+      "name_pt": "Colete à prova de balas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Modern",
         "level": 2,
         "negatives": [ { "name": "Heavy" } ],
         "availability": [ { "name": "Arsenal x2, Police x4 or Underworld x3" } ]
       },
-      "description": "Health Levels: 2.",
+      "description": "<p>Health Levels: 2.</p><p>This basic level of protection shields the wearer from some dangers, and doesn’t attract the same kind of attention that more complicated forms of armor are bound to bring.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 255 }
     },
     {
       "key": "reinforced-riot-armor",
       "name": "Reinforced (Riot) Armor",
+      "name_pt": "Armadura reforçada (antimotim)",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Modern",
         "level": 3,
         "negatives": [ { "name": "Heavy" }, { "name": "Clumsy" } ],
         "availability": [ { "name": "Arsenal x4, Police x5 or Underworld x4" } ]
       },
-      "description": "Health Levels: 3. Bodysuits favored by military personnel and law enforcement officers expecting dangerous situations.",
+      "description": "<p>Health Levels: 3. Bodysuits favored by military personnel and law enforcement officers expecting dangerous situations.</p><p>The favored type of armor for military personnel and law enforcement officers expecting dangerous situations, these bodysuits provide excellent protection, even stopping many types of small-arms fire.</p>",
       "source": { "book": "Laws of the Reckoning", "code": "WW05037", "page": 255 }
     }
   ]

@@ -7,7 +7,8 @@ import SearchableSelect from '../shared/SearchableSelect';
 import Modal from '../shared/Modal';
 import WithDots from '../shared/Dots';
 import { groupTraitsByField } from '../../lib/groupTraitsByField';
-import { groupCatalogItems } from '../../lib/catalogGroups';
+import { itemPickList } from '../../lib/itemPickList';
+import { isPortugueseLocale } from '../../lib/localizeName';
 import { identityGroupValues } from '../../lib/identityGroups';
 import { costChoices } from '../../lib/costChoices';
 import { DOT } from '../../lib/displayTemper';
@@ -256,18 +257,18 @@ export function TraitListEditor( {
 	pricing,
 	onAbout,
 }: TraitListEditorProps ) {
-	// Memoized: large catalogs make this expensive to recompute on every keystroke.
-	const itemNames = useMemo(
-		() => definition.items.map( ( item ) => item.name ),
-		[ definition.items ]
-	);
-
 	const preferredGroups = useMemo(
 		() => identityGroupValues( sheetData ),
 		[ sheetData ]
 	);
-	const itemGroups = useMemo(
-		() => groupCatalogItems( definition.items, preferredGroups ),
+	// Memoized: large catalogs make this expensive to recompute on every keystroke.
+	const pickList = useMemo(
+		() =>
+			itemPickList(
+				definition.items,
+				preferredGroups,
+				isPortugueseLocale()
+			),
 		[ definition.items, preferredGroups ]
 	);
 	const [ draft, setDraft ] = useState< DraftState | null >( null );
@@ -773,10 +774,13 @@ export function TraitListEditor( {
 									</label>
 									<SearchableSelect
 										id={ `${ blockSlug }-trait-name` }
-										{ ...( itemGroups.length > 0
-											? { groups: itemGroups }
-											: { options: itemNames } ) }
-										value={ draft.name }
+										{ ...( pickList.groups.length > 0
+											? { groups: pickList.groups }
+											: { options: pickList.options } ) }
+										aliases={ pickList.aliases }
+										value={ pickList.labelFor(
+											draft.name
+										) }
 										allowCustom={
 											definition.allow_custom ?? false
 										}
@@ -788,12 +792,38 @@ export function TraitListEditor( {
 											'Name',
 											'beyond-elysium'
 										) }
-										hint={ prices?.hint }
-										onVisibleOptions={ prices?.request }
-										onChange={ ( name, isCustom ) =>
+										hint={
+											prices
+												? ( label ) =>
+														prices.hint(
+															pickList.nameFor(
+																label,
+																false
+															)
+														)
+												: undefined
+										}
+										onVisibleOptions={
+											prices
+												? ( labels ) =>
+														prices.request(
+															labels.map(
+																( label ) =>
+																	pickList.nameFor(
+																		label,
+																		false
+																	)
+															)
+														)
+												: undefined
+										}
+										onChange={ ( label, isCustom ) =>
 											setDraft( {
 												...draft,
-												name,
+												name: pickList.nameFor(
+													label,
+													isCustom
+												),
 												isCustom,
 												chosenCost: undefined,
 											} )

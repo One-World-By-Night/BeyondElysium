@@ -604,6 +604,8 @@ class Catalog_Validator {
 			$errors[] = '`play_spend` belongs only on a trait_list block';
 		}
 
+		$errors = array_merge( $errors, self::validate_includes( $definition, $section_type, $slug ) );
+
 		if ( $section_type === 'trait_list' ) {
 			$errors = array_merge( $errors, self::validate_trait_list( $definition ) );
 		} elseif ( $section_type === 'tiered_power' ) {
@@ -614,6 +616,72 @@ class Catalog_Validator {
 			$errors = array_merge( $errors, self::validate_identity_field( $definition ) );
 		}
 
+		return $errors;
+	}
+
+	/**
+	 * `includes`, on a trait_list block only: a list of other blocks' slugs, each once. No entry carries the mark a merge
+	 * puts on an included entry.
+	 *
+	 * @param array<string,mixed> $definition
+	 * @return string[]
+	 */
+	private static function validate_includes( array $definition, string $section_type, string $slug ): array {
+		$errors = [];
+		foreach ( (array) ( $definition['items'] ?? [] ) as $item ) {
+			if ( is_array( $item ) && array_key_exists( Block_Includes::MARK, $item ) ) {
+				$errors[] = sprintf( '"%s" carries `%s`, which only a read adds', (string) ( $item['name'] ?? '?' ), Block_Includes::MARK );
+			}
+		}
+		if ( ! array_key_exists( 'includes', $definition ) ) {
+			return $errors;
+		}
+		if ( $section_type !== 'trait_list' ) {
+			$errors[] = '`includes` belongs only on a trait_list block';
+			return $errors;
+		}
+		$includes = $definition['includes'];
+		if ( ! is_array( $includes ) || $includes === [] || ! array_is_list( $includes ) ) {
+			$errors[] = '`includes` must be a non-empty list of block slugs';
+			return $errors;
+		}
+		$seen = [];
+		foreach ( $includes as $other ) {
+			if ( ! is_string( $other ) || $other === '' ) {
+				$errors[] = '`includes` must list block slugs';
+			} elseif ( $other === $slug ) {
+				$errors[] = sprintf( '`includes` names the block itself, "%s"', $other );
+			} elseif ( isset( $seen[ $other ] ) ) {
+				$errors[] = sprintf( '`includes` names "%s" twice', $other );
+			} else {
+				$seen[ $other ] = true;
+			}
+		}
+		return $errors;
+	}
+
+	/**
+	 * Every block a block's `includes` names is a declared trait_list block that includes nothing itself.
+	 *
+	 * @param array<string,mixed>               $data           The block's decoded file.
+	 * @param array<string,array<string,mixed>> $blocks_by_slug Every block file, by slug.
+	 * @return string[]
+	 */
+	public static function validate_includes_refs( array $data, array $blocks_by_slug ): array {
+		if ( ( $data['kind'] ?? '' ) !== 'block' ) {
+			return [];
+		}
+		$errors = [];
+		foreach ( Block_Includes::slugs( $data['definition'] ?? [] ) as $other ) {
+			$included = $blocks_by_slug[ $other ] ?? null;
+			if ( ! is_array( $included ) ) {
+				$errors[] = sprintf( '`includes` names "%s", which the catalog does not have', $other );
+			} elseif ( ( $included['section_type'] ?? '' ) !== 'trait_list' ) {
+				$errors[] = sprintf( '`includes` names "%s", which is not a trait_list block', $other );
+			} elseif ( Block_Includes::slugs( $included['definition'] ?? [] ) !== [] ) {
+				$errors[] = sprintf( '`includes` names "%s", which includes other blocks itself', $other );
+			}
+		}
 		return $errors;
 	}
 
@@ -1025,6 +1093,9 @@ class Catalog_Validator {
 				if ( is_array( $power ) && ( ! isset( $power[ $field ] ) || ! is_string( $power[ $field ] ) || $power[ $field ] === '' ) ) {
 					$errors[] = sprintf( '"%s" has no string `%s` - `_meta.spent_from.by_family_field` names a field every family must carry', $name, $field );
 				}
+				if ( is_array( $power ) && array_key_exists( 'spends_virtue', $power ) && ! is_bool( $power['spends_virtue'] ) ) {
+					$errors[] = sprintf( '"%s" has a `spends_virtue` that is not true or false', $name );
+				}
 				if ( is_array( $power ) && array_key_exists( 'creed_restricted_to', $power ) ) {
 					$any_creed_restricted = true;
 					$list = $power['creed_restricted_to'];
@@ -1183,6 +1254,8 @@ class Catalog_Validator {
 			}
 		}
 
+		$errors = array_merge( $errors, self::validate_alternates( $power, $name ) );
+
 		// Rule 5: a declared file carries no overflow.
 		$overflow = (array) ( $power['overflow'] ?? [] );
 		if ( $overflow !== [] ) {
@@ -1193,6 +1266,69 @@ class Catalog_Validator {
 			);
 		}
 
+		return $errors;
+	}
+
+	/**
+	 * A ladder rung's `alternates`: other powers a character may hold at the same level. An alternate is a list entry
+	 * with a `power_name` and no `level`, `tier` or `cost`, and its name appears once in the family, among every rung,
+	 * pick and alternate. A pick carries none.
+	 *
+	 * @param array<string,mixed> $power
+	 * @return string[]
+	 */
+	private static function validate_alternates( array $power, string $name ): array {
+		$errors = [];
+		$taken  = [];
+		foreach ( (array) ( $power['levels'] ?? [] ) as $level ) {
+			if ( is_array( $level ) && is_string( $level['power_name'] ?? null ) && $level['power_name'] !== '' ) {
+				$taken[ strtolower( trim( $level['power_name'] ) ) ] = true;
+			}
+		}
+		foreach ( (array) ( $power['elder'] ?? [] ) as $rank => $picks ) {
+			foreach ( (array) $picks as $j => $pick ) {
+				if ( ! is_array( $pick ) ) {
+					continue;
+				}
+				if ( is_string( $pick['power_name'] ?? null ) && $pick['power_name'] !== '' ) {
+					$taken[ strtolower( trim( $pick['power_name'] ) ) ] = true;
+				}
+				if ( array_key_exists( 'alternates', $pick ) ) {
+					$errors[] = sprintf( '"%s" elder.%s[%s] carries `alternates` - only a ladder rung carries alternates', $name, (string) $rank, (string) $j );
+				}
+			}
+		}
+		foreach ( (array) ( $power['levels'] ?? [] ) as $i => $level ) {
+			if ( ! is_array( $level ) || ! array_key_exists( 'alternates', $level ) ) {
+				continue;
+			}
+			$alternates = $level['alternates'];
+			if ( ! is_array( $alternates ) || ! array_is_list( $alternates ) ) {
+				$errors[] = sprintf( '"%s" levels[%s] `alternates` is not a list', $name, (string) $i );
+				continue;
+			}
+			foreach ( $alternates as $k => $alternate ) {
+				if ( ! is_array( $alternate ) ) {
+					$errors[] = sprintf( '"%s" levels[%s] alternates[%s] is not an object', $name, (string) $i, (string) $k );
+					continue;
+				}
+				$alt_name = $alternate['power_name'] ?? null;
+				if ( ! is_string( $alt_name ) || trim( $alt_name ) === '' ) {
+					$errors[] = sprintf( '"%s" levels[%s] alternates[%s] has no `power_name`', $name, (string) $i, (string) $k );
+				} else {
+					$key = strtolower( trim( $alt_name ) );
+					if ( isset( $taken[ $key ] ) ) {
+						$errors[] = sprintf( '"%s" names "%s" twice - a power appears once in a family, as a rung, an alternate or a pick', $name, $alt_name );
+					}
+					$taken[ $key ] = true;
+				}
+				foreach ( [ 'level', 'tier', 'cost' ] as $own ) {
+					if ( array_key_exists( $own, $alternate ) ) {
+						$errors[] = sprintf( '"%s" levels[%s] alternates[%s] sets `%s`, but an alternate sits at its rung\'s level, tier and price', $name, (string) $i, (string) $k, $own );
+					}
+				}
+			}
+		}
 		return $errors;
 	}
 
@@ -1639,8 +1775,13 @@ class Catalog_Validator {
 			return [ '`items` must be a non-empty list' ];
 		}
 
-		$schemas = require __DIR__ . '/world-object-schemas.php';
-		$seen    = [];
+		$detail = $data['source_detail'] ?? null;
+		if ( $detail !== null && $detail !== 'book_only' ) {
+			$errors[] = '`source_detail` is `book_only` or absent';
+		}
+		$book_only = $detail === 'book_only';
+		$schemas   = require __DIR__ . '/world-object-schemas.php';
+		$seen      = [];
 
 		foreach ( $items as $i => $item ) {
 			$at = sprintf( 'items[%s]', (string) $i );
@@ -1669,10 +1810,19 @@ class Catalog_Validator {
 			}
 
 			$source = $item['source'] ?? null;
-			if ( ! is_array( $source ) || ! is_string( $source['book'] ?? null ) || $source['book'] === ''
+			if ( $book_only ) {
+				if ( ! is_array( $source ) || ! is_string( $source['book'] ?? null ) || $source['book'] === ''
+					|| ( isset( $source['code'] ) && ( ! is_string( $source['code'] ) || $source['code'] === '' ) )
+					|| ( isset( $source['page'] ) && ! is_int( $source['page'] ) ) ) {
+					$errors[] = "{$at} needs a `source` naming its `book`, with a non-empty `code` and an integer `page` when it has them";
+				}
+			} elseif ( ! is_array( $source ) || ! is_string( $source['book'] ?? null ) || $source['book'] === ''
 				|| ! is_string( $source['code'] ?? null ) || $source['code'] === ''
 				|| ! is_int( $source['page'] ?? null ) ) {
 				$errors[] = "{$at} needs a `source` naming `book`, `code`, and an integer `page`";
+			}
+			if ( isset( $item['name_pt'] ) && ( ! is_string( $item['name_pt'] ) || $item['name_pt'] === '' ) ) {
+				$errors[] = "{$at} `name_pt` must be a non-empty string";
 			}
 
 			if ( $schema === null ) {
@@ -1682,6 +1832,14 @@ class Catalog_Validator {
 			if ( ! is_array( $properties ) ) {
 				$errors[] = "{$at} `properties` must be an object";
 				continue;
+			}
+			if ( $object_type === 'item' ) {
+				if ( ! in_array( $properties['item_kind'] ?? null, Item_Catalog::KINDS, true ) ) {
+					$errors[] = sprintf( '%s `properties.item_kind` must be one of: %s', $at, implode( ', ', Item_Catalog::KINDS ) );
+				}
+				if ( isset( $properties['creature_type'] ) && ! in_array( $properties['creature_type'], Item_Catalog::CREATURE_TYPES, true ) ) {
+					$errors[] = sprintf( '%s `properties.creature_type` must be one of: %s', $at, implode( ', ', Item_Catalog::CREATURE_TYPES ) );
+				}
 			}
 			foreach ( $properties as $prop_key => $value ) {
 				if ( ! array_key_exists( $prop_key, $schema ) ) {

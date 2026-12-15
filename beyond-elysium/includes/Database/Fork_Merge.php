@@ -23,14 +23,15 @@ class Fork_Merge {
 	 * entry.
 	 */
 	const KEYED_LISTS = [
-		'items'    => 'name',
-		'pools'    => 'name',
-		'fields'   => 'name',
-		'powers'   => 'name',
-		'levels'   => 'power_name',
-		'overflow' => 'power_name',
-		'sections' => 'block_slug',
-		'steps'    => 'id',
+		'items'      => 'name',
+		'pools'      => 'name',
+		'fields'     => 'name',
+		'powers'     => 'name',
+		'levels'     => 'power_name',
+		'alternates' => 'power_name',
+		'overflow'   => 'power_name',
+		'sections'   => 'block_slug',
+		'steps'      => 'id',
 	];
 
 	/**
@@ -127,6 +128,31 @@ class Fork_Merge {
 			$result = is_array( $merged ) ? $merged : $result;
 		}
 		return $result;
+	}
+
+	/**
+	 * The names of the entries of a keyed list the chronicle took out of its copy: each recorded change that is a whole
+	 * entry of the list the copy does not hold.
+	 *
+	 * @param array<string,mixed> $changes What the chronicle changed.
+	 * @param array<string,mixed> $copy    The chronicle's copy.
+	 * @param string              $list    The list's key, such as `items`.
+	 * @return string[]
+	 */
+	public static function removed_names( array $changes, array $copy, string $list ): array {
+		$id_key = self::KEYED_LISTS[ $list ] ?? 'name';
+		$names  = [];
+		foreach ( self::records( $changes ) as $record ) {
+			$path = $record['path'];
+			if ( count( $path ) !== 2 || $path[0] !== $list || ! is_array( $path[1] ) ) {
+				continue;
+			}
+			$id = self::step_id( $path[1] );
+			if ( $id !== '' && self::is_absent( self::entry_in( $copy[ $list ] ?? null, $id, $id_key ) ) ) {
+				$names[] = $id;
+			}
+		}
+		return $names;
 	}
 
 	/**

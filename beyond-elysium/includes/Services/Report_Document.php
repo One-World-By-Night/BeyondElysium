@@ -613,7 +613,7 @@ class Report_Document {
 	 * @return array<string,mixed>
 	 */
 	private static function build_house_rules( array $report, object $game, bool $can_manage ): array {
-		$blocks = Schema_Block::all_for_game_by_types( [ 'trait_list', 'tiered_power' ], (string) $game->slug );
+		$blocks = Schema_Block::all_for_game_by_types( [ 'trait_list', 'tiered_power' ], (string) $game->slug, true );
 		foreach ( $blocks as $block ) {
 			St_Visibility::filter_catalog_block( $block, $game, $can_manage );
 		}

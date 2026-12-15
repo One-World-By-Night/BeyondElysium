@@ -86,11 +86,11 @@ class CatalogCutoverPlanThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_each_character_is_judged_against_its_own_chronicles_blocks(): void {
-		// Chronicle B keeps its own copy of vampire-abilities, without Brawl.
-		$fork                  = Schema_Block::find_or_create_fork_for_game( 'vampire-abilities', $this->b );
+		// Chronicle B keeps its own copy of General Abilities, which vampire-abilities includes, without Brawl.
+		$fork                  = Schema_Block::find_or_create_fork_for_game( 'general-abilities', $this->b );
 		$definition            = json_decode( wp_json_encode( $fork->definition ), true );
 		$definition['items']   = array_values( array_filter( $definition['items'], static fn( $item ) => $item['name'] !== 'Brawl' ) );
-		Schema_Block::update( 'vampire-abilities', [ 'definition' => $definition ], $this->b );
+		Schema_Block::update( 'general-abilities', [ 'definition' => $definition ], $this->b );
 
 		$sheet = [ 'met-abilities' => [ [ 'name' => 'Brawl', 'count' => 3 ] ] ];
 		$this->character( $this->a, 'vampire', 'Global Vampire', $sheet );

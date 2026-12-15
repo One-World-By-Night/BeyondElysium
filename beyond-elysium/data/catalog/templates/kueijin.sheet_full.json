@@ -138,6 +138,15 @@
       },
       {
         "order": 14,
+        "title": "Rites",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "kueijin-rites"
+      },
+      {
+        "order": 15,
         "title": "Shintai",
         "width": "half",
         "column": 1,
@@ -146,7 +155,7 @@
         "block_slug": "kueijin-shintai"
       },
       {
-        "order": 15,
+        "order": 16,
         "title": "Merits",
         "width": "half",
         "column": 1,
@@ -158,7 +167,7 @@
         ]
       },
       {
-        "order": 16,
+        "order": 17,
         "title": "Flaws",
         "width": "half",
         "column": 1,
@@ -170,7 +179,7 @@
         ]
       },
       {
-        "order": 17,
+        "order": 18,
         "title": "Derangements",
         "width": "half",
         "column": 1,
@@ -179,7 +188,7 @@
         "block_slug": "met-derangements"
       },
       {
-        "order": 18,
+        "order": 19,
         "title": "Status",
         "width": "half",
         "column": 1,
@@ -188,7 +197,7 @@
         "block_slug": "kueijin-status"
       },
       {
-        "order": 19,
+        "order": 20,
         "title": "Guanxi",
         "width": "half",
         "column": 1,

@@ -114,7 +114,7 @@ class Approval_Rules_Controller extends Base_Controller {
 		}
 
 		$rules = [];
-		foreach ( Schema_Block::all_for_game_by_types( self::APPLICABLE_SECTION_TYPES, $request['game_slug'] ) as $block ) {
+		foreach ( Schema_Block::all_for_game_by_types( self::APPLICABLE_SECTION_TYPES, $request['game_slug'], true ) as $block ) {
 			array_push( $rules, ...self::extract_rules( $block ) );
 		}
 
@@ -132,7 +132,7 @@ class Approval_Rules_Controller extends Base_Controller {
 	 */
 	public static function own_rule_count( string $game_slug ): int {
 		$count = 0;
-		foreach ( Schema_Block::forks_for_game_by_types( self::APPLICABLE_SECTION_TYPES, $game_slug ) as $block ) {
+		foreach ( Schema_Block::forks_for_game_by_types( self::APPLICABLE_SECTION_TYPES, $game_slug, true ) as $block ) {
 			$count += count( self::extract_rules( $block ) );
 		}
 		return $count;
@@ -286,7 +286,7 @@ class Approval_Rules_Controller extends Base_Controller {
 			return $target;
 		}
 
-		$current = Schema_Block::find_for_game( (string) $target['block_slug'], $request['game_slug'] );
+		$current = Schema_Block::find_own_for_game( (string) $target['block_slug'], $request['game_slug'] );
 		if ( ! $current ) {
 			return $this->error( 'block_not_found', __( 'Schema block not found.', 'beyond-elysium' ), 404 );
 		}
@@ -329,7 +329,7 @@ class Approval_Rules_Controller extends Base_Controller {
 		}
 		Transaction::commit( $unit );
 
-		return Schema_Block::find_for_game( $target['block_slug'], $request['game_slug'] )
+		return Schema_Block::find_own_for_game( $target['block_slug'], $request['game_slug'] )
 			?? $this->error( 'block_not_found', __( 'Schema block not found.', 'beyond-elysium' ), 404 );
 	}
 
@@ -348,7 +348,7 @@ class Approval_Rules_Controller extends Base_Controller {
 	 * @return object|\WP_Error The fork with the rule applied, ready to save.
 	 */
 	private static function fork_if_valid( array $target, \WP_REST_Request $request ) {
-		$current = Schema_Block::find_for_game( (string) $target['block_slug'], $request['game_slug'] );
+		$current = Schema_Block::find_own_for_game( (string) $target['block_slug'], $request['game_slug'] );
 		if ( ! $current ) {
 			return new \WP_Error( 'block_not_found', __( 'Schema block not found.', 'beyond-elysium' ), [ 'status' => 404 ] );
 		}

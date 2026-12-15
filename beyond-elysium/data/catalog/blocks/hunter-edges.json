@@ -22,12 +22,24 @@
     "allow_custom": false,
     "allow_multiples": false,
     "_meta": {
-      "ranks": [ "touched", "gifted", "devoted", "inspired", "exalted" ],
+      "ranks": [
+        "touched",
+        "gifted",
+        "devoted",
+        "inspired",
+        "exalted"
+      ],
       "ladder": {},
       "spent_from": {
         "pool_block": "hunter-virtues",
         "by_family_field": "virtue",
-        "rank_cost": { "touched": 1, "gifted": 2, "devoted": 3, "inspired": 4, "exalted": 5 },
+        "rank_cost": {
+          "touched": 1,
+          "gifted": 2,
+          "devoted": 3,
+          "inspired": 4,
+          "exalted": 5
+        },
         "creed_check": "hunter-identity.Creed"
       }
     },
@@ -38,24 +50,64 @@
         "levels": [],
         "elder": {
           "touched": [
-            { "level": null, "tier": "touched", "power_name": "Hide" },
-            { "level": null, "tier": "touched", "power_name": "Fool's Luck" }
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Hide"
+            },
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Fool's Luck"
+            }
           ],
           "gifted": [
-            { "level": null, "tier": "gifted", "power_name": "Illuminate" },
-            { "level": null, "tier": "gifted", "power_name": "Ease" }
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Illuminate"
+            },
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Ease"
+            }
           ],
           "devoted": [
-            { "level": null, "tier": "devoted", "power_name": "Radiate" },
-            { "level": null, "tier": "devoted", "power_name": "Inspire" }
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Radiate"
+            },
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Inspire"
+            }
           ],
           "inspired": [
-            { "level": null, "tier": "inspired", "power_name": "Confront" },
-            { "level": null, "tier": "inspired", "power_name": "Bond" }
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Confront"
+            },
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Bond"
+            }
           ],
           "exalted": [
-            { "level": null, "tier": "exalted", "power_name": "Blaze" },
-            { "level": null, "tier": "exalted", "power_name": "Backlash" }
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Blaze"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Backlash"
+            }
           ]
         }
       },
@@ -65,24 +117,64 @@
         "levels": [],
         "elder": {
           "touched": [
-            { "level": null, "tier": "touched", "power_name": "Demand" },
-            { "level": null, "tier": "touched", "power_name": "Project" }
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Demand"
+            },
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Project"
+            }
           ],
           "gifted": [
-            { "level": null, "tier": "gifted", "power_name": "Witness" },
-            { "level": null, "tier": "gifted", "power_name": "Revelation" }
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Witness"
+            },
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Revelation"
+            }
           ],
           "devoted": [
-            { "level": null, "tier": "devoted", "power_name": "Ravage" },
-            { "level": null, "tier": "devoted", "power_name": "Inflict" }
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Ravage"
+            },
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Inflict"
+            }
           ],
           "inspired": [
-            { "level": null, "tier": "inspired", "power_name": "Donate" },
-            { "level": null, "tier": "inspired", "power_name": "Ordeal" }
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Donate"
+            },
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Ordeal"
+            }
           ],
           "exalted": [
-            { "level": null, "tier": "exalted", "power_name": "Payback" },
-            { "level": null, "tier": "exalted", "power_name": "Expiate" }
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Payback"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Expiate"
+            }
           ]
         }
       },
@@ -92,24 +184,67 @@
         "levels": [],
         "elder": {
           "touched": [
-            { "level": null, "tier": "touched", "power_name": "Bluster" },
-            { "level": null, "tier": "touched", "power_name": "Outreach" }
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Bluster"
+            },
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Outreach"
+            }
           ],
           "gifted": [
-            { "level": null, "tier": "gifted", "power_name": "Insinuate" },
-            { "level": null, "tier": "gifted", "power_name": "Insight" }
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Insinuate"
+            },
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Insight"
+            }
           ],
           "devoted": [
-            { "level": null, "tier": "devoted", "power_name": "Respire" },
-            { "level": null, "tier": "devoted", "power_name": "Punish" }
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Respire",
+              "aliases": [
+                "Respite"
+              ]
+            },
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Punish"
+            }
           ],
           "inspired": [
-            { "level": null, "tier": "inspired", "power_name": "Becalm" },
-            { "level": null, "tier": "inspired", "power_name": "Abjure" }
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Becalm"
+            },
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Abjure"
+            }
           ],
           "exalted": [
-            { "level": null, "tier": "exalted", "power_name": "Suspend" },
-            { "level": null, "tier": "exalted", "power_name": "Shame" }
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Suspend"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Shame"
+            }
           ]
         }
       },
@@ -119,51 +254,155 @@
         "levels": [],
         "elder": {
           "touched": [
-            { "level": null, "tier": "touched", "power_name": "Foresee" },
-            { "level": null, "tier": "touched", "power_name": "Focus" }
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Foresee"
+            },
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Focus"
+            }
           ],
           "gifted": [
-            { "level": null, "tier": "gifted", "power_name": "Pinpoint" },
-            { "level": null, "tier": "gifted", "power_name": "Summon" }
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Pinpoint"
+            },
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Summon"
+            }
           ],
           "devoted": [
-            { "level": null, "tier": "devoted", "power_name": "Delve" },
-            { "level": null, "tier": "devoted", "power_name": "Rally" }
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Delve"
+            },
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Rally"
+            }
           ],
           "inspired": [
-            { "level": null, "tier": "inspired", "power_name": "Restore" },
-            { "level": null, "tier": "inspired", "power_name": "Unify" }
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Restore"
+            },
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Unify"
+            }
           ],
           "exalted": [
-            { "level": null, "tier": "exalted", "power_name": "Augur" },
-            { "level": null, "tier": "exalted", "power_name": "Determine" }
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Augur"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Determine"
+            }
           ]
         }
       },
       {
         "name": "Deviance Path",
         "virtue": "Vision",
-        "creed_restricted_to": [ "Deviance" ],
+        "creed_restricted_to": [
+          "Deviance"
+        ],
         "levels": [],
         "elder": {
-          "touched": [ { "level": null, "tier": "touched", "power_name": "Impart" } ],
-          "gifted": [ { "level": null, "tier": "gifted", "power_name": "Forewarn" } ],
-          "devoted": [ { "level": null, "tier": "devoted", "power_name": "Enrage" } ],
-          "inspired": [ { "level": null, "tier": "inspired", "power_name": "Reap" } ],
-          "exalted": [ { "level": null, "tier": "exalted", "power_name": "Spiral" } ]
+          "touched": [
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Impart"
+            }
+          ],
+          "gifted": [
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Forewarn"
+            }
+          ],
+          "devoted": [
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Enrage"
+            }
+          ],
+          "inspired": [
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Reap"
+            }
+          ],
+          "exalted": [
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Spiral"
+            }
+          ]
         }
       },
       {
         "name": "Isolation Path",
         "virtue": "Vision",
-        "creed_restricted_to": [ "Isolation" ],
+        "creed_restricted_to": [
+          "Isolation"
+        ],
         "levels": [],
         "elder": {
-          "touched": [ { "level": null, "tier": "touched", "power_name": "Reach" } ],
-          "gifted": [ { "level": null, "tier": "gifted", "power_name": "Send" } ],
-          "devoted": [ { "level": null, "tier": "devoted", "power_name": "Edict" } ],
-          "inspired": [ { "level": null, "tier": "inspired", "power_name": "Transcend" } ],
-          "exalted": [ { "level": null, "tier": "exalted", "power_name": "Proclaim" } ]
+          "touched": [
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Reach"
+            }
+          ],
+          "gifted": [
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Send"
+            }
+          ],
+          "devoted": [
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Edict"
+            }
+          ],
+          "inspired": [
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Transcend"
+            }
+          ],
+          "exalted": [
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Proclaim"
+            }
+          ]
         }
       },
       {
@@ -172,24 +411,64 @@
         "levels": [],
         "elder": {
           "touched": [
-            { "level": null, "tier": "touched", "power_name": "Ward" },
-            { "level": null, "tier": "touched", "power_name": "Alarm" }
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Ward"
+            },
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Alarm"
+            }
           ],
           "gifted": [
-            { "level": null, "tier": "gifted", "power_name": "Rejuvenate" },
-            { "level": null, "tier": "gifted", "power_name": "Lock" }
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Rejuvenate"
+            },
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Lock"
+            }
           ],
           "devoted": [
-            { "level": null, "tier": "devoted", "power_name": "Brand" },
-            { "level": null, "tier": "devoted", "power_name": "Guard" }
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Brand"
+            },
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Guard"
+            }
           ],
           "inspired": [
-            { "level": null, "tier": "inspired", "power_name": "Champion" },
-            { "level": null, "tier": "inspired", "power_name": "Protect" }
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Champion"
+            },
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Protect"
+            }
           ],
           "exalted": [
-            { "level": null, "tier": "exalted", "power_name": "Burn" },
-            { "level": null, "tier": "exalted", "power_name": "Blast" }
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Burn"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Blast"
+            }
           ]
         }
       },
@@ -199,24 +478,64 @@
         "levels": [],
         "elder": {
           "touched": [
-            { "level": null, "tier": "touched", "power_name": "Discern" },
-            { "level": null, "tier": "touched", "power_name": "Vigilance" }
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Discern"
+            },
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Vigilance"
+            }
           ],
           "gifted": [
-            { "level": null, "tier": "gifted", "power_name": "Burden" },
-            { "level": null, "tier": "gifted", "power_name": "Anathema" }
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Burden"
+            },
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Anathema"
+            }
           ],
           "devoted": [
-            { "level": null, "tier": "devoted", "power_name": "Balance" },
-            { "level": null, "tier": "devoted", "power_name": "Vow" }
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Balance"
+            },
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Vow"
+            }
           ],
           "inspired": [
-            { "level": null, "tier": "inspired", "power_name": "Pierce" },
-            { "level": null, "tier": "inspired", "power_name": "Confession" }
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Pierce"
+            },
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Confession"
+            }
           ],
           "exalted": [
-            { "level": null, "tier": "exalted", "power_name": "Expose" },
-            { "level": null, "tier": "exalted", "power_name": "Imprison" }
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Expose"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Imprison"
+            }
           ]
         }
       },
@@ -226,24 +545,91 @@
         "levels": [],
         "elder": {
           "touched": [
-            { "level": null, "tier": "touched", "power_name": "Cleave" },
-            { "level": null, "tier": "touched", "power_name": "Impact" }
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Cleave"
+            },
+            {
+              "level": null,
+              "tier": "touched",
+              "power_name": "Impact"
+            }
           ],
           "gifted": [
-            { "level": null, "tier": "gifted", "power_name": "Trail" },
-            { "level": null, "tier": "gifted", "power_name": "Muse of Flame" }
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Trail"
+            },
+            {
+              "level": null,
+              "tier": "gifted",
+              "power_name": "Muse of Flame"
+            }
           ],
           "devoted": [
-            { "level": null, "tier": "devoted", "power_name": "Smolder" },
-            { "level": null, "tier": "devoted", "power_name": "Fuel" }
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Smolder"
+            },
+            {
+              "level": null,
+              "tier": "devoted",
+              "power_name": "Fuel"
+            }
           ],
           "inspired": [
-            { "level": null, "tier": "inspired", "power_name": "Surge" },
-            { "level": null, "tier": "inspired", "power_name": "Firewalk" }
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Surge"
+            },
+            {
+              "level": null,
+              "tier": "inspired",
+              "power_name": "Firewalk"
+            }
           ],
           "exalted": [
-            { "level": null, "tier": "exalted", "power_name": "Smite" },
-            { "level": null, "tier": "exalted", "power_name": "Harpoon" }
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Smite"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Harpoon"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Corrupted Edges",
+        "virtue": "Patron",
+        "spends_virtue": false,
+        "source": "MET-Mechanics.xlsx, Hunter row: OWbN Hunter Imbued Packet",
+        "description": "<p>A Hunter whose Patron is a demon takes a Corrupted Edge at level 5. A player character needs the Hunter Coordinator's approval. The Hunter must hold a level 4 Edge from their Creed and have 10 in their Primary Virtue, may have only one level 5 Edge and never receives another, and gains the Patron Background at 5, permanently. A Corrupted Edge spends no Virtue Traits.</p>",
+        "levels": [],
+        "elder": {
+          "exalted": [
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Channel"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Enthrall"
+            },
+            {
+              "level": null,
+              "tier": "exalted",
+              "power_name": "Transport"
+            }
           ]
         }
       }

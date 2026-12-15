@@ -812,13 +812,13 @@ class Cost_Engine {
 	}
 
 	/**
-	 * Finds a tiered_power level entry by its Elder-and-above `power_name`.
+	 * Finds a tiered_power level entry by its `power_name`; an alternate's name finds the rung it sits at.
 	 *
 	 * @param object $power
 	 * @return object|null
 	 */
 	private static function find_power_level_by_name( $power, string $power_name ) {
-		return Trait_Alias_Resolver::find_level_by_name( Power_Levels::all( $power ), $power_name );
+		return Power_Levels::find_named( $power, $power_name );
 	}
 
 	/**

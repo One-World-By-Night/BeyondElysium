@@ -67,6 +67,12 @@
         "required": true
       },
       {
+        "block_slug": "kueijin-rites",
+        "label": "Rites",
+        "display_order": 61,
+        "required": false
+      },
+      {
         "block_slug": "kueijin-shintai",
         "label": "Shintai",
         "display_order": 62,

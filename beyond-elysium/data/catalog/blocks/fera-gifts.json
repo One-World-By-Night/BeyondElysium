@@ -18,18 +18,21 @@
       "ranks": [
         "basic",
         "intermediate",
-        "advanced"
+        "advanced",
+        "elder"
       ],
       "ladder": {},
       "costs": {
         "basic": 3,
         "intermediate": 6,
-        "advanced": 9
+        "advanced": 9,
+        "elder": 12
       },
       "out_of_type": {
         "basic": "+1",
         "intermediate": "+1",
-        "advanced": "+1"
+        "advanced": "+1",
+        "elder": "+1"
       },
       "levels": {
         "basic": 1,
@@ -178,9 +181,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Shadow Sway",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 275"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spider Scurry",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 275"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Spittle of Corrosion",
               "cost": "3",
               "source": "Kumo"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spittle of Corruption",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 275; Players Guide to the Changing Breeds, pg. 191"
             }
           ],
           "intermediate": [
@@ -213,6 +237,13 @@
               "power_name": "Elder Wisdom",
               "cost": "9",
               "source": "Kumo"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Megarachnid",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 275"
             }
           ]
         }
@@ -260,6 +291,13 @@
               "power_name": "Lead-Line",
               "cost": "3",
               "source": "Kumoti"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Inspiration",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "intermediate": [
@@ -415,6 +453,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Beneath Notice",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 66; Players Guide to the Changing Breeds, pg. 48"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Breath of Ananasa",
               "cost": "3",
               "source": "Tenere"
@@ -469,6 +514,13 @@
               "power_name": "Web Sheet",
               "cost": "6",
               "source": "Tenere"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Web Street",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to the Changing Breeds, pg. 48"
             }
           ],
           "advanced": [
@@ -478,6 +530,20 @@
               "power_name": "Spider on a Mirror",
               "cost": "9",
               "source": "Tenere"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Thieving Talons of Spiders",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 66"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Thieving Touch of Spiders",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ]
         }
@@ -622,6 +688,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Blinding Spit",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Visceral Agony",
               "cost": "3",
               "source": "Wyrsta"
@@ -728,6 +801,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Man-Spider Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Many Eyes",
               "cost": "3",
               "source": "Gifts, Ananasi General"
@@ -738,6 +818,13 @@
               "power_name": "Morphean Bite",
               "cost": "3",
               "source": "Gifts, Ananasi General"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Replenishment of the Flesh",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             },
             {
               "level": null,
@@ -898,6 +985,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Tick Body",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Trap Door",
               "cost": "6",
               "source": "Gifts, Ananasi General"
@@ -964,9 +1058,44 @@
               "power_name": "Crushing Jaws",
               "cost": "3",
               "source": "Ajaba"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Feral Grin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 51; Players Guide to the Changing Breeds, pg. 40"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Gift of Terror",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 51; Players Guide to the Changing Breeds, pg. 40"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Gender Shift",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 51"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 51"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Clan Loyalty",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to the Changing Breeds, pg. 40"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -982,6 +1111,13 @@
               "power_name": "Laughter of the Soul",
               "cost": "9",
               "source": "Ajaba"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Strength of Kilimanjaro",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
             }
           ]
         }
@@ -1138,6 +1274,13 @@
               "power_name": "Vision Cloud",
               "cost": "6",
               "source": "Balam"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wandering Forest",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 107; Changing Breeds W20, pg. 88; Players Guide to the Changing Breeds, pg. 70; Werewolf Players Guide, pg. 143"
             }
           ],
           "advanced": [
@@ -1177,6 +1320,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Alms to the Poor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Mousemaze",
               "cost": "3",
               "source": "Bubasti"
@@ -1187,6 +1337,13 @@
               "power_name": "Scholar's Friend",
               "cost": "3",
               "source": "Bubasti"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Barrier",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 88; Players Guide to the Changing Breeds, pg. 71"
             },
             {
               "level": null,
@@ -1237,9 +1394,25 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Shadow Breathern",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 88; Players Guide to the Changing Breeds, pg. 72"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Spirit Wall",
               "cost": "9",
               "source": "Bubasti"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Fleeing Scarab",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 109"
             }
           ]
         }
@@ -1270,6 +1443,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Mother's Blessing / Curse",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 110"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Satyr's Wisdom",
               "cost": "3",
               "source": "Ceilican"
@@ -1283,6 +1463,13 @@
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Data Flow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 110"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -1363,12 +1550,26 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Mine",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 87"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Perfect Cover",
               "cost": "3",
               "source": "Feline"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Chains of Mist",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 87"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -1409,6 +1610,13 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Judgment of Pestilence",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Revolt of the Land",
               "cost": "9",
               "source": "Feline"
@@ -1425,6 +1633,13 @@
         "levels": [],
         "elder": {
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sway of the Hypnotic Serpent",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: MET Book of the Wyrm, pg. 145"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -1464,6 +1679,20 @@
               "power_name": "Jam Technology",
               "cost": "3",
               "source": "Homid, Bastet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sweet Hunter’s Smile",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Urban Hunter",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 86"
             }
           ],
           "intermediate": [
@@ -1477,9 +1706,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Cowing the Bullet",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 86"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Craft of the Maker",
               "cost": "6",
               "source": "Homid, Bastet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Monkey’s Uncle",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             },
             {
               "level": null,
@@ -1496,6 +1739,13 @@
               "power_name": "Black Friday",
               "cost": "9",
               "source": "Homid, Bastet"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Deny the Hungry",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             }
           ]
         }
@@ -1605,6 +1855,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Paws of the Raging Spirit",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 112; Changing Breeds W20, pg. 89; Players Guide to the Changing Breeds, pg. 72"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Paws of the Raging Spirit Tiger",
               "cost": "6",
               "source": "Khan"
@@ -1615,6 +1872,13 @@
               "power_name": "Punishment from the Moon",
               "cost": "6",
               "source": "Khan"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Punishment of the Moon",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: MET Hengeyokai, pg. 62"
             },
             {
               "level": null,
@@ -1645,6 +1909,13 @@
               "power_name": "Thousand-Thunder Strike",
               "cost": "9",
               "source": "Khan"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Heaven Thunder Punch",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: MET Hengeyokai, pg. 62"
             }
           ]
         }
@@ -1678,6 +1949,13 @@
               "power_name": "Sense Primal Nature",
               "cost": "3",
               "source": "Metis, Bastet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Whisker Sight",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             }
           ],
           "intermediate": [
@@ -1777,9 +2055,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Bayou’s Embrace",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 89"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Element-Folk Favor",
               "cost": "6",
               "source": "Pumonca"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Hungry Earth",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             },
             {
               "level": null,
@@ -1877,6 +2169,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Still Breeze Blowing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Still Breeze Flowing",
               "cost": "6",
               "source": "Qualmi"
@@ -1919,6 +2218,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Heart of Storms",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 90"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Majesty",
               "cost": "3",
               "source": "Simba"
@@ -1936,6 +2242,13 @@
               "power_name": "Submit",
               "cost": "3",
               "source": "Simba"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sun Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 90"
             }
           ],
           "intermediate": [
@@ -1945,6 +2258,13 @@
               "power_name": "Bountiful Domination",
               "cost": "6",
               "source": "Simba"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bountiful Dominion",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             },
             {
               "level": null,
@@ -1963,12 +2283,40 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "King of the Beasts",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Shadow of the Moon's Light",
               "cost": "6",
               "source": "Simba"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shadow the Moon’s Light",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wrath of Kings",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 90"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Command the Multitude",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -1982,6 +2330,15 @@
               "power_name": "Rising Sun",
               "cost": "9",
               "source": "Simba"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Royal Privilege",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 117"
             }
           ]
         }
@@ -2061,6 +2418,13 @@
               "power_name": "All Beasts Under the Sun",
               "cost": "9",
               "source": "Swara"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Judgment of Pestilence",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             }
           ]
         }
@@ -2198,15 +2562,92 @@
               "power_name": "Touch the Mind",
               "cost": "3",
               "source": "Gifts, Bastet General"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Catfeet",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Open Seal",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Razor Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense the Truth",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Treeclimber",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dousing",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 97; Changing Breeds 1, pg. 172"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 86"
             }
           ],
           "intermediate": [
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Attunement",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Call the Pride",
               "cost": "6",
               "source": "Gifts, Bastet General"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Caper",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 98; Changing Breeds W20, pg. 86"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Cat Fear",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 98"
             },
             {
               "level": null,
@@ -2239,6 +2680,20 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Fortuna",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 99"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Freyja's Blessing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Breedbook Bastet, pg. 98"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Gift of Rage",
               "cost": "6",
               "source": "Gifts, Bastet General"
@@ -2249,6 +2704,13 @@
               "power_name": "Ignore Pain",
               "cost": "6",
               "source": "Gifts, Bastet General"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Impala’s Flight",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             },
             {
               "level": null,
@@ -2321,6 +2783,20 @@
               "power_name": "Soothe/Summon Storm",
               "cost": "9",
               "source": "Gifts, Bastet General"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Soothe/Summon Swarm",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1, pg. 178"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Walking Between Worlds",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
             },
             {
               "level": null,
@@ -2405,6 +2881,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Open Seal",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Raven's Gleaning",
               "cost": "3",
               "source": "Gifts, Corax"
@@ -2475,6 +2958,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Wire Sitter",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 100"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Word Beyond",
               "cost": "3",
               "source": "Gifts, Corax"
@@ -2508,6 +2998,13 @@
               "power_name": "Eyes of the Eagle",
               "cost": "6",
               "source": "Gifts, Corax"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Flight of Separation",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 101"
             },
             {
               "level": null,
@@ -2703,6 +3200,27 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Open Seal",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 117"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Walk Like a Man",
               "cost": "3",
               "source": "Arcas"
@@ -2884,6 +3402,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Exorcism",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Name the Spirit",
               "cost": "6",
               "source": "Kieh"
@@ -3036,6 +3561,13 @@
               "power_name": "Presence of the Great Bear",
               "cost": "3",
               "source": "Rishi"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Truth of Gaia",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "intermediate": [
@@ -3095,6 +3627,13 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Burrow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -3304,6 +3843,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Roused to Fury",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 115"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sense Pattern Breaker",
               "cost": "3",
               "source": "Gifts, Gurahl General"
@@ -3328,9 +3874,23 @@
               "power_name": "Ursa's Cleansing",
               "cost": "3",
               "source": "Gifts, Gurahl General"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyld Resurgence",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 115"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Calm the Savage Beast",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 115"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -3344,6 +3904,20 @@
               "power_name": "Ease the Fevered Mind",
               "cost": "6",
               "source": "Gifts, Gurahl General"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Heart of the Mountain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 115"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Hide the Bear",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 115"
             },
             {
               "level": null,
@@ -3371,9 +3945,23 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Gentle Soul",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 116"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Great Gandfather's Summons",
               "cost": "9",
               "source": "Gifts, Gurahl General"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Great Grandfather’s Summons",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ]
         }
@@ -3555,9 +4143,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Regal Authority",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Caerns Places of Power, pg. 159; Rage Across the World Volume 1, pg. 160"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sense Wyrm",
               "cost": "3",
               "source": "Shinju"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Speak with the Remnants of Thought",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Caerns Places of Power, pg. 159; Rage Across the World Volume 1, pg. 160"
             }
           ],
           "intermediate": [
@@ -3662,9 +4264,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Shadows at Dawn",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sight From Beyond",
               "cost": "3",
               "source": "Doshi"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Snare",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
             }
           ],
           "intermediate": [
@@ -3716,6 +4332,13 @@
               "power_name": "Swarm of Servants",
               "cost": "6",
               "source": "Doshi"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Fooling the Tiger",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Hengeyokai Shapshifters of the East, pg. 166"
             }
           ]
         }
@@ -3749,6 +4372,13 @@
               "power_name": "Falling Touch",
               "cost": "3",
               "source": "Eji"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 133"
             },
             {
               "level": null,
@@ -3862,6 +4492,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Liar's Craft",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Moon-Fan-Face-Shadow",
               "cost": "6",
               "source": "Gukutsushi"
@@ -3888,6 +4525,13 @@
               "power_name": "Madness",
               "cost": "9",
               "source": "Gukutsushi"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mist on the Water",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
             },
             {
               "level": null,
@@ -3935,6 +4579,13 @@
               "power_name": "Lore",
               "cost": "3",
               "source": "Kataribe"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Perfect Recall",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
             }
           ],
           "intermediate": [
@@ -4025,9 +4676,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Paper Shelter",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Paper Speech",
               "cost": "3",
               "source": "Ju-Fu"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Parchment of the Labyrinth",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Caerns Places of Power, pg. 159; Rage Across the World Volume 1, pg. 160"
             },
             {
               "level": null,
@@ -4062,9 +4727,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Binding",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Paper Beast",
               "cost": "6",
               "source": "Ju-Fu"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Parchment of Banishment",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Caerns Places of Power, pg. 159; Rage Across the World Volume 1, pg. 160"
             },
             {
               "level": null,
@@ -4078,9 +4757,23 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Gate",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Kidnap",
               "cost": "9",
               "source": "Ju-Fu"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Paper Armor",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
             },
             {
               "level": null,
@@ -4133,6 +4826,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Ghost Speech",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Kitsune Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Puppeteer's Secret",
               "cost": "6",
               "source": "Gifts, Kitsune General"
@@ -4161,6 +4861,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Call to Duty",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Cooking",
               "cost": "3",
               "source": "Decorated Sun"
@@ -4175,6 +4882,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Mother’s Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Persuasion",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Pilot Snake",
               "cost": "3",
               "source": "Decorated Sun"
@@ -4185,6 +4906,13 @@
               "power_name": "Talk",
               "cost": "3",
               "source": "Decorated Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Walking Between Worlds",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             },
             {
               "level": null,
@@ -4208,6 +4936,13 @@
               "power_name": "Long Running",
               "cost": "6",
               "source": "Decorated Sun"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Reshape Object",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "advanced": [
@@ -4278,9 +5013,30 @@
               "power_name": "Lambent Flame",
               "cost": "3",
               "source": "Eclipsed Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Razor Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Walking Between Worlds",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Dragon-King’s Majesty",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 151"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -4461,9 +5217,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Dreamspeak",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Glib Tongue",
               "cost": "3",
               "source": "Midnight Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Lambent Flame",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             },
             {
               "level": null,
@@ -4478,6 +5248,13 @@
               "power_name": "Spirits of Laughter",
               "cost": "3",
               "source": "Midnight Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Talk",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "intermediate": [
@@ -4508,6 +5285,13 @@
               "power_name": "Open Sun Bridge",
               "cost": "6",
               "source": "Midnight Sun"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shadows by the Firelight",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "advanced": [
@@ -4561,6 +5345,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Beak of the Finch",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Heat Wave",
               "cost": "6",
               "source": "Mokole-mbembe"
@@ -4584,6 +5375,13 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Calm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -4655,6 +5453,13 @@
               "power_name": "Serenity",
               "cost": "6",
               "source": "Noonday Sun"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Strength of the Dominator",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "advanced": [
@@ -4668,9 +5473,23 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Sleep of the Dragon",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Wisdom of the Seer",
               "cost": "9",
               "source": "Noonday Sun"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Wisdom of the Sun",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 149"
             }
           ]
         }
@@ -4687,6 +5506,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Bellow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Eye of the Raptor",
               "cost": "3",
               "source": "Rising Sun"
@@ -4697,6 +5523,13 @@
               "power_name": "Paint the Meadows",
               "cost": "3",
               "source": "Rising Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Silver",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "intermediate": [
@@ -4720,6 +5553,27 @@
               "power_name": "Combat Healing",
               "cost": "6",
               "source": "Rising Sun"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Dragon’s Tongue",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Hot Ichor",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Lash of Ages",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 149"
             },
             {
               "level": null,
@@ -4773,9 +5627,44 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Mother’s Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Paint the Meadows",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Rage of the Nest Mother",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 149"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Pain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Spew",
               "cost": "3",
               "source": "Setting Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Warding Dance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 149"
             }
           ],
           "intermediate": [
@@ -4792,6 +5681,27 @@
               "power_name": "Clenched Jaw",
               "cost": "6",
               "source": "Setting Sun"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Combat Healing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Hot Ichor",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Might of the Kings",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "advanced": [
@@ -4824,6 +5734,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Become Log",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Breaking the Tomorrow Wall",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Call the Rain",
               "cost": "3",
               "source": "Shrouded Sun"
@@ -4831,9 +5755,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Command Spirit",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Dream the Matre's Mind",
               "cost": "3",
               "source": "Shrouded Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Mother’s Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             },
             {
               "level": null,
@@ -4855,6 +5793,34 @@
               "power_name": "Sense Dissolver",
               "cost": "3",
               "source": "Shrouded Sun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Magic",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Talk",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Walking Between Worlds",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "intermediate": [
@@ -4871,6 +5837,27 @@
               "power_name": "Deeper Lungs",
               "cost": "6",
               "source": "Shrouded Sun"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Exorcism",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Grasp the Beyond",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Open Sun Bridge",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             },
             {
               "level": null,
@@ -4957,6 +5944,13 @@
               "power_name": "Harmony of the Soul",
               "cost": "6",
               "source": "Zhong Lung"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Serenity",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ],
           "advanced": [
@@ -4984,6 +5978,20 @@
               "power_name": "Axis Mundi",
               "cost": "3",
               "source": "Gifts, Mokole General"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Blessings of the Nest",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 148"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Falling Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             },
             {
               "level": null,
@@ -5016,9 +6024,37 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Razor Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Reptoid Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 148"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Scent of Sweet Nectar",
               "cost": "3",
               "source": "Gifts, Mokole General"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the True Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Dissolver",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             },
             {
               "level": null,
@@ -5051,6 +6087,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Silver Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Speed of Thought",
               "cost": "3",
               "source": "Gifts, Mokole General"
@@ -5072,6 +6115,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Talk",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Tides of Lust",
               "cost": "3",
               "source": "Gifts, Mokole General"
@@ -5088,9 +6138,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Attunement",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Bark of the Mudpuppy",
               "cost": "6",
               "source": "Gifts, Mokole General"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Cocoon",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             },
             {
               "level": null,
@@ -5112,6 +6176,43 @@
               "power_name": "View the Seed",
               "cost": "6",
               "source": "Gifts, Mokole General"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Walking Between Worlds",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Gift of the Giants.",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Apocalypse, pg. 213"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Grasp the Beyond",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Myth Walking",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Apocalypse, pg. 214"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Song of the Great Beast",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 2"
             }
           ]
         }
@@ -5127,6 +6228,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Burrow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Eyes of the Dragon Kings",
               "cost": "3",
               "source": "Gifts, Nagah"
@@ -5134,9 +6242,65 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Gift of Breath",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Lizard’s Favor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Night Whispers",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 160"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of Running Water",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Slayer's Eye",
               "cost": "3",
               "source": "Gifts, Nagah"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Snake’s Skin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sting of Sleep",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
             },
             {
               "level": null,
@@ -5164,6 +6328,20 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Combat Healing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Darting Fangs",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Gaze of the Serpent",
               "cost": "6",
               "source": "Gifts, Nagah"
@@ -5171,9 +6349,30 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Pure Venom",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "River Mother's Blessing",
               "cost": "6",
               "source": "Gifts, Nagah"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shield of the Dragon",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Swimming the Spirit River",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
             }
           ],
           "advanced": [
@@ -5190,6 +6389,20 @@
               "power_name": "Call the Flood",
               "cost": "9",
               "source": "Gifts, Nagah"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Destroyer’s Blessing",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Evading the Watchers",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
             }
           ]
         }
@@ -5212,6 +6425,34 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Beneath the Electron Bridge",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 172"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Camouflage",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Coyote’s Intuition",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 171"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Curse of Tiresias",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 172"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Dance of Dionysis",
               "cost": "3",
               "source": "Gifts, Nuwisha"
@@ -5219,9 +6460,37 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Earworm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 171"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Emperor’s Clothes",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 171"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Finders Keepers",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 171"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Gift of the Porcupine",
               "cost": "3",
               "source": "Gifts, Nuwisha"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Laugh of the Vagabond",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 172"
             },
             {
               "level": null,
@@ -5261,6 +6530,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Secret Question",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 172"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sleep of the Ages",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 172"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Snake Skin",
               "cost": "3",
               "source": "Gifts, Nuwisha"
@@ -5275,9 +6558,37 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Spirit Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Suspicious Glance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 173"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Swollen Tongue",
               "cost": "3",
               "source": "Gifts, Nuwisha"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tiny Coyote",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 173"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Twin-Faced Trickster",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 172"
             },
             {
               "level": null,
@@ -5289,9 +6600,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Two Tongues",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 172"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Umbral Map",
               "cost": "3",
               "source": "Gifts, Nuwisha"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Voice Bank",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 173"
             },
             {
               "level": null,
@@ -5312,6 +6637,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Cartoon Physics",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 174"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Dance of Abandon",
               "cost": "6",
               "source": "Gifts, Nuwisha"
@@ -5326,6 +6658,34 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "False Spoor",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 173"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Forbidden Words",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 173"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gift of Laughter",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Nuwisha, pg. 50"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gift of Rage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Happy Thoughts",
               "cost": "6",
               "source": "Gifts, Nuwisha"
@@ -5333,9 +6693,37 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Now You Don’t",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 174"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Pain Remains",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 174"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Playing the Heart-Strings",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 174"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Push",
               "cost": "6",
               "source": "Gifts, Nuwisha"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Raven’s Feather",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 174"
             },
             {
               "level": null,
@@ -5364,6 +6752,13 @@
               "power_name": "Umbral Howl",
               "cost": "6",
               "source": "Gifts, Nuwisha"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Sight",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 174; Werewolf Players Guide, pg. 173"
             }
           ],
           "advanced": [
@@ -5373,6 +6768,20 @@
               "power_name": "Backfire",
               "cost": "9",
               "source": "Gifts, Nuwisha"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Coyote's Mask",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to the Changing Breeds, pg. 136"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Friend and Foe",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 175"
             },
             {
               "level": null,
@@ -5405,6 +6814,13 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Stop Hitting Yourself",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Teasing Mate",
               "cost": "9",
               "source": "Gifts, Nuwisha"
@@ -5429,6 +6845,15 @@
               "power_name": "Wyld Throw",
               "cost": "9",
               "source": "Gifts, Nuwisha"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Coyote's Howl",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Nuwisha, pg. 52"
             }
           ]
         }
@@ -5603,9 +7028,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Open Seal",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Scrounge",
               "cost": "3",
               "source": "Engineer"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trash is Treasure",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 189"
             }
           ],
           "intermediate": [
@@ -5654,6 +7093,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Cooking",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Eau de Rat",
               "cost": "3",
               "source": "Homid, Ratkin"
@@ -5661,9 +7107,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Filch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 186"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Instinct",
               "cost": "3",
               "source": "Homid, Ratkin"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Persuasion",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             },
             {
               "level": null,
@@ -5677,6 +7137,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Attunement",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Body Wrack",
               "cost": "6",
               "source": "Homid, Ratkin"
@@ -5687,6 +7154,20 @@
               "power_name": "Of Rat and Man",
               "cost": "6",
               "source": "Homid, Ratkin"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Ratman",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 186"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Reshape Object",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "advanced": [
@@ -5743,6 +7224,13 @@
               "power_name": "Sticky Paws",
               "cost": "3",
               "source": "Knife-Skulker"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Truth of Gaia",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "intermediate": [
@@ -5759,6 +7247,36 @@
               "power_name": "Open Wounds",
               "cost": "6",
               "source": "Knife-Skulker"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Paralyzing Stare",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Weak Arm",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wither Limb",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Geas",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ]
         }
@@ -5785,6 +7303,13 @@
               "power_name": "Rat Mother's Touch",
               "cost": "3",
               "source": "Metis, Ratkin"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyrm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             },
             {
               "level": null,
@@ -5822,6 +7347,13 @@
               "power_name": "Sliver Tooth",
               "cost": "6",
               "source": "Metis, Ratkin"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Whelp Body",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "advanced": [
@@ -5847,9 +7379,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Name the Spirit",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Persuasion",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Rapier Wit",
               "cost": "3",
               "source": "Munchmausen"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             },
             {
               "level": null,
@@ -5905,6 +7458,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "City Running",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Cloak of Darkest Night",
               "cost": "3",
               "source": "Nezumi"
@@ -5938,6 +7498,13 @@
               "power_name": "Keening of Swarm Panic",
               "cost": "6",
               "source": "Nezumi"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shadow of the Rat",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet"
             }
           ],
           "advanced": [
@@ -5970,6 +7537,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Dredge of the Spirit World",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Dredge the Spirit World",
               "cost": "3",
               "source": "Plague Lord"
@@ -5987,6 +7561,13 @@
               "power_name": "Sniffle",
               "cost": "3",
               "source": "Plague Lord"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Toxic Hate",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 189"
             },
             {
               "level": null,
@@ -6096,6 +7677,20 @@
               "power_name": "Mind of the Swarm",
               "cost": "6",
               "source": "Rodens"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Rat Emperor's Wisdom",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 188"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sliver Tooth",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "advanced": [
@@ -6121,6 +7716,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Name the Spirit",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Protect the Swarm",
               "cost": "3",
               "source": "Shadow Seer"
@@ -6128,9 +7730,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Rat Mother’s Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sense Weaver",
               "cost": "3",
               "source": "Shadow Seer"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyrm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             },
             {
               "level": null,
@@ -6151,6 +7767,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Command Spirit",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Discarded Dreams",
               "cost": "6",
               "source": "Shadow Seer"
@@ -6158,9 +7781,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Exorcism",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Feast of the Dead",
               "cost": "6",
               "source": "Shadow Seer"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Pulse of the Invisible",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "advanced": [
@@ -6189,6 +7826,20 @@
               "power_name": "Danger Sense",
               "cost": "3",
               "source": "Tunnel Runner"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hotwire",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the True Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             },
             {
               "level": null,
@@ -6265,6 +7916,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Cornered Rat’s Ferocity",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 190"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Firebug",
               "cost": "3",
               "source": "Twitcher"
@@ -6289,9 +7947,30 @@
               "power_name": "Sense Angst",
               "cost": "3",
               "source": "Twitcher"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Weaver",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Toxic Hate",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 190"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Keening of Swarm Panic",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -6344,9 +8023,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Resist Pain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Slicing Teeth",
               "cost": "3",
               "source": "Warrior"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit of the Fray",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sticky Paws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "intermediate": [
@@ -6401,6 +8101,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Cloak of Shadows",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Crawling Chaos",
               "cost": "3",
               "source": "Gifts, Ratkin General"
@@ -6408,9 +8115,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Darksight",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Deep Pockets",
               "cost": "3",
               "source": "Gifts, Ratkin General"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fly Feet",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 179"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Toxin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             },
             {
               "level": null,
@@ -6462,6 +8190,27 @@
               "power_name": "Mind of the Tunnels",
               "cost": "6",
               "source": "Gifts, Ratkin General"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Attunement",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bolt!",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gnaw",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ],
           "advanced": [
@@ -6485,6 +8234,13 @@
               "power_name": "Riot",
               "cost": "9",
               "source": "Gifts, Ratkin General"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Survivor",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 3"
             }
           ]
         }
@@ -6528,9 +8284,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Poisoned Flesh",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Restless Waters",
               "cost": "3",
               "source": "Gifts, Rokea"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Danger",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 201"
             },
             {
               "level": null,
@@ -6545,6 +8315,13 @@
               "power_name": "Shagreen Shield",
               "cost": "3",
               "source": "Gifts, Rokea"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shagreen Skin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 201"
             },
             {
               "level": null,
@@ -6582,6 +8359,13 @@
               "power_name": "Fathom Sight",
               "cost": "6",
               "source": "Gifts, Rokea"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gift the Ray",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 201; Players Guide to the Changing Breeds, pg. 153"
             },
             {
               "level": null,
@@ -6668,6 +8452,27 @@
               "power_name": "Whirlpool's Maw",
               "cost": "9",
               "source": "Gifts, Rokea"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mindless Fight",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Primal Assurance",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 202"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Qyrl's Shell",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 186"
             }
           ]
         }
@@ -6708,6 +8513,20 @@
               "power_name": "Restraint",
               "cost": "3",
               "source": "Brightwater"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shatterbite",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 202"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Terror of the Depths",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 202"
             },
             {
               "level": null,
@@ -6759,6 +8578,13 @@
               "power_name": "School's Fear",
               "cost": "6",
               "source": "Brightwater"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Strength of the Crashing Waves",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 202; Players Guide to the Changing Breeds, pg. 154"
             },
             {
               "level": null,
@@ -6833,6 +8659,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Lord of the Sea",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 203"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sea's Voice",
               "cost": "3",
               "source": "Dimwater"
@@ -6887,6 +8720,13 @@
               "power_name": "Oversea's Wrath",
               "cost": "6",
               "source": "Dimwater"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Quick Currents",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 203; Players Guide to the Changing Breeds, pg. 155"
             },
             {
               "level": null,
@@ -6985,6 +8825,13 @@
               "power_name": "Voice of the Depths",
               "cost": "3",
               "source": "Darkwater"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sudden Surge",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 204"
             }
           ],
           "intermediate": [
@@ -6994,6 +8841,13 @@
               "power_name": "No Blood",
               "cost": "6",
               "source": "Darkwater"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Scent of Blood",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 204; Players Guide to the Changing Breeds, pg. 156"
             },
             {
               "level": null,
@@ -7085,6 +8939,13 @@
               "power_name": "Find Sea",
               "cost": "3",
               "source": "Betweener"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
             }
           ],
           "intermediate": [
@@ -7101,6 +8962,22 @@
               "power_name": "Form of Sea",
               "cost": "6",
               "source": "Betweener"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Forms of Sea",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Wall of Granite",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
             }
           ]
         }
@@ -7154,6 +9031,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Perfect Predator",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 278"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Tsunami Form",
               "cost": "6",
               "source": "Same-Bito"
@@ -7173,6 +9057,1502 @@
               "power_name": "Teanoi's Rage",
               "cost": "9",
               "source": "Same-Bito"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nuwisha: Umbral Danse",
+        "category_values": {
+          "species": "Nuwisha",
+          "subgroup": "Umbral Danse"
+        },
+        "levels": [],
+        "elder": {
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Push",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Howl",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Ghost Dance",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Locked Door",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Umbral Gateway",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Wyld Throw",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 1"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nagah: Balaram",
+        "category_values": {
+          "species": "Nagah",
+          "subgroup": "Balaram"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cold Blood",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Master of the Body",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Persuasion",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Prehensile Body",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Self-Mastery",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Subtle Serpent",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Unexpected Venom",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Being One",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Fluid Grace",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Pierce Illusion",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sang Froid",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Spirit Ward",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Kundalini",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "There Is No Body",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nagah: Ahi",
+        "category_values": {
+          "species": "Nagah",
+          "subgroup": "Ahi"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bones as Coils",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Face of Surya",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Indra’s Cloak",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Venom Blood",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Weaver Sense",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyld Sense",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyrm Sense",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Call the Tides",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Command the Water Spirit",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Throat Snake",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Whirlpool",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Child of Storms",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Force Balance",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Rapture of the Deep",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nagah: Vasuki",
+        "category_values": {
+          "species": "Nagah",
+          "subgroup": "Vasuki"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Command Snakes",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Death Rattle",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Herpetophobia",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Lightning Snake",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4, pg. 78"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Lightning Strike",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "River’s Gift",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Vibration",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Treesnake’s Blessing",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Belly Ride",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Kitesnake",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Long Strike",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sidewind",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Assassin’s Well",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Song of Takshaka",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Storm Surge",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nagah: Kamaakshi",
+        "category_values": {
+          "species": "Nagah",
+          "subgroup": "Kamaakshi"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bask",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Calm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ganga’s Caress",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Kind Death",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Pain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Serpent’s Sting",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Welcome Assassin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 162"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Assassin’s Insistence",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Dazzle",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Denial of Wellbeing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Prevent Adharma",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Surya’s Radiance",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Shed the Years",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Suspend",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nagah: Kartikeya",
+        "category_values": {
+          "species": "Nagah",
+          "subgroup": "Kartikeya"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Brief Sensation",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Eyes of the War God",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Forked Tongue",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the True Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Secret Serpent",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "The Serpent’s Voice",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Blood Running Hot",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Lance of the Summer Sun",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Might of the Mountain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Veil of Maya",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Hydra Warrior",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Jungle Snake Visions",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 163"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Jungle Snake’s Hoodoo",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nagah: Kamsa",
+        "category_values": {
+          "species": "Nagah",
+          "subgroup": "Kamsa"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Executioner’s Edge",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Eye of the Cobra",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Forked Tongue",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Inattention to Detail",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Predator’s Patience",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Slayer’s Eye",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Doppelganger",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Heartstrings",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Open Wounds",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Smothering Question",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Staredown",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Summon the Accused",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Undying Serpent",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nagah: Kali",
+        "category_values": {
+          "species": "Nagah",
+          "subgroup": "Kali"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Discern Weakness",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Executioner's Gift",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 163; Players Guide to the Changing Breeds, pg. 128"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Executioner’s Privilege",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Guided Strike",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Iron Coils",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Solidify Water",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyrm Sense",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Assassin’s Strike",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Destroying Blow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Indirect Strike",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Mindblock",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Song of Winter",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Magistrate’s Icy Judgment",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mahanaga",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds 4"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Corax: Buzzard",
+        "category_values": {
+          "species": "Corax",
+          "subgroup": "Buzzard"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Poisoned Flesh",
+              "cost": "3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Targeted Heave",
+              "cost": "3"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Plague Feather",
+              "cost": "6"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Ahadi",
+        "category_values": {
+          "species": "Ahadi"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Anansi’s Guile",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Blood Webs",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 267"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dragon Musk",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 267"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fury Jaws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Impenetrable Vei",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ogun’s Blessing",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "River’s Bosom",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Three Thousand Tongues",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Armory of the Sun",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 269"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Boundless Heart",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 269"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Brother's Skin",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Ghost-Eating Technique",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shadows Conceal Fangs",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 268"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "The Marriage of Sun and Moon",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 269"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Unity of All Beasts",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 269"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Apis",
+        "category_values": {
+          "species": "Apis"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Gift of the Flesh",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 233; Past Lives, pg. 90"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the Changing Blood",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 234; Past Lives, pg. 90"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense the Terrible Treasures",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 234"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Strength of the Ox",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 234"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sun and Moon Signs",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 234; Past Lives, pg. 90"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ties of Destiny",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 234; Past Lives, pg. 90"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Finding the Blood",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 235"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Form of the Land Titan",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 235"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Hathor's Blessing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 234; Past Lives, pg. 91"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Heart of the Mountain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 235"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Strength of the Brazen Bull",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 235; Past Lives, pg. 91"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mercy for the Misbegotten",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 235"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nuwisha: Bard",
+        "category_values": {
+          "species": "Nuwisha",
+          "subgroup": "Bard"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shaddup!",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 251"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "The Right Joke",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 251"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Legendary Form",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 251"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Camazotz",
+        "category_values": {
+          "species": "Camazotz"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bloodletting Bite",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240; Past Lives, pg. 92"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Echolocation",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Into the Sun",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Luna's Favor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240; Past Lives, pg. 92"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Private Whispers",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240; Past Lives, pg. 92"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shadow Skin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240; Past Lives, pg. 92"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bat's Shriek",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240; Past Lives, pg. 92"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Night-Carried Messages",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Thousand Wings Form",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 240"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Cloud on the Wing",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 241"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Reading the Dark Heart",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 241"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Shadows of Mictlán",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 241"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Apis: Dawn",
+        "category_values": {
+          "species": "Apis",
+          "subgroup": "Dawn"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Beat of the Heart-Drum",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dancing with the Dawn",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Teeth at Dawn",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Battle Fury Focus",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Redirect Pain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Bone Cracker",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Apis: Dusk",
+        "category_values": {
+          "species": "Apis",
+          "subgroup": "Dusk"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ambush",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Laughter in the Night",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Whispers in the Grass",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Becoming the Night Jester",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Echoes of the Asamando",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Smokey Passage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Strike",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Grondr",
+        "category_values": {
+          "species": "Grondr"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Furrow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 246; Past Lives, pg. 94"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Taint-Eating",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 246; Past Lives, pg. 94"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Thunderous Charge",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 246; Past Lives, pg. 95"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tusks of Judgment",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 246"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Cleansing Tusks",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 95"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Taint Evaporation",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 247"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Touch of Restoration",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 247"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Uproot",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 247; Past Lives, pg. 95"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Manifesting the Land's Wounds",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 247"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Apis: Midnight",
+        "category_values": {
+          "species": "Apis",
+          "subgroup": "Midnight"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bless the Rains",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 53"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Burning the Vision",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 52"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shadows of the Serengeti",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 53"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tears of the Heavens",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 53"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bitter Tears",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Calling the Eshu",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Rain of Doom",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 54"
             }
           ]
         }

@@ -204,7 +204,8 @@ class SetupStatusControllerTest extends WP_UnitTestCase {
 	/** @return array{0:string,1:string} A global trait_list block's slug and its first item's name. */
 	private function a_ruleable_item(): array {
 		foreach ( Schema_Block::all_for_game_by_types( [ 'trait_list' ], '' ) as $block ) {
-			$first = $block->definition->items[0]->name ?? null;
+			$own   = Schema_Block::find_own_for_game( (string) $block->slug, '' );
+			$first = $own->definition->items[0]->name ?? null;
 			if ( $first !== null ) {
 				return [ $block->slug, $first ];
 			}

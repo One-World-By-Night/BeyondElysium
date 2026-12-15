@@ -24,6 +24,7 @@ My Chronicle → Edit view, inside any section built as a leveled power list (Di
     The ladder is the same length for every power in a section - five rungs for Disciplines,
     Arcanoi, Arts, Spheres and Realms alike - so the stepper stops at the same place whichever
     power you are on.
+  - **Level choices** - where the book gives a level more than one power, a list under the row for each such level you hold says which of them you hold there, for example **Level 1** on Protean: Eyes of the Beast, Dolphin's Unsight, Phocidaean Webbing or Interred in the Earth. It opens on the level's own power. Choosing another costs nothing.
   - **Tradition** - a free-text field with suggestions, for the power's own tradition or source.
     A Blood Magic power added before this section asked for one up front shows the placeholder
     "Choose paradigm" until you set one - never forced, since a Storyteller's review is what
@@ -49,6 +50,12 @@ On a narrow screen, Tradition and Remove/Undo move behind a **Details** button t
 
 1. Find the power's row.
 2. Use its **−** / **+** stepper, or switch to **List each level** and check or uncheck a rung.
+
+### Choose which power you hold at a level
+
+1. Find the power's row. A level that offers more than one power has its own list under the row, named **Level 1**, **Level 2** and so on.
+2. Pick the power you hold at that level. Picking the level's own power again puts it back as it was.
+3. The change goes into the cart at no cost, like any other.
 
 ### Add an Elder-and-above pick
 
@@ -76,12 +83,16 @@ On a narrow screen, Tradition and Remove/Undo move behind a **Details** button t
 - **A Storyteller is told when a sheet holds a path twice.** A path held under two spellings of one tradition shows a notice at the top of the sheet and the editor; the editor can remove the extra row.
 - **A paradigm is required to add a new Blood Magic power, but never to keep one.** A power added before this section asked for a paradigm up front just shows "Choose paradigm" on its row - a nudge, not a lock. A Storyteller reviewing the change is the actual check either way.
 - **Any paradigm this section offers works for any power in it.** A path's own catalog-listed teachers are only listed first for convenience - picking a different real paradigm from the list is allowed and correctly reviewed.
+- **A level holds one power at a time.** Choosing another power at a level swaps it for the one you held there; you never hold two at one level, and the level costs what it always did. A character that already holds the level keeps the power it holds today until it picks another.
+- **A choice follows the level.** If the level drops below the one you chose at, the choice is dropped with it.
+- **Where your chronicle asks a Storyteller to approve a swap, changing a choice waits for approval too.** See [Approval Rules](approval-rules.md).
 - **Removing marks, it doesn't delete** - nothing leaves the sheet until you submit changes from the Edit view.
 - **Every level display matches the sheet and a signed PDF exactly.**
 
 ## Troubleshooting
 
 - **I don't see Add power… or a stepper.** You're viewing a character you can't edit - see [Character Editor](character-editor.md).
+- **I don't see a Level list under a power.** You hold no level of that power at which the book offers a choice, or the level you hold it at has only its own power.
 - **I don't see Add an Elder-and-above power….** You don't yet hold any level in a family that has picks past the numbered ladder.
 - **A name I typed says it isn't in the catalog.** Check the spelling. If it's genuinely new, this section may not accept custom entries at all - ask a Storyteller.
 - **The stepper won't go higher.** You're at the top of this section's ladder - an Elder-and-above pick, if the family has any, is a separate control below the list.

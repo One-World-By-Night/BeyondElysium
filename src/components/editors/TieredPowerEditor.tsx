@@ -7,6 +7,13 @@ import SearchableSelect from '../shared/SearchableSelect';
 import Modal from '../shared/Modal';
 import { usePowerDisplayMode } from '../../lib/powerDisplayMode';
 import { seamQualifier } from '../../lib/levelQualifier';
+import { localizedPowerName } from '../../lib/localizeName';
+import {
+	choicesAt,
+	heldPowerAt,
+	levelsWithChoices,
+	withChoice,
+} from '../../lib/powerLevels';
 import {
 	elderLabel,
 	findLevelsAtRank,
@@ -616,6 +623,28 @@ export function TieredPowerEditor( {
 		emit( next );
 	};
 
+	/**
+	 * Records which power one row holds at one of its levels.
+	 */
+	const applyChoice = ( index: number, level: number, powerName: string ) => {
+		const family = definition.powers.find(
+			( power ) => power.name === data[ index ].name
+		);
+		const next = [ ...data ];
+		const { alternates: _held, ...rest } = next[ index ];
+		const chosen = withChoice(
+			next[ index ].alternates,
+			family,
+			level,
+			powerName
+		);
+		next[ index ] =
+			Object.keys( chosen ).length > 0
+				? { ...rest, alternates: chosen }
+				: rest;
+		emit( next );
+	};
+
 	const toggleRemoved = ( index: number ) => {
 		const next = [ ...data ];
 		next[ index ] = {
@@ -797,6 +826,13 @@ export function TieredPowerEditor( {
 						{ ladderRows.map( ( { row, index } ) => {
 							const cost = costFor?.( row ) ?? null;
 							const level = row.level ?? 1;
+							const family = definition.powers.find(
+								( power ) => power.name === row.name
+							);
+							const choiceLevels = levelsWithChoices(
+								family,
+								level
+							);
 							const needsTradition =
 								( definition.blood_magic ?? false ) &&
 								! row._removed &&
@@ -859,6 +895,14 @@ export function TieredPowerEditor( {
 														ladder.alternates.join(
 															', '
 														);
+													const shown =
+														level >= rung
+															? heldPowerAt(
+																	family,
+																	rung,
+																	row.alternates
+																)
+															: undefined;
 													return (
 														<li key={ rung }>
 															<label>
@@ -896,7 +940,11 @@ export function TieredPowerEditor( {
 																		rung
 																	) }
 																</span>
-																{ ladder.label }
+																{ shown?.alternate
+																	? localizedPowerName(
+																			shown
+																		)
+																	: ladder.label }
 																{ alternates && (
 																	<span
 																		className="be-tiered-power-editor__rung-alternates"
@@ -1014,6 +1062,85 @@ export function TieredPowerEditor( {
 											</button>
 										</div>
 									) }
+
+									{ ! readOnly &&
+										! row._removed &&
+										choiceLevels.length > 0 && (
+											<ul className="be-tiered-power-editor__choices">
+												{ choiceLevels.map( ( at ) => (
+													<li
+														key={ at }
+														className="be-tiered-power-editor__choice"
+													>
+														<label>
+															<span className="be-tiered-power-editor__choice-level">
+																{ sprintf(
+																	/* translators: %d: a level of the power's ladder */
+																	__(
+																		'Level %d',
+																		'beyond-elysium'
+																	),
+																	at
+																) }
+															</span>
+															<select
+																value={
+																	heldPowerAt(
+																		family,
+																		at,
+																		row.alternates
+																	)
+																		?.power_name ??
+																	''
+																}
+																aria-label={ sprintf(
+																	/* translators: 1: a level of the power's ladder, 2: the power family's name */
+																	__(
+																		'Power held at level %1$d of %2$s',
+																		'beyond-elysium'
+																	),
+																	at,
+																	row.name
+																) }
+																onChange={ (
+																	event
+																) =>
+																	applyChoice(
+																		index,
+																		at,
+																		event
+																			.target
+																			.value
+																	)
+																}
+															>
+																{ choicesAt(
+																	family,
+																	at
+																).map(
+																	(
+																		choice
+																	) => (
+																		<option
+																			key={
+																				choice.power_name
+																			}
+																			value={
+																				choice.power_name
+																			}
+																		>
+																			{ localizedPowerName(
+																				choice
+																			) }
+																		</option>
+																	)
+																) }
+															</select>
+														</label>
+													</li>
+												) ) }
+											</ul>
+										) }
 
 									{ readOnly && row.tradition && (
 										<span className="be-tiered-power-editor__tradition-text">

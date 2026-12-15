@@ -11,6 +11,7 @@ interface TraitPayload {
 	name?: string;
 	count?: number;
 	level?: number;
+	alternates?: Record< string, string >;
 	specialization?: string;
 	power_name?: string;
 	spent_rank?: string;
@@ -102,6 +103,38 @@ function woundWord( type: string | undefined ): string {
 }
 
 /**
+ * The ladder levels whose chosen alternate differs between a change's trait and the row it replaces, in level order,
+ * each with the name now chosen there or null where the level goes back to its own power.
+ */
+function changedChoices(
+	trait: TraitPayload,
+	previous: TraitPayload | undefined
+): Array< [ number, string | null ] > {
+	if ( trait.alternates === undefined ) {
+		return [];
+	}
+	const kept = ( row: TraitPayload | undefined ) => {
+		const named = new Map< number, string >();
+		for ( const [ at, name ] of Object.entries( row?.alternates ?? {} ) ) {
+			if ( typeof name === 'string' && name !== '' ) {
+				named.set( Number( at ), name );
+			}
+		}
+		return named;
+	};
+	const now = kept( trait );
+	const before = kept( previous );
+	const levels = [ ...new Set( [ ...now.keys(), ...before.keys() ] ) ].sort(
+		( a, b ) => a - b
+	);
+	return levels
+		.filter(
+			( at ) => ( now.get( at ) ?? null ) !== ( before.get( at ) ?? null )
+		)
+		.map( ( at ) => [ at, now.get( at ) ?? null ] );
+}
+
+/**
  * Builds the display string for one change, branching on `changeType`: trait additions, removals, and modifications.
  */
 export function describeChange(
@@ -173,6 +206,41 @@ export function describeChange(
 				previous?.name ??
 				__( 'Unknown', 'beyond-elysium' );
 
+			const levelMoved =
+				trait.level !== undefined &&
+				( previous?.level === undefined ||
+					Number( previous.level ) !== Number( trait.level ) );
+			const chosen = levelMoved ? [] : changedChoices( trait, previous );
+			if ( chosen.length > 1 ) {
+				return sprintf(
+					/* translators: %s: power name */
+					__( '%s: choices changed', 'beyond-elysium' ),
+					name
+				);
+			}
+			if ( chosen.length === 1 ) {
+				const [ at, now ] = chosen[ 0 ];
+				return now === null
+					? sprintf(
+							/* translators: 1: power name, 2: ladder level */
+							__(
+								'%1$s: level %2$s is back to its own power',
+								'beyond-elysium'
+							),
+							name,
+							String( at )
+						)
+					: sprintf(
+							/* translators: 1: power name, 2: ladder level, 3: the power now held at that level */
+							__(
+								'%1$s: level %2$s is now %3$s',
+								'beyond-elysium'
+							),
+							name,
+							String( at ),
+							now
+						);
+			}
 			if ( trait.level !== undefined ) {
 				return previous?.level !== undefined
 					? sprintf(

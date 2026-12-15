@@ -14,30 +14,216 @@
     "atomic": false,
     "allow_custom": true,
     "allow_multiples": false,
+    "includes": [
+      "general-backgrounds"
+    ],
     "items": [
-      { "name": "Allies", "cost": "1", "tier": null, "group": null, "subgroup": null, "allow_multiples": true },
-      { "name": "Arsenal", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Berserk", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Bystanders", "cost": "1", "tier": null, "group": null, "subgroup": null, "allow_multiples": true },
-      { "name": "Contacts", "cost": "1", "tier": null, "group": null, "subgroup": null, "allow_multiples": true },
-      { "name": "Destiny", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Everyman", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Exposure", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Fame", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Fraternity", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Grace Under Pressure", "cost": "1", "tier": null, "group": null, "subgroup": null },
       {
-        "name": "Influence", "cost": "1", "tier": null, "group": null, "subgroup": null, "allow_multiples": true,
+        "name": "Arsenal",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Berserk",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Bystanders",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "allow_multiples": true
+      },
+      {
+        "name": "Chapter-House",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 155",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Continued Exposure",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: OWbN Hunter Imbued Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Database",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: OWbN Hunter Imbued Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Destiny",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Everyman",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Exposure",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Fame",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Fraternity",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Grace Under Pressure",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Holy Relics",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 156",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Influence",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "allow_multiples": true,
         "note": "Sway over an area of mundane society: Bureaucracy, Church, Espionage, Finance, Health, High Society, Industry, Legal, Media, Military, Occult, Police, Politics, Street, Transportation, Underworld or University."
       },
-      { "name": "Iron Willed", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Mentor", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Patron", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Pawn", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Resources", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Roots", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Soulmate", "cost": "1", "tier": null, "group": null, "subgroup": null },
-      { "name": "Steel Nerves", "cost": "1", "tier": null, "group": null, "subgroup": null }
+      {
+        "name": "Iron Willed",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Mentor",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Mummy",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Hunt Player's Guide, pg. 256",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Patron",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Pawn",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Roots",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Soulmate",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Steel Nerves",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null
+      },
+      {
+        "name": "Stronghold",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: OWbN Hunter Imbued Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
     ]
   }
 }

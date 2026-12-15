@@ -1,7 +1,7 @@
 <?php
 /**
- * The English names the catalog gives a section, a creation rule, a pool and a template title, each one through
- * translation. Written by tools/catalog/build-label-strings.php.
+ * The English names the catalog gives a section, a creation rule, a pool, a template title and a General block, each one
+ * through translation. Written by tools/catalog/build-label-strings.php.
  *
  * @return array<string,string> English name => the name in the site's language.
  */
@@ -65,6 +65,10 @@ return [
 	'Flaws' => __( 'Flaws', 'beyond-elysium' ),
 	'Fomori Powers' => __( 'Fomori Powers', 'beyond-elysium' ),
 	'Free Traits' => __( 'Free Traits', 'beyond-elysium' ),
+	'General Abilities' => __( 'General Abilities', 'beyond-elysium' ),
+	'General Backgrounds' => __( 'General Backgrounds', 'beyond-elysium' ),
+	'General Flaws' => __( 'General Flaws', 'beyond-elysium' ),
+	'General Merits' => __( 'General Merits', 'beyond-elysium' ),
 	'Gifts' => __( 'Gifts', 'beyond-elysium' ),
 	'Gifts (Fera kinfolk)' => __( 'Gifts (Fera kinfolk)', 'beyond-elysium' ),
 	'Gifts (Fera)' => __( 'Gifts (Fera)', 'beyond-elysium' ),

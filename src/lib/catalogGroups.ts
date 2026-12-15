@@ -34,14 +34,22 @@ export function groupCatalogItems(
 ): OptionGroup[] {
 	const grouped = new Map< string, Map< string, string[] > >();
 	const ungrouped: string[] = [];
+	const ungroupedKinds = new Map< string, string[] >();
 
 	for ( const item of items ) {
 		const group = ( item.group ?? '' ).trim();
+		const subgroup = ( item.subgroup ?? '' ).trim();
 		if ( group === '' ) {
-			ungrouped.push( item.name );
+			if ( subgroup === '' ) {
+				ungrouped.push( item.name );
+			} else {
+				ungroupedKinds.set( subgroup, [
+					...( ungroupedKinds.get( subgroup ) ?? [] ),
+					item.name,
+				] );
+			}
 			continue;
 		}
-		const subgroup = ( item.subgroup ?? '' ).trim();
 		if ( ! grouped.has( group ) ) {
 			grouped.set( group, new Map() );
 		}
@@ -52,7 +60,7 @@ export function groupCatalogItems(
 		( subs.get( subgroup ) as string[] ).push( item.name );
 	}
 
-	if ( grouped.size === 0 ) {
+	if ( grouped.size === 0 && ungroupedKinds.size === 0 ) {
 		return [];
 	}
 
@@ -78,11 +86,15 @@ export function groupCatalogItems(
 		}
 	}
 
+	const ungroupedLabel = __( 'Ungrouped', 'beyond-elysium' );
 	if ( ungrouped.length > 0 ) {
-		// `mage-rotes` has 134 of these.
+		sections.push( { label: ungroupedLabel, options: ungrouped } );
+	}
+	// An item with a kind and no group keeps its kind: a general Sabbat rite is Auctoritas or Ignoblis.
+	for ( const [ subgroup, names ] of ungroupedKinds ) {
 		sections.push( {
-			label: __( 'Ungrouped', 'beyond-elysium' ),
-			options: ungrouped,
+			label: nestedLabel( ungroupedLabel, subgroup ),
+			options: names,
 		} );
 	}
 

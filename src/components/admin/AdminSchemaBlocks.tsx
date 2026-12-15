@@ -10,6 +10,7 @@ import {
 import { __, sprintf } from '@wordpress/i18n';
 import api from '../../api/client';
 import SchemaBlockDefinitionEditor from './SchemaBlockDefinitionEditor';
+import { includesNote } from '../../lib/blockIncludes';
 import type { SchemaBlock, SectionType } from '../../types';
 import { errorMessage } from '../../lib/errorMessage';
 import { useRevealOnOpen } from '../../lib/revealEditor';
@@ -78,6 +79,7 @@ export function AdminSchemaBlocks() {
 			everyPage( ( page ) =>
 				api.schemaBlocks.listPaginated( {
 					...( gameSlug ? { game_slug: gameSlug } : {} ),
+					own: true,
 					page,
 					per_page: 100,
 				} )
@@ -85,6 +87,7 @@ export function AdminSchemaBlocks() {
 			gameSlug
 				? everyPage( ( page ) =>
 						api.schemaBlocks.listPaginated( {
+							own: true,
 							page,
 							per_page: 100,
 						} )
@@ -198,7 +201,8 @@ export function AdminSchemaBlocks() {
 						storyteller_only: form.storyteller_only,
 						definition: form.definition as any,
 					},
-					gameSlug
+					gameSlug,
+					true
 				);
 			}
 			cancel();
@@ -498,6 +502,12 @@ export function AdminSchemaBlocks() {
 								'beyond-elysium'
 							) }
 						</label>
+
+						{ includesNote( form.definition, blocks ) && (
+							<p className="be-admin__note">
+								{ includesNote( form.definition, blocks ) }
+							</p>
+						) }
 
 						<SchemaBlockDefinitionEditor
 							sectionType={ form.section_type }

@@ -4,6 +4,7 @@ namespace BeyondElysium\Services;
 
 use BeyondElysium\Models\Change;
 use BeyondElysium\Models\Character;
+use BeyondElysium\Models\Schema_Block;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -16,19 +17,22 @@ class Catalog_Holders {
 	/**
 	 * How many characters hold each entry of one block and how many waiting changes name it, by lowercased key (see
 	 * `key()`). A family counts under its own name for every row of it, and a pick again under its family and its own
-	 * name.
+	 * name. Rows and changes under every block that includes this one count too.
 	 *
 	 * @return array<string,array{characters:int,changes:int}>
 	 */
 	public static function for_block( string $game_slug, string $block_slug ): array {
-		$held = [];
+		$held  = [];
+		$slugs = array_merge( [ $block_slug ], Schema_Block::including( $block_slug, $game_slug ) );
 
 		foreach ( Character::all_for_game( $game_slug ) as $character ) {
 			$sheet = is_array( $character->sheet_data ?? null ) ? $character->sheet_data : [];
 			$seen  = [];
-			foreach ( is_array( $sheet[ $block_slug ] ?? null ) ? $sheet[ $block_slug ] : [] as $row ) {
-				foreach ( self::keys_of( is_array( $row ) ? $row : [] ) as $key ) {
-					$seen[ $key ] = true;
+			foreach ( $slugs as $slug ) {
+				foreach ( is_array( $sheet[ $slug ] ?? null ) ? $sheet[ $slug ] : [] as $row ) {
+					foreach ( self::keys_of( is_array( $row ) ? $row : [] ) as $key ) {
+						$seen[ $key ] = true;
+					}
 				}
 			}
 			foreach ( array_keys( $seen ) as $key ) {
@@ -38,7 +42,7 @@ class Catalog_Holders {
 
 		foreach ( Change::for_game( $game_slug, [ 'status' => 'pending' ] ) as $change ) {
 			$data = is_array( $change->change_data ?? null ) ? $change->change_data : [];
-			if ( ( $data['block_slug'] ?? null ) !== $block_slug ) {
+			if ( ! in_array( $data['block_slug'] ?? null, $slugs, true ) ) {
 				continue;
 			}
 			foreach ( self::keys_of( is_array( $data['trait'] ?? null ) ? $data['trait'] : [] ) as $key ) {

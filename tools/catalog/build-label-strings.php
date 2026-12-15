@@ -1,7 +1,7 @@
 <?php
 /**
  * Writes includes/Database/catalog-label-strings.php: every section label, creation-rule label, pool name, budget quota
- * label and template title the shipped catalog carries, each through translation.
+ * label, template title and General block name the shipped catalog carries, each through translation.
  *
  * Usage: php tools/catalog/build-label-strings.php [--check]
  *
@@ -43,6 +43,11 @@ foreach ( glob( $root . '/data/catalog/stacks/*.json' ) ?: [] as $file ) {
 	$walk( $definition['creation_rules'] ?? [] );
 }
 
+foreach ( glob( $root . '/data/catalog/blocks/general-*.json' ) ?: [] as $file ) {
+	$document = json_decode( (string) file_get_contents( $file ), true );
+	$collect( $document['name'] ?? null );
+}
+
 foreach ( glob( $root . '/data/catalog/templates/*.json' ) ?: [] as $file ) {
 	$document = json_decode( (string) file_get_contents( $file ), true );
 	foreach ( $document['definition']['sections'] ?? [] as $section ) {
@@ -57,8 +62,8 @@ $escape = static fn( string $word ): string => "'" . addcslashes( $word, "'\\" )
 
 $out  = "<?php\n";
 $out .= "/**\n";
-$out .= " * The English names the catalog gives a section, a creation rule, a pool and a template title, each one through\n";
-$out .= " * translation. Written by tools/catalog/build-label-strings.php.\n";
+$out .= " * The English names the catalog gives a section, a creation rule, a pool, a template title and a General block, each one\n";
+$out .= " * through translation. Written by tools/catalog/build-label-strings.php.\n";
 $out .= " *\n";
 $out .= " * @return array<string,string> English name => the name in the site's language.\n";
 $out .= " */\n\n";

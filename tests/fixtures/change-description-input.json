@@ -538,5 +538,95 @@
       "session_id": 4,
       "game_date": "2026-11-20"
     }
+  },
+  {
+    "name": "a power chosen at a level the character already holds",
+    "change_type": "modify_trait",
+    "change_data": {
+      "trait": {
+        "name": "Auspex",
+        "level": 3,
+        "alternates": {
+          "2": "Spirit Sight"
+        }
+      },
+      "previous": {
+        "name": "Auspex",
+        "level": 3
+      }
+    }
+  },
+  {
+    "name": "a choice put back to the level's own power",
+    "change_type": "modify_trait",
+    "change_data": {
+      "trait": {
+        "name": "Auspex",
+        "level": 3,
+        "alternates": {}
+      },
+      "previous": {
+        "name": "Auspex",
+        "level": 3,
+        "alternates": {
+          "2": "Spirit Sight"
+        }
+      }
+    }
+  },
+  {
+    "name": "one alternate chosen in place of another",
+    "change_type": "modify_trait",
+    "change_data": {
+      "trait": {
+        "name": "Auspex",
+        "level": 3,
+        "alternates": {
+          "2": "Spirit Touch"
+        }
+      },
+      "previous": {
+        "name": "Auspex",
+        "level": 3,
+        "alternates": {
+          "2": "Spirit Sight"
+        }
+      }
+    }
+  },
+  {
+    "name": "a raise that also carries a choice reads as the raise",
+    "change_type": "modify_trait",
+    "change_data": {
+      "trait": {
+        "name": "Auspex",
+        "level": 3,
+        "alternates": {
+          "2": "Spirit Sight"
+        }
+      },
+      "previous": {
+        "name": "Auspex",
+        "level": 2
+      }
+    }
+  },
+  {
+    "name": "several levels changing their choice at once",
+    "change_type": "modify_trait",
+    "change_data": {
+      "trait": {
+        "name": "Auspex",
+        "level": 3,
+        "alternates": {
+          "2": "Spirit Sight",
+          "3": "Soul Mask"
+        }
+      },
+      "previous": {
+        "name": "Auspex",
+        "level": 3
+      }
+    }
   }
 ]

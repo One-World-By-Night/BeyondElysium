@@ -113,6 +113,7 @@ class Catalog_Reader {
 				Catalog_Validator::validate_in_type_refs( $data, $blocks_by_slug ),
 				Catalog_Validator::validate_health_track_refs( $data, $blocks_by_slug ),
 				Catalog_Validator::validate_identity_field_refs( $data, $blocks_by_slug ),
+				Catalog_Validator::validate_includes_refs( $data, $blocks_by_slug ),
 				Catalog_Validator::validate_creation_rules_refs( $data, $blocks_by_slug )
 			);
 			if ( $errors !== [] ) {

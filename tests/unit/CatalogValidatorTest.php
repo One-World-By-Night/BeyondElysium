@@ -188,6 +188,58 @@ class CatalogValidatorTest extends TestCase {
 		$this->assertRejects( $this->tiered( [ $bad ] ), 'two ladders merged' );
 	}
 
+	// --- Alternates: a second power at a ladder level -------------------------
+
+	/** @param array<int,array<string,mixed>> $alternates */
+	private function with_alternates( int $rung_index, array $alternates ): array {
+		$family = $this->ladder_family();
+		$family['levels'][ $rung_index ]['alternates'] = $alternates;
+		return $family;
+	}
+
+	public function test_a_rung_may_carry_alternates_that_name_only_a_power(): void {
+		$family = $this->with_alternates( 1, [ [ 'power_name' => 'Two Again', 'source' => 'Some Packet' ] ] );
+		$this->assertSame( [], Catalog_Validator::validate_block( $this->tiered( [ $family ] ), 'test-block' ) );
+	}
+
+	public function test_an_alternate_never_has_a_cost_of_its_own(): void {
+		$family = $this->with_alternates( 1, [ [ 'power_name' => 'Two Again', 'cost' => '3' ] ] );
+		$this->assertRejects( $this->tiered( [ $family ] ), 'its rung\'s level, tier and price' );
+	}
+
+	public function test_an_alternate_never_has_a_level_or_a_tier_of_its_own(): void {
+		$level = $this->with_alternates( 1, [ [ 'power_name' => 'Two Again', 'level' => 2 ] ] );
+		$this->assertRejects( $this->tiered( [ $level ] ), 'its rung\'s level, tier and price' );
+		$tier = $this->with_alternates( 1, [ [ 'power_name' => 'Two Again', 'tier' => 'basic' ] ] );
+		$this->assertRejects( $this->tiered( [ $tier ] ), 'its rung\'s level, tier and price' );
+	}
+
+	public function test_an_alternate_needs_a_power_name(): void {
+		$family = $this->with_alternates( 1, [ [ 'source' => 'Some Packet' ] ] );
+		$this->assertRejects( $this->tiered( [ $family ] ), 'alternates[0] has no `power_name`' );
+	}
+
+	public function test_an_alternate_may_not_repeat_a_name_in_its_family(): void {
+		$family = $this->with_alternates( 1, [ [ 'power_name' => 'Four' ] ] );
+		$this->assertRejects( $this->tiered( [ $family ] ), 'names "Four" twice' );
+		$twice = $this->with_alternates( 1, [ [ 'power_name' => 'Two Again' ], [ 'power_name' => 'two again' ] ] );
+		$this->assertRejects( $this->tiered( [ $twice ] ), 'names "two again" twice' );
+	}
+
+	public function test_alternates_must_be_a_list_of_objects(): void {
+		$family = $this->ladder_family();
+		$family['levels'][1]['alternates'] = 'Two Again';
+		$this->assertRejects( $this->tiered( [ $family ] ), '`alternates` is not a list' );
+		$bare = $this->with_alternates( 1, [ 'Two Again' ] );
+		$this->assertRejects( $this->tiered( [ $bare ] ), 'alternates[0] is not an object' );
+	}
+
+	public function test_a_pick_never_carries_alternates(): void {
+		$family          = $this->ladder_family();
+		$family['elder'] = [ 'elder' => [ [ 'tier' => 'elder', 'power_name' => 'Animal Succulence', 'alternates' => [ [ 'power_name' => 'X' ] ] ] ] ];
+		$this->assertRejects( $this->tiered( [ $family ] ), 'only a ladder rung carries alternates' );
+	}
+
 	// --- The other direction: valid files must pass ---------------------------
 
 	public function test_a_correct_tiered_power_file_passes(): void {
@@ -313,6 +365,16 @@ class CatalogValidatorTest extends TestCase {
 		unset( $family['virtue'] );
 		$data = $this->pick_only_tiered( [ $family ] );
 		$this->assertRejects( $data, 'has no string `virtue`' );
+	}
+
+	public function test_a_family_that_spends_no_virtue_passes(): void {
+		$family = $this->spent_from_family( [ 'virtue' => 'Patron', 'spends_virtue' => false ] );
+		$this->assertSame( [], Catalog_Validator::validate_block( $this->pick_only_tiered( [ $family ] ), 'test-block' ) );
+	}
+
+	public function test_spends_virtue_must_be_true_or_false(): void {
+		$family = $this->spent_from_family( [ 'spends_virtue' => 'no' ] );
+		$this->assertRejects( $this->pick_only_tiered( [ $family ] ), 'has a `spends_virtue` that is not true or false' );
 	}
 
 	public function test_creed_restricted_to_needs_a_creed_check(): void {
@@ -1239,6 +1301,7 @@ class CatalogValidatorTest extends TestCase {
 			'name'        => 'Broken Bottle',
 			'object_type' => 'item',
 			'properties'  => [
+				'item_kind'      => 'Weapon',
 				'item_type'      => 'Melee',
 				'bonus'          => 1,
 				'negatives'      => [ [ 'name' => 'Fragile' ] ],
@@ -1292,17 +1355,63 @@ class CatalogValidatorTest extends TestCase {
 	}
 
 	public function test_an_unknown_property_is_rejected(): void {
-		$item = $this->good_item( [ 'properties' => [ 'weight_in_kilograms' => 5 ] ] );
+		$item = $this->good_item( [ 'properties' => [ 'item_kind' => 'Weapon', 'weight_in_kilograms' => 5 ] ] );
 		$this->assertStringContainsString( 'is not a valid property of "item"', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $item ] ), 'test-book' ) ) );
 	}
 
 	public function test_a_wrong_typed_int_property_is_rejected(): void {
-		$item = $this->good_item( [ 'properties' => [ 'bonus' => 'two' ] ] );
+		$item = $this->good_item( [ 'properties' => [ 'item_kind' => 'Weapon', 'bonus' => 'two' ] ] );
 		$this->assertStringContainsString( 'must be a whole number', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $item ] ), 'test-book' ) ) );
 	}
 
+	public function test_an_item_without_a_known_kind_is_rejected(): void {
+		$missing = $this->good_item( [ 'properties' => [ 'item_type' => 'Melee' ] ] );
+		$this->assertStringContainsString( '`properties.item_kind` must be one of', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $missing ] ), 'test-book' ) ) );
+		$unknown = $this->good_item( [ 'properties' => [ 'item_kind' => 'Spaceship' ] ] );
+		$this->assertStringContainsString( '`properties.item_kind` must be one of', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $unknown ] ), 'test-book' ) ) );
+	}
+
+	public function test_an_unknown_creature_type_is_rejected_and_a_known_one_passes(): void {
+		$bad = $this->good_item( [ 'properties' => [ 'item_kind' => 'Fetish', 'creature_type' => 'Dragon' ] ] );
+		$this->assertStringContainsString( '`properties.creature_type` must be one of', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $bad ] ), 'test-book' ) ) );
+		$good = $this->good_item( [ 'properties' => [ 'item_kind' => 'Fetish', 'creature_type' => 'Fera', 'affiliation' => 'Garou' ] ] );
+		$this->assertSame( [], Catalog_Validator::validate_file( $this->item_catalog_file( [ $good ] ), 'test-book' ) );
+	}
+
+	public function test_a_book_only_file_may_leave_out_a_code_and_a_page(): void {
+		$file                  = $this->item_catalog_file( [ $this->good_item( [ 'source' => [ 'book' => 'Test Book' ] ] ) ] );
+		$file['source_detail'] = 'book_only';
+		$this->assertSame( [], Catalog_Validator::validate_file( $file, 'test-book' ) );
+	}
+
+	public function test_a_book_only_file_still_checks_the_code_and_the_page_it_names(): void {
+		$file                  = $this->item_catalog_file( [ $this->good_item( [ 'source' => [ 'book' => 'Test Book', 'page' => '9' ] ] ) ] );
+		$file['source_detail'] = 'book_only';
+		$this->assertStringContainsString( 'needs a `source` naming its `book`', implode( ' | ', Catalog_Validator::validate_file( $file, 'test-book' ) ) );
+		$file['items'][0]['source'] = [];
+		$this->assertStringContainsString( 'needs a `source` naming its `book`', implode( ' | ', Catalog_Validator::validate_file( $file, 'test-book' ) ) );
+	}
+
+	public function test_a_file_that_is_not_book_only_still_needs_a_code_and_a_page(): void {
+		$item = $this->good_item( [ 'source' => [ 'book' => 'Test Book' ] ] );
+		$this->assertStringContainsString( 'needs a `source` naming `book`, `code`, and an integer `page`', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $item ] ), 'test-book' ) ) );
+	}
+
+	public function test_an_unknown_source_detail_is_rejected(): void {
+		$file                  = $this->item_catalog_file( [ $this->good_item() ] );
+		$file['source_detail'] = 'whatever';
+		$this->assertStringContainsString( '`source_detail` is `book_only` or absent', implode( ' | ', Catalog_Validator::validate_file( $file, 'test-book' ) ) );
+	}
+
+	public function test_a_portuguese_name_must_be_a_non_empty_string(): void {
+		$bad = $this->good_item( [ 'name_pt' => '' ] );
+		$this->assertStringContainsString( '`name_pt` must be a non-empty string', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $bad ] ), 'test-book' ) ) );
+		$good = $this->good_item( [ 'name_pt' => 'Garrafa Quebrada' ] );
+		$this->assertSame( [], Catalog_Validator::validate_file( $this->item_catalog_file( [ $good ] ), 'test-book' ) );
+	}
+
 	public function test_a_wrong_typed_trait_list_property_is_rejected(): void {
-		$item = $this->good_item( [ 'properties' => [ 'negatives' => 'Fragile' ] ] );
+		$item = $this->good_item( [ 'properties' => [ 'item_kind' => 'Weapon', 'negatives' => 'Fragile' ] ] );
 		$this->assertStringContainsString( 'must be a list of traits', implode( ' | ', Catalog_Validator::validate_file( $this->item_catalog_file( [ $item ] ), 'test-book' ) ) );
 	}
 
@@ -1327,5 +1436,54 @@ class CatalogValidatorTest extends TestCase {
 		$errors = Catalog_Validator::validate_file( $data, 'laws-of-the-night-revised' );
 		$this->assertSame( [], $errors, implode( ' | ', $errors ) );
 		$this->assertCount( 9, $data['items'] );
+	}
+
+	// --- includes ---------------------------------------------------------------
+
+	/** @param array<int,mixed>|mixed $includes */
+	private function including( $includes, string $section_type = 'trait_list', string $slug = 'vampire-merits' ): array {
+		$list = 'trait_list' === $section_type ? 'items' : 'powers';
+		$entry = [ 'name' => 'Zealot', 'cost' => '2', 'tier' => null, 'group' => null, 'subgroup' => null ];
+		return $this->block( $section_type, [ 'includes' => $includes, $list => [ $entry ] ], $slug );
+	}
+
+	public function test_a_trait_list_may_include_other_blocks(): void {
+		$this->assertSame( [], Catalog_Validator::validate_block( $this->including( [ 'general-merits' ] ), 'vampire-merits' ) );
+	}
+
+	public function test_includes_belongs_only_on_a_trait_list(): void {
+		$data                           = $this->tiered( [ $this->ladder_family() ] );
+		$data['definition']['includes'] = [ 'general-merits' ];
+		$this->assertRejects( $data, '`includes` belongs only on a trait_list block' );
+	}
+
+	public function test_includes_is_a_non_empty_list_of_slugs_each_once_never_the_block_itself(): void {
+		$this->assertRejects( $this->including( 'general-merits' ), 'non-empty list of block slugs', 'vampire-merits' );
+		$this->assertRejects( $this->including( [] ), 'non-empty list of block slugs', 'vampire-merits' );
+		$this->assertRejects( $this->including( [ 'a' => 'general-merits' ] ), 'non-empty list of block slugs', 'vampire-merits' );
+		$this->assertRejects( $this->including( [ 7 ] ), 'must list block slugs', 'vampire-merits' );
+		$this->assertRejects( $this->including( [ 'vampire-merits' ] ), 'names the block itself', 'vampire-merits' );
+		$this->assertRejects( $this->including( [ 'general-merits', 'general-merits' ] ), 'twice', 'vampire-merits' );
+	}
+
+	public function test_no_stored_entry_carries_the_mark_a_read_adds(): void {
+		$data = $this->block( 'trait_list', [ 'items' => [ [ 'name' => 'Lucky', 'cost' => '4', 'included_from' => 'general-merits' ] ] ] );
+		$this->assertRejects( $data, 'which only a read adds' );
+	}
+
+	public function test_an_included_block_is_a_declared_trait_list_that_includes_nothing(): void {
+		$vampire = [ 'kind' => 'block' ] + $this->including( [ 'general-merits' ] );
+		$general = [ 'kind' => 'block' ] + $this->block( 'trait_list', [ 'items' => [] ], 'general-merits' );
+
+		$this->assertSame( [], Catalog_Validator::validate_includes_refs( $vampire, [ 'general-merits' => $general ] ) );
+		$this->assertStringContainsString( 'which the catalog does not have', implode( ' | ', Catalog_Validator::validate_includes_refs( $vampire, [] ) ) );
+
+		$pool = [ 'kind' => 'block' ] + $this->block( 'resource_pool', [ 'pools' => [] ], 'general-merits' );
+		$this->assertStringContainsString( 'not a trait_list block', implode( ' | ', Catalog_Validator::validate_includes_refs( $vampire, [ 'general-merits' => $pool ] ) ) );
+
+		$chained = [ 'kind' => 'block' ] + $this->block( 'trait_list', [ 'includes' => [ 'other' ], 'items' => [] ], 'general-merits' );
+		$this->assertStringContainsString( 'includes other blocks itself', implode( ' | ', Catalog_Validator::validate_includes_refs( $vampire, [ 'general-merits' => $chained ] ) ) );
+
+		$this->assertSame( [], Catalog_Validator::validate_includes_refs( [ 'kind' => 'stack', 'definition' => [ 'includes' => [ 'x' ] ] ], [] ) );
 	}
 }

@@ -96,6 +96,33 @@ class TemplateCompletenessThreadTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * The Kuei-jin Rites section reaches an existing site's system sheets through the repair, beside the Disciplines.
+	 */
+	public function test_a_stripped_kuei_jin_rites_section_is_restored_beside_the_disciplines(): void {
+		foreach ( [ 'sheet_full', 'npc_full' ] as $type ) {
+			$template = Template::globals( [ 'stack_slug' => 'kueijin', 'template_type' => $type ] )[0];
+			$layout   = $template->layout;
+
+			$layout['sections'] = array_values( array_filter(
+				$layout['sections'],
+				static fn( $section ) => $section['block_slug'] !== 'kueijin-rites'
+			) );
+			Template::update( (int) $template->id, [ 'layout' => $layout ] );
+			$this->assertNotContains( 'kueijin-rites', $this->shown_blocks( (int) $template->id ) );
+
+			Schema::complete_full_sheet_templates();
+
+			$slugs = $this->shown_blocks( (int) $template->id );
+			$this->assertContains( 'kueijin-rites', $slugs, $type );
+			$this->assertSame(
+				array_search( 'kueijin-disciplines', $slugs, true ) + 1,
+				array_search( 'kueijin-rites', $slugs, true ),
+				"{$type}: Rites was appended somewhere arbitrary instead of beside the Disciplines."
+			);
+		}
+	}
+
+	/**
 	 * A health section is full width, so the trio of trait sections declared right after it never crowds into
 	 * whatever row space a half or third width would have left over.
 	 */

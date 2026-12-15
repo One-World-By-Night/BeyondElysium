@@ -13,12 +13,14 @@ import {
 	asTrait,
 	costWords,
 	familyCost,
+	familyHasName,
 	groupEntries,
 	heldInSection,
 	heldWords,
 	isFamily,
 	withNotes,
 } from '../../lib/compendium';
+import { charactersToPrice } from '../../lib/compendiumCharacters';
 import { compendiumTarget } from '../../lib/compendiumLinks';
 import { localizedItemName } from '../../lib/localizeName';
 import { PriceBook } from '../../lib/priceBook';
@@ -93,15 +95,13 @@ export function Compendium( { gameSlug, capabilities }: CompendiumProps ) {
 	// The creature types and the characters a person may price for.
 	useEffect( () => {
 		api.compendium( gameSlug ).types().then( setTypes ).catch( failed );
-		const load = canManage
-			? api.characters( gameSlug ).list( {
-					per_page: 200,
-					is_npc: false,
-					orderby: 'name',
-					order: 'ASC',
-				} )
-			: api.characters( gameSlug ).myCharacters();
-		load.then( setCharacters ).catch( () => setCharacters( [] ) );
+		charactersToPrice(
+			canManage,
+			( params ) => api.characters( gameSlug ).listPaginated( params ),
+			() => api.characters( gameSlug ).myCharacters()
+		)
+			.then( setCharacters )
+			.catch( () => setCharacters( [] ) );
 	}, [ gameSlug, canManage ] );
 
 	// With nothing asked for, a player's own first active character is chosen and its type opened.
@@ -200,9 +200,7 @@ export function Compendium( { gameSlug, capabilities }: CompendiumProps ) {
 		}
 		const found = listing.entries.find(
 			( entry ) =>
-				entry.name === opening ||
-				( isFamily( entry ) &&
-					entry.levels.some( ( l ) => l.power_name === opening ) )
+				entry.name === opening || familyHasName( entry, opening )
 		);
 		if ( found ) {
 			setOpenEntry( found );

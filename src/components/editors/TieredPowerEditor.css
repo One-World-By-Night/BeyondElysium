@@ -153,6 +153,43 @@
 	font-variant-numeric: tabular-nums;
 }
 
+/* The power held at each level that offers more than one. */
+.be-tiered-power-editor__choices {
+	display: flex;
+	flex: 1 1 100%;
+	flex-direction: column;
+	gap: 0.25rem;
+	list-style: none;
+	margin: 0.25rem 0 0;
+	padding: 0;
+}
+
+.be-tiered-power-editor__choice label {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.25rem 0.5rem;
+	font-size: 0.85em;
+}
+
+.be-tiered-power-editor__choice-level {
+	min-width: 4.5em;
+	color: var(--be-gray-6);
+}
+
+.be-tiered-power-editor__choice select {
+	flex: 1 1 12rem;
+	min-width: 0;
+	max-width: 100%;
+}
+
+@media ( max-width: 768px ), ( pointer: coarse ) {
+
+	.be-tiered-power-editor__choice select {
+		min-height: var(--be-tap);
+	}
+}
+
 /* The other names filed at this same rung, kept as a note. */
 .be-tiered-power-editor__rung-alternates {
 	color: var(--be-gray-8);

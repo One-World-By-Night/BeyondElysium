@@ -243,6 +243,39 @@
             }
           ]
         }
+      },
+      {
+        "name": "Mixed Ladder",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "First Step"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Second Step",
+            "alternates": [
+              {
+                "power_name": "Second Step Again"
+              },
+              {
+                "power_name": "Second Step Third"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Third Step",
+            "alternates": [
+              {
+                "power_name": "Third Step Again"
+              }
+            ]
+          }
+        ]
       }
     ]
   },
@@ -586,6 +619,60 @@
       "method": "numeric_label",
       "held": {
         "name": "Heightened Senses"
+      }
+    },
+    {
+      "name": "a choice at a level with alternates replaces the rung's own power in the list",
+      "method": "named_mode_rows",
+      "held": {
+        "name": "Mixed Ladder",
+        "level": 3,
+        "alternates": {
+          "2": "Second Step Again"
+        }
+      }
+    },
+    {
+      "name": "a choice at each level with alternates is listed at its own level",
+      "method": "named_mode_rows",
+      "held": {
+        "name": "Mixed Ladder",
+        "level": 3,
+        "alternates": {
+          "2": "Second Step Third",
+          "3": "Third Step Again"
+        }
+      }
+    },
+    {
+      "name": "a choice above the held level is not listed",
+      "method": "named_mode_rows",
+      "held": {
+        "name": "Mixed Ladder",
+        "level": 1,
+        "alternates": {
+          "2": "Second Step Again"
+        }
+      }
+    },
+    {
+      "name": "a choice the catalog does not offer at that level reads as the rung's own power",
+      "method": "named_mode_rows",
+      "held": {
+        "name": "Mixed Ladder",
+        "level": 3,
+        "alternates": {
+          "2": "No Such Power",
+          "1": "Second Step Again"
+        }
+      }
+    },
+    {
+      "name": "a holding with no choices lists every rung's own power",
+      "method": "named_mode_rows",
+      "held": {
+        "name": "Mixed Ladder",
+        "level": 3
       }
     }
   ]

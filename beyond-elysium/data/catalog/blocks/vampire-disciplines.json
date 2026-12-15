@@ -65,7 +65,13 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Feral Whispers",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Whispers to the Wild",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 191"
+              }
+            ]
           },
           {
             "level": 2,
@@ -89,7 +95,13 @@
             "level": 5,
             "tier": "advanced",
             "power_name": "Drawing Out the Beast",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Unleash the Beast",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 192"
+              }
+            ]
           }
         ],
         "elder": {
@@ -129,6 +141,48 @@
               "tier": "elder",
               "power_name": "Species Speech",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Pact with Animals",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Beast Walk",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Sense the Savage Way",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Shepard's Innocence",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Tainted Oasis",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Tongue of the Beast",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Vrykolas",
+              "cost": "12"
             }
           ],
           "master": [
@@ -142,6 +196,24 @@
               "level": null,
               "tier": "master",
               "power_name": "Stampede",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Send the Eighth Plague",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "The Devil's Claws",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Twist the Feral Will",
               "cost": "15"
             }
           ],
@@ -157,6 +229,36 @@
               "tier": "ascended",
               "power_name": "Taunt the Caged Beast",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Unchain the Ferocious Beast",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Flesh Bond",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Mass Summons",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "The Beast's Quills",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Twin Spirit",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -171,6 +273,18 @@
               "tier": "methuselah",
               "power_name": "Unchain the Beast",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Free the Beast Within",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Plague of Beast",
+              "cost": "21"
             }
           ]
         },
@@ -180,7 +294,8 @@
           "Song in the Dark": "Nosferatu",
           "Stampede": "Gangrel",
           "Crimson Fury": "Gangrel",
-          "Eyes of the Forest": "Gangrel"
+          "Eyes of the Forest": "Gangrel",
+          "Vrykolas": "Tzimisce"
         }
       },
       {
@@ -191,7 +306,13 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Heightened Senses",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Ancestor's Vigilance",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 99"
+              }
+            ]
           },
           {
             "level": 2,
@@ -203,19 +324,53 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Spirit's Touch",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "The Spirit's Touch",
+                "source": "MET-Mechanics.xlsx, Vampire row: Laws of the Night Revised"
+              },
+              {
+                "power_name": "Spirit Ties",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 100"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Telepathy",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Ancestor's Insight",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 101"
+              },
+              {
+                "power_name": "Invade the Mind",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 197"
+              },
+              {
+                "power_name": "Pinkerton's Pursuit",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire Wild West V20, pg. 97"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Psychic Projection",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Soul's Flight",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 197"
+              },
+              {
+                "power_name": "Spirit Travel",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 101"
+              }
+            ]
           }
         ],
         "elder": {
@@ -267,6 +422,48 @@
               "tier": "elder",
               "power_name": "Farsight",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Cipher",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Discern the Aura",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Eagle's Sight",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Far Sense",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Horiscopic Forecast",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Spirit Bond",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Flaying",
+              "cost": "12"
             }
           ],
           "master": [
@@ -287,6 +484,42 @@
               "tier": "master",
               "power_name": "Mirror Reflex",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "A Gathering of Souls",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Anticipate Victory",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Brutal Ecstasy",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Pluck the Secret",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Spirit Link",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Stealing the Mind's Eye",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -300,6 +533,24 @@
               "level": null,
               "tier": "ascended",
               "power_name": "Psychic Assault",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Omniscient",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Soul's Sword",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "The Oracle's Sight",
               "cost": "18"
             }
           ],
@@ -317,7 +568,8 @@
           "Crocodile's Tongue": "Toreador",
           "Sibyl's Tongue": "Malkavian",
           "Anima Gathering": "Assamite",
-          "The Call": "Malkavian"
+          "The Call": "Malkavian",
+          "The Flaying": "Tzimisce"
         },
         "pick_editions": {
           "Farsight": "dark-ages"
@@ -371,6 +623,24 @@
               "tier": "elder",
               "power_name": "Projectile",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Mercury's Arrow",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Momentum",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Tireless Tread",
+              "cost": "12"
             }
           ],
           "master": [
@@ -397,6 +667,18 @@
               "tier": "master",
               "power_name": "Velocity",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Sanguine Wind",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Two-Run Quickdraw",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -404,6 +686,24 @@
               "level": null,
               "tier": "ascended",
               "power_name": "Zephyr",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Physical Defiance",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Resist Earth's Grasp",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Time Out of Time",
               "cost": "18"
             }
           ],
@@ -493,6 +793,30 @@
               "tier": "elder",
               "power_name": "Mass Horror",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Horrid Blade of Demons",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Army of Apparitions",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Subtle Spy",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Royal Flush",
+              "cost": "12"
             }
           ],
           "master": [
@@ -507,6 +831,30 @@
               "tier": "master",
               "power_name": "Suspension of Disbelief",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Aid of the Gandharvas",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Blade of the Demons",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Interrupt Reality",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Mirror's Visage",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -514,6 +862,24 @@
               "level": null,
               "tier": "ascended",
               "power_name": "Occlusion",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Visions from the Asura",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Fantasy World",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Synesthesia",
               "cost": "18"
             }
           ],
@@ -523,11 +889,41 @@
               "tier": "methuselah",
               "power_name": "Mayaparisatya",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Truths of the Universe",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Fabrication",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Sensory Deprivation",
+              "cost": "21"
             }
           ]
         },
         "pick_editions": {
           "Mass Horror": "dark-ages"
+        },
+        "pick_restrictions": {
+          "Army of Apparitions": "Ravnos",
+          "Blade of the Demons": "Ravnos",
+          "Fabrication": "Ravnos",
+          "Fantasy World": "Ravnos",
+          "Interrupt Reality": "Ravnos",
+          "Mirror's Visage": "Ravnos",
+          "Sensory Deprivation": "Ravnos",
+          "Subtle Spy": "Ravnos",
+          "Synesthesia": "Ravnos",
+          "Royal Flush": "Ravnos"
         }
       },
       {
@@ -538,13 +934,25 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Passion",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Incubus Humor",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 213"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "The Haunting",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Soul Haunting",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 213"
+              }
+            ]
           },
           {
             "level": 3,
@@ -556,13 +964,25 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Voice of Madness",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Fire Madness",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 214"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Total Insanity",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Shedding the Mask",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 215"
+              }
+            ]
           }
         ],
         "elder": {
@@ -608,6 +1028,36 @@
               "tier": "elder",
               "power_name": "Kiss of the Moon",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Devil in the Mind",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Enigmatic Text",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Kiss the Moon",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Luna's Embrace",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Stain the Soul",
+              "cost": "12"
             }
           ],
           "master": [
@@ -628,6 +1078,42 @@
               "tier": "master",
               "power_name": "Sleep of Reason",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Change the Soul",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Mind of a Child",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Wave of Insanity",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Cobble the Road",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Delayed Delirium",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "The Sword of Malkav",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -642,6 +1128,24 @@
               "tier": "ascended",
               "power_name": "Personal Scourge",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Coma",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Minds of the Children",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Prison of the Mind",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -650,11 +1154,50 @@
               "tier": "methuselah",
               "power_name": "Lunatic Eruption",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Blessing of Chaos",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Mass Coma",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Touch the Saints",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Brother's Gift",
+              "cost": "21"
             }
           ]
         },
         "pick_editions": {
           "Kiss of the Moon": "dark-ages"
+        },
+        "pick_restrictions": {
+          "Brother's Gift": "Malkavian",
+          "Cobble the Road": "Malkavian",
+          "Delayed Delirium": "Malkavian",
+          "Enigmatic Text": "Malkavian",
+          "Kiss the Moon": "Malkavian",
+          "Luna's Embrace": "Malkavian",
+          "Prison of the Mind": "Malkavian",
+          "Stain the Soul": "Malkavian",
+          "The Sword of Malkav": "Malkavian",
+          "Incubus Humor": "Malkavian",
+          "Soul Haunting": "Malkavian",
+          "Fire Madness": "Malkavian",
+          "Shedding the Mask": "Malkavian"
         }
       },
       {
@@ -671,7 +1214,13 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Mesmerism",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Mesmerize",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 218; Vampire The Masquerade, pg. 157; Vampire The Masquerade V20, pg. 152"
+              }
+            ]
           },
           {
             "level": 3,
@@ -729,6 +1278,36 @@
               "tier": "elder",
               "power_name": "Fealty",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Autonomic Mastery",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Implanted Opinion",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Memory Block",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Rationalize",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Tranquility",
+              "cost": "12"
             }
           ],
           "master": [
@@ -743,6 +1322,30 @@
               "tier": "master",
               "power_name": "Still the Mortal Flesh",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Command the Legion",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Dynastic Power",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Mob Rules",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Strings of the Marionette",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -750,6 +1353,12 @@
               "level": null,
               "tier": "ascended",
               "power_name": "Far Mastery",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Empowering the Puppet King",
               "cost": "18"
             }
           ],
@@ -759,11 +1368,19 @@
               "tier": "methuselah",
               "power_name": "Speak Through the Blood",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Best Intentions",
+              "cost": "21"
             }
           ]
         },
         "pick_restrictions": {
-          "Oberon's Grail": "Tremere"
+          "Oberon's Grail": "Tremere",
+          "Implanted Opinion": "Lasombra",
+          "Memory Block": "Lasombra"
         },
         "pick_editions": {
           "Fealty": "dark-ages"
@@ -829,6 +1446,30 @@
               "tier": "elder",
               "power_name": "Sensory Shield",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Armor of Vitality",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Curse the Laurel",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Knight's Bane",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Alabastared",
+              "cost": "12"
             }
           ],
           "master": [
@@ -849,6 +1490,18 @@
               "tier": "master",
               "power_name": "Resilient Mind",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Bestow Vigor",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "The Blessing of Vitality",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -862,6 +1515,18 @@
               "level": null,
               "tier": "ascended",
               "power_name": "King of the Mountain",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Armored Flesh",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Eternal Vigilance",
               "cost": "18"
             }
           ],
@@ -877,7 +1542,8 @@
         "pick_restrictions": {
           "Sensory Shield": "Gangrel",
           "Resilient Mind": "Gangrel",
-          "King of the Mountain": "Gangrel"
+          "King of the Mountain": "Gangrel",
+          "Curse the Laurel": "Ventrue"
         }
       },
       {
@@ -964,6 +1630,54 @@
               "tier": "elder",
               "power_name": "Soul Mask",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Invisible Weapon",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Busy Doing Nothing",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Diastatis",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Displacement",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Gemini's Mirror",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Mask of Janus",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Mask the Devil",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Nameless Gunslinger",
+              "cost": "12"
             }
           ],
           "master": [
@@ -977,6 +1691,24 @@
               "level": null,
               "tier": "master",
               "power_name": "Veil of Blissful Ignorance",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Cloak",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Fortress of Silence",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Veil the Legon",
               "cost": "15"
             }
           ],
@@ -992,6 +1724,24 @@
               "tier": "ascended",
               "power_name": "Old Friend",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Horrid Countenance",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Reaper of the Heart",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Trusted Confessor",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -999,6 +1749,12 @@
               "level": null,
               "tier": "methuselah",
               "power_name": "Create Name",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Obscure God's Creation",
               "cost": "21"
             }
           ]
@@ -1008,7 +1764,9 @@
           "Confusion of the Eye": "Followers of Set",
           "Mental Maze": "Followers of Set",
           "Scrawl": "Malkavian",
-          "Phantom Haunter": "Malkavian"
+          "Phantom Haunter": "Malkavian",
+          "Busy Doing Nothing": "Nosferatu",
+          "Displacement": "Nosferatu"
         }
       },
       {
@@ -1074,6 +1832,42 @@
               "tier": "elder",
               "power_name": "Walk the Abyss",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Darkness Within",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Aegis of Shadows",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Shadow Parasite",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Shadow Perspective",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Call of the Lamprey",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Darksome Embrace",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1081,6 +1875,30 @@
               "level": null,
               "tier": "master",
               "power_name": "Shadow Twin",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Darksight",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Fortify Against Ahura Mazda",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Shadow Lair",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Shadow Slaves",
               "cost": "15"
             }
           ],
@@ -1090,6 +1908,36 @@
               "tier": "ascended",
               "power_name": "Oubliette",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Dark Hunter",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Inner Darkness",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Shadow Watchtower",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Entombment",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Master of the Night",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -1098,11 +1946,32 @@
               "tier": "methuselah",
               "power_name": "Ahriman's Demesne",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Enter the Abyss",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Tchernabog",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Summon the Abyss",
+              "cost": "21"
             }
           ]
         },
         "pick_editions": {
           "Walk the Abyss": "dark-ages"
+        },
+        "pick_restrictions": {
+          "Darksome Embrace": "Lasombra"
         }
       },
       {
@@ -1171,6 +2040,18 @@
               "tier": "elder",
               "power_name": "Imprint",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Fist of Caine",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Gentle Rebuke",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1179,6 +2060,24 @@
               "tier": "master",
               "power_name": "Earthshock",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Brutality",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Immovable Object",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "The Forger's Hammer",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -1186,6 +2085,18 @@
               "level": null,
               "tier": "ascended",
               "power_name": "Flick",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Aftershock",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Touch of Pain",
               "cost": "18"
             }
           ],
@@ -1200,7 +2111,8 @@
         },
         "pick_restrictions": {
           "Gentle Rebuke": "Brujah",
-          "Relentless Pursuit": "Brujah"
+          "Relentless Pursuit": "Brujah",
+          "Immovable Object": "Lasombra"
         }
       },
       {
@@ -1281,6 +2193,36 @@
               "tier": "elder",
               "power_name": "Temptation",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Compel Passion",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Kingmaker",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Legendary Lawman",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Renew Earthly Pleasures",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Star Magnetism",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1301,6 +2243,30 @@
               "tier": "master",
               "power_name": "Phobia",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Mask Empathy",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Unholy Penance",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Vengeance of the Martyr’s Legacy",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Scourging the Instinct",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -1315,6 +2281,24 @@
               "tier": "ascended",
               "power_name": "Ironclad Command",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Bloodlust",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Invoke Frenzy",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "The Decaying Orbit",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -1323,6 +2307,18 @@
               "tier": "methuselah",
               "power_name": "Pulse of the City",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Heart of the City",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Pulse of the People",
+              "cost": "21"
             }
           ]
         },
@@ -1330,7 +2326,8 @@
           "Absent Sway": "Toreador",
           "Temptation": "Followers of Set",
           "Phobia": "Followers of Set",
-          "Corruption": "Followers of Set"
+          "Corruption": "Followers of Set",
+          "Star Magnetism": "Toreador"
         },
         "pick_editions": {
           "Passion": "dark-ages"
@@ -1344,13 +2341,33 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Eyes of the Beast",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Dolphin's Unsight",
+                "source": "MET-Mechanics.xlsx, Vampire row: OWbN Gangrel Genre Guide"
+              },
+              {
+                "power_name": "Phocidaean Webbing",
+                "source": "MET-Mechanics.xlsx, Vampire row: OWbN Gangrel Genre Guide"
+              },
+              {
+                "power_name": "Interred in the Earth",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Long Night, pg. 120"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Feral Claws",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Feral Weapons",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 240"
+              }
+            ]
           },
           {
             "level": 3,
@@ -1362,13 +2379,25 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Shape of the Beast",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Mountain Lion From",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire Wild West V20, pg. 103"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Mist Form",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Lurking Mists",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 242"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1402,6 +2431,36 @@
               "tier": "elder",
               "power_name": "Blissful Slumber",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Proteus' Bane",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Ephemeral Slumber",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Mastery of the Earth",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Reversion to the True Form",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Blissful Summer",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1428,6 +2487,30 @@
               "tier": "master",
               "power_name": "Spectral Body",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Form of the Bloodsworm",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Death's Hidden Crawl",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "The Mantle of Beastial Majesty",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Turnabout",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -1442,6 +2525,18 @@
               "tier": "ascended",
               "power_name": "Purify the Impaled Breast",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Shape of the Inner Beast",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Movement of the Slowed Body",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -1450,11 +2545,39 @@
               "tier": "methuselah",
               "power_name": "Inward Focus",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Draught of Phoenix Blood",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Dual Form",
+              "cost": "21"
             }
           ]
         },
         "pick_editions": {
           "Blissful Slumber": "dark-ages"
+        },
+        "pick_restrictions": {
+          "Death's Hidden Crawl": "Gangrel",
+          "Draught of Phoenix Blood": "Gangrel",
+          "Dual Form": "Gangrel",
+          "Ephemeral Slumber": "Gangrel",
+          "Mastery of the Earth": "Gangrel",
+          "Movement of the Slowed Body": "Gangrel",
+          "Reversion to the True Form": "Gangrel",
+          "The Mantle of Beastial Majesty": "Gangrel",
+          "Turnabout": "Gangrel",
+          "Blissful Summer": "Gangrel",
+          "Interred in the Earth": "Gangrel",
+          "Feral Weapons": "Gangrel",
+          "Mountain Lion From": "Gangrel",
+          "Lurking Mists": "Gangrel"
         }
       },
       {
@@ -1471,7 +2594,13 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Scorpion's Touch",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Blood Agony",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Long Night, pg. 122"
+              }
+            ]
           },
           {
             "level": 3,
@@ -1523,6 +2652,12 @@
               "tier": "elder",
               "power_name": "Purification",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Rapturous Touch",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1543,6 +2678,12 @@
               "tier": "master",
               "power_name": "Poison the Well of Life",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Damn the Heart's River",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -1550,6 +2691,24 @@
               "level": null,
               "tier": "ascended",
               "power_name": "Songs of Distant Vitae",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Blood of Destruction",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Blood Clot",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Songs of the Distant Vitae",
               "cost": "18"
             }
           ],
@@ -1559,8 +2718,26 @@
               "tier": "methuselah",
               "power_name": "Condemn the Sins of the Father",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Weaken the Blood of Ancients",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Condem the Sins of the Father",
+              "cost": "21"
             }
           ]
+        },
+        "pick_restrictions": {
+          "Blood Clot": "Assamite",
+          "Condem the Sins of the Father": "Assamite",
+          "Songs of the Distant Vitae": "Assamite",
+          "Blood Agony": "Assamite"
         }
       },
       {
@@ -1571,31 +2748,89 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Eyes of the Serpent",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "The Eyes of the Serpent",
+                "source": "MET-Mechanics.xlsx, Vampire row: Laws of the Night Revised"
+              },
+              {
+                "power_name": "Enchanting Gaze",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 252"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Tongue of the Asp",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "The Tongue of the Asp",
+                "source": "MET-Mechanics.xlsx, Vampire row: Laws of the Night Revised"
+              },
+              {
+                "power_name": "The Tongue of the Serpent",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Players Guide, pg. 124"
+              },
+              {
+                "power_name": "Typhonic Maw",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 252"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Skin of the Adder",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "The Skin of the Adder",
+                "source": "MET-Mechanics.xlsx, Vampire row: Laws of the Night Revised"
+              },
+              {
+                "power_name": "Cheat Thoth's Scales",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Long Night, pg. 122"
+              },
+              {
+                "power_name": "Mummify",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Players Guide, pg. 124"
+              },
+              {
+                "power_name": "Serpent's Flesh",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 252"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Form of the Cobra",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "The Form of the Cobra",
+                "source": "MET-Mechanics.xlsx, Vampire row: Laws of the Night Revised"
+              },
+              {
+                "power_name": "Typhonic Avatar",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 252"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Heart of Darkness",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "The Heart of Darkness",
+                "source": "MET-Mechanics.xlsx, Vampire row: Laws of the Night Revised"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1629,6 +2864,24 @@
               "tier": "elder",
               "power_name": "Breathe the Sandstorm",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Aspect of the God",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Echidna’s Venom",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Ophidian Infestation",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1643,6 +2896,24 @@
               "tier": "master",
               "power_name": "Divine Image",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Seed of Corruption",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Form of the Storm",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Set's Curse",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -1651,6 +2922,24 @@
               "tier": "ascended",
               "power_name": "Heart Thief",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Body of the Great Lord Set",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Apep's Semblance",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Cerberus’s Fury",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -1658,6 +2947,24 @@
               "level": null,
               "tier": "methuselah",
               "power_name": "Shadow of Apep",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Pact with Ra",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Form of Corruption",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Godhead",
               "cost": "21"
             }
           ]
@@ -1674,25 +2981,53 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Malleable Visage",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Chameleon's Kiss",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 107"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Fleshcraft",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Corrupt the Mortal Flesh",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 108"
+              },
+              {
+                "power_name": "Rend the Osseous Frame",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Long Night, pg. 133"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Bonecraft",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Rend the Man-Frame",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 108"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Horrid Form",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Asanbonsam",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 108"
+              }
+            ]
           },
           {
             "level": 5,
@@ -1701,6 +3036,24 @@
             "cost": "9",
             "aliases": [
               "Blood Form"
+            ],
+            "alternates": [
+              {
+                "power_name": "Inner Essence",
+                "source": "MET-Mechanics.xlsx, Vampire row: Player's Guide to the Sabbat, pg. 68"
+              },
+              {
+                "power_name": "Ascendancy of Sanguine Humor",
+                "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Vampire, pg. 223"
+              },
+              {
+                "power_name": "Inner Mastery",
+                "source": "MET-Mechanics.xlsx, Vampire row: Kindred of the Ebony Kingdom, pg. 108"
+              },
+              {
+                "power_name": "The Body Impolitic",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 269"
+              }
             ]
           }
         ],
@@ -1735,6 +3088,36 @@
               "tier": "elder",
               "power_name": "Plasmic Form",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Graft Life to Life",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Entrail Saraband",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Living Testudo",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Skin Trap",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Corrupt Construction",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1742,6 +3125,42 @@
               "level": null,
               "tier": "master",
               "power_name": "Cocoon",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Flesh Rot",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Impaler’s Fence",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Kraken’s Kiss",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Transcend the Flesh",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Liquefy the Mortal Coil",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Blood of the Earth",
               "cost": "15"
             }
           ],
@@ -1751,6 +3170,30 @@
               "tier": "ascended",
               "power_name": "Breath of the Dragon",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Bauble",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Will Over Form",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Sculpture of the Mind",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Sublimation of the Larval Flesh",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -1759,8 +3202,42 @@
               "tier": "methuselah",
               "power_name": "Earth's Vast Haven",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Doppleganger",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Perfect Essence",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Meld with the Land",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "The Last Dracul",
+              "cost": "21"
             }
           ]
+        },
+        "pick_restrictions": {
+          "Blood of the Earth": "Tzimisce",
+          "Corrupt Construction": "Tzimisce",
+          "Sculpture of the Mind": "Tzimisce",
+          "Sublimation of the Larval Flesh": "Tzimisce",
+          "The Last Dracul": "Tzimisce",
+          "Rend the Osseous Frame": "Tzimisce",
+          "Ascendancy of Sanguine Humor": "Tzimisce",
+          "The Body Impolitic": "Tzimisce"
         }
       },
       {
@@ -1829,7 +3306,13 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Boon of Anubis",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Gift of Apis",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 200; Vampire The Masquerade V20, pg. 443"
+              }
+            ]
           },
           {
             "level": 4,
@@ -1858,6 +3341,22 @@
               "power_name": "Bring Forth the Dawn",
               "cost": "12"
             }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Bringing Forth the Dawn",
+              "cost": "15"
+            }
+          ],
+          "ascended": [
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Mummification",
+              "cost": "18"
+            }
           ]
         }
       },
@@ -1881,13 +3380,25 @@
             "cost": "3",
             "aliases": [
               "Fear the Void Below"
+            ],
+            "alternates": [
+              {
+                "power_name": "Fear the Void",
+                "source": "MET-Mechanics.xlsx, Vampire row: Devil's Due, pg. 144"
+              }
             ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Conflagration",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Tormented Essence",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 209"
+              }
+            ]
           },
           {
             "level": 4,
@@ -1915,6 +3426,30 @@
               "tier": "elder",
               "power_name": "Hell-Born Investiture",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Diabolic Lure",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Ignore the Searing Flames",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Glimpse the Gulf Beyond",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Lure Diabolik",
+              "cost": "12"
             }
           ],
           "master": [
@@ -1922,6 +3457,36 @@
               "level": null,
               "tier": "master",
               "power_name": "Summon the Herald of Topheth",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Infernal Servitor",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "The Re-Embrace",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Bring the Plague",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Demonic Servitor",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Tear the Rift",
               "cost": "15"
             }
           ],
@@ -1931,6 +3496,24 @@
               "tier": "ascended",
               "power_name": "Contagion",
               "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Unleash Hell’s Fury",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Adramelech's Wrath",
+              "cost": "18"
+            },
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Call forth the Herald of Hell",
+              "cost": "18"
             }
           ],
           "methuselah": [
@@ -1939,11 +3522,35 @@
               "tier": "methuselah",
               "power_name": "Call the Great Beast",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Shatter the Gate",
+              "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Spew Wide the Pit",
+              "cost": "21"
             }
           ]
         },
         "pick_editions": {
           "Hell-Born Investiture": "dark-ages"
+        },
+        "pick_restrictions": {
+          "Adramelech's Wrath": "Baali",
+          "Bring the Plague": "Baali",
+          "Call forth the Herald of Hell": "Baali",
+          "Demonic Servitor": "Baali",
+          "Lure Diabolik": "Baali",
+          "Shatter the Gate": "Baali",
+          "Spew Wide the Pit": "Baali",
+          "Tear the Rift": "Baali",
+          "Fear the Void": "Baali",
+          "Tormented Essence": "Baali"
         }
       },
       {
@@ -1995,8 +3602,17 @@
               "tier": "elder",
               "power_name": "Lilith's Summons",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Lilith's Sumons",
+              "cost": "12"
             }
           ]
+        },
+        "pick_restrictions": {
+          "Lilith's Sumons": "Lamia"
         }
       },
       {
@@ -2074,7 +3690,13 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Frustrations of Nestrecha",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Frustration of Nestrecha",
+                "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tzimisce Genre Packet"
+              }
+            ]
           },
           {
             "level": 2,
@@ -2086,7 +3708,13 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Weeping of Kruchina",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "The Weeping of Kruchina",
+                "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tzimisce Genre Packet"
+              }
+            ]
           },
           {
             "level": 4,
@@ -2098,7 +3726,13 @@
             "level": 5,
             "tier": "advanced",
             "power_name": "Starvation of Marena",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "The Starvation of Marena",
+                "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tzimisce Genre Packet"
+              }
+            ]
           }
         ],
         "elder": {}
@@ -2150,6 +3784,12 @@
               "level": null,
               "tier": "elder",
               "power_name": "Shattering Crescendo",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Shattered Cresendo",
               "cost": "12"
             }
           ],
@@ -2310,7 +3950,17 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Mens Sana",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Hanged Man's Blessing",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire Wild West V20, pg. 101"
+              },
+              {
+                "power_name": "Treat the Sick Mind",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Players Guide, pg. 133"
+              }
+            ]
           },
           {
             "level": 5,
@@ -2346,6 +3996,12 @@
               "tier": "master",
               "power_name": "Safe Passage",
               "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Repulsion",
+              "cost": "15"
             }
           ],
           "ascended": [
@@ -2362,8 +4018,20 @@
               "tier": "methuselah",
               "power_name": "Unbind the Flesh-Clad Soul",
               "cost": "21"
+            },
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Spirit Marionette",
+              "cost": "21"
             }
           ]
+        },
+        "pick_restrictions": {
+          "Repulsion": "Salubri",
+          "Spirit Marionette": "Salubri",
+          "Hanged Man's Blessing": "Salubri",
+          "Treat the Sick Mind": "Salubri"
         }
       },
       {
@@ -2374,31 +4042,61 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Consecrate the Grove",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Consecration of Esus",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 232"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Crimson Woad",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Woad of Teutates",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 232"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Inscribe the Curse",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Mhallacht of the Cyoeraeth",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 233"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Moon and Sun",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Woad of Taranis",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 233"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Drink Dry the Earth",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Thirst of Donn",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 234"
+              }
+            ]
           }
         ],
         "elder": {
@@ -2408,8 +4106,21 @@
               "tier": "elder",
               "power_name": "Inscribe the Forgotten Names",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Dragon Lines",
+              "cost": "12"
             }
           ]
+        },
+        "pick_restrictions": {
+          "Consecration of Esus": "Lhiannan",
+          "Woad of Teutates": "Lhiannan",
+          "Mhallacht of the Cyoeraeth": "Lhiannan",
+          "Woad of Taranis": "Lhiannan",
+          "Thirst of Donn": "Lhiannan"
         }
       },
       {
@@ -2457,7 +4168,13 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Speak with Spirit",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Aid from Spirits",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 254; Vampire The Masquerade V20, pg. 466"
+              }
+            ]
           },
           {
             "level": 2,
@@ -2475,13 +4192,25 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Engling Fury",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Beastly Hunger",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 256"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "The Wildebeest",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "The Will Beast",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 256; Vampire The Masquerade V20, pg. 467"
+              }
+            ]
           }
         ],
         "elder": {
@@ -2491,8 +4220,20 @@
               "tier": "elder",
               "power_name": "Spirit Form",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Spirit Beast",
+              "cost": "12"
             }
           ]
+        },
+        "pick_restrictions": {
+          "The Spirit Beast": "Ahrimanes",
+          "Aid from Spirits": "Ahrimanes",
+          "Beastly Hunger": "Ahrimanes",
+          "The Will Beast": "Ahrimanes"
         }
       },
       {
@@ -2503,25 +4244,53 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Time Attunement",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Hourglass of the Mind",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 256; Vampire The Masquerade V20, pg. 467"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Internal Recursion",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Locked Contemplation",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 257"
+              },
+              {
+                "power_name": "Recurring Contemplation",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire The Masquerade V20, pg. 467"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Lapse",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Leaden Moment",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 257; Vampire The Masquerade V20, pg. 468"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Subjective Suspension",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Patience of the Norns",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 257; Vampire The Masquerade V20, pg. 468"
+              }
+            ]
           },
           {
             "level": 5,
@@ -2537,6 +4306,18 @@
               "tier": "elder",
               "power_name": "Kiss of Lachesis",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Control Aging",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Domain of Evernight",
+              "cost": "12"
             }
           ],
           "master": [
@@ -2544,6 +4325,12 @@
               "level": null,
               "tier": "master",
               "power_name": "Hall of Hades' Court",
+              "cost": "15"
+            },
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Cheat the Fates",
               "cost": "15"
             }
           ],
@@ -2563,6 +4350,14 @@
               "cost": "21"
             }
           ]
+        },
+        "pick_restrictions": {
+          "Cheat the Fates": "True Brujah",
+          "Hourglass of the Mind": "True Brujah",
+          "Locked Contemplation": "True Brujah",
+          "Recurring Contemplation": "True Brujah",
+          "Leaden Moment": "True Brujah",
+          "Patience of the Norns": "True Brujah"
         }
       },
       {
@@ -2705,7 +4500,13 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Healing Touch",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Healer's Touch",
+                "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 101; Vampire the Dark Ages V20, pg. 260"
+              }
+            ]
           },
           {
             "level": 4,
@@ -2733,6 +4534,36 @@
               "tier": "elder",
               "power_name": "Safe Passage",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Father's Judgment",
+              "cost": "12"
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Blissful Gaze",
+              "cost": "15"
+            }
+          ],
+          "ascended": [
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Rayzeel’s Song",
+              "cost": "18"
+            }
+          ],
+          "methuselah": [
+            {
+              "level": null,
+              "tier": "methuselah",
+              "power_name": "Heaven's Gate",
+              "cost": "21"
             }
           ]
         }
@@ -2779,6 +4610,32 @@
               "tier": "elder",
               "power_name": "Fiery Agony",
               "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Loving Agony",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Samiel's Vengeance",
+              "cost": "12"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Dream Combat",
+              "cost": "12"
+            }
+          ],
+          "ascended": [
+            {
+              "level": null,
+              "tier": "ascended",
+              "power_name": "Song of the Blooded",
+              "cost": "18"
             }
           ]
         }
@@ -2992,6 +4849,336 @@
             "level": 5,
             "tier": "advanced",
             "power_name": "Taste of Death",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Meminisse",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Mnemosyne Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Mnemonic Devices",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Refresh my Memory",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Change their Mind",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Exchange of Things Past",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Thief of Minds",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Shamanism",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Ravnos Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Blood of Tengri",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Gift of Tengri",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Tengri’s Blessing",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Tengri’s Rage",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Tengri’s Blades",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Kineticism",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Sabbat Factions Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Dampening",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Redirection",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Vengeful-Strike",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Discharge",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Kinetic-Shield",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Kai",
+        "source": "MET-Mechanics.xlsx, Vampire row: Dark Alliance Vancouver, pg. 123; Rage Across the World V.2, pg. 125; Dark Alliance Vancouver, pg. 122; Rage Across the World V.2, pg. 124",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Inner Focus",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Focused Strike",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Honorable Elixer",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Shield from Fire",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Damiyo's Law",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Technica",
+        "source": "MET-Mechanics.xlsx, Vampire row: World of Future Darkness, pg. 19; World of Future Darkness, pg. 20",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Interface",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Technical Touch",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Empower Device",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Remote Touch",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Spiritus Ex Machina",
+            "cost": "9"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Ghost in the Machine",
+              "cost": "12"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Geomancy",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Geomancy Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Resistance to Magic",
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Blessing of Fate"
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Any Social Attribute",
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Eye of Fate"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Any Physical Attribute",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Avoid Misfortune"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Any Ability",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Twist of Fate"
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Any Attribute or Ability",
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Hand of Fate"
+              }
+            ]
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Eastern Necromancy",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Ravnos Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Sagacity Demise",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Sanguine Phage",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Expulsion",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Turning the Wheel",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Blight",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Pillars of Dracian",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Ravnos Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Path of Lost Tribe, Level 1",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Path of Lost Tribe, Level 2",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Path of Lost Tribe, Level 3",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Path of Lost Tribe, Level 4",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Path of Lost Tribe, Level 5",
             "cost": "9"
           }
         ],

@@ -139,6 +139,31 @@ class CatalogEntryThreadTest extends WP_UnitTestCase {
 		$this->assertSame( [ 1 => '', 2 => 'Ward of Ash', 3 => '', 4 => 'Gate of Bone', 5 => '' ], $names );
 	}
 
+	public function test_a_level_cannot_take_a_name_an_alternate_of_the_family_already_has(): void {
+		Catalog_Entry::add_family( 'vampire-disciplines', $this->game, 'Hollow Vein', 1, 'Ward of Ash' );
+		Catalog_Entry::add_family( 'vampire-disciplines', $this->game, 'Hollow Vein', 2, 'Gate of Bone' );
+		$copy = $this->copy( 'vampire-disciplines', $this->game );
+		foreach ( $copy['definition']['powers'] as &$power ) {
+			if ( $power['name'] === 'Hollow Vein' ) {
+				$power['levels'][0]['alternates'] = [ [ 'power_name' => 'Bone Sight' ] ];
+			}
+		}
+		unset( $power );
+		Schema_Block::update( 'vampire-disciplines', [ 'definition' => $copy['definition'] ], $this->game );
+
+		$block  = Schema_Block::find_for_game( 'vampire-disciplines', $this->game );
+		$family = null;
+		foreach ( $block->definition->powers as $power ) {
+			if ( $power->name === 'Hollow Vein' ) {
+				$family = $power;
+			}
+		}
+		$saved = Catalog_Entry::save_family( 'vampire-disciplines', $this->game, 'Hollow Vein', [ 'levels' => [ [ 'level' => 2, 'power_name' => 'bone sight' ] ] ], Catalog_Entry::etag( $family ) );
+
+		$this->assertSame( Catalog_Entry::EXISTS, $saved['status'] );
+		$this->assertSame( 'Gate of Bone', array_column( $this->family( 'vampire-disciplines', 'Hollow Vein' )['levels'], 'power_name', 'level' )[2] );
+	}
+
 	public function test_a_family_can_be_added_at_the_first_open_rung_of_a_tier(): void {
 		$this->assertSame( Catalog_Entry::ADDED, Catalog_Entry::add_family_at_tier( 'vampire-disciplines', $this->game, 'Hollow Vein', 'intermediate', 'Ward of Ash' ) );
 		$this->assertSame( Catalog_Entry::ADDED, Catalog_Entry::add_family_at_tier( 'vampire-disciplines', $this->game, 'Hollow Vein', 'intermediate', 'Gate of Bone' ) );
@@ -193,7 +218,7 @@ class CatalogEntryThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_a_pick_needs_one_of_the_sections_own_ranks_and_no_ladder(): void {
-		$this->assertSame( Catalog_Entry::FAILED, Catalog_Entry::add_pick( 'werewolf-gifts', $this->game, 'Philodox', 'Bad Rank', 'elder' ) );
+		$this->assertSame( Catalog_Entry::FAILED, Catalog_Entry::add_pick( 'werewolf-gifts', $this->game, 'Philodox', 'Bad Rank', 'master' ) );
 		$this->assertSame( Catalog_Entry::FAILED, Catalog_Entry::add_pick( 'vampire-disciplines', $this->game, 'Hollow Vein', 'Too Far', 'elder' ) );
 		$this->assertSame( Catalog_Entry::FAILED, Catalog_Entry::add_pick( 'vampire-rituals', $this->game, 'Hollow Vein', 'Not Powers', 'basic' ) );
 	}

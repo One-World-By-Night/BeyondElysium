@@ -20,6 +20,14 @@
 	background: var(--be-blue-7);
 }
 
+/* A line under a block that includes others, naming them. */
+.be-admin__note {
+	margin: 0 0 1rem;
+	padding: 0.6rem 1rem;
+	border-left: 3px solid var(--be-blue-4);
+	background: var(--be-blue-7);
+}
+
 /* A read-only view: the fields show the book's values and take no input. */
 .be-admin__read-only {
 	min-width: 0;

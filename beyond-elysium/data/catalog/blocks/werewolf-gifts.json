@@ -19,6 +19,7 @@
         "basic",
         "intermediate",
         "advanced",
+        "elder",
         "legend"
       ],
       "ladder": {},
@@ -26,12 +27,14 @@
         "basic": 3,
         "intermediate": 6,
         "advanced": 9,
+        "elder": 12,
         "legend": 12
       },
       "out_of_type": {
         "basic": "+1",
         "intermediate": "+1",
         "advanced": "+1",
+        "elder": "+1",
         "legend": "+1"
       },
       "levels": {
@@ -60,9 +63,37 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Apecraft's Blessing",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 152"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Climb Like an Ape",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 112"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Divide",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 184"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Jam Technology",
               "cost": "3",
               "source": "Homid, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Mark of the Wolf",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 154"
             },
             {
               "level": null,
@@ -88,6 +119,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Rooftop Sprint",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 112"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Smell of Man",
               "cost": "3",
               "source": "Homid, Werewolf"
@@ -98,9 +136,37 @@
               "power_name": "Staredown",
               "cost": "3",
               "source": "Homid, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Stench and the City",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 112"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Body Shift",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 154"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bury the Wolf",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 112; Werewolf the Apocalypse W20, pg. 154"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Calm the Savage Beast",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 112; Werewolf the Apocalypse W20, pg. 154"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -111,9 +177,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Cowing the Bullet",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 154"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Disquiet",
               "cost": "6",
               "source": "Homid, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gaia's Toolbox",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 113"
             },
             {
               "level": null,
@@ -148,6 +228,13 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Beyond Human",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 155"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Part the Veil",
               "cost": "9",
               "source": "Homid, Werewolf"
@@ -158,6 +245,13 @@
               "power_name": "Reduce Delirium",
               "cost": "9",
               "source": "Homid, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Ubermensch",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 185"
             }
           ]
         }
@@ -201,6 +295,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Rat Head",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 156"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sense Wyrm",
               "cost": "3",
               "source": "Metis, Werewolf"
@@ -211,15 +312,36 @@
               "power_name": "Shed",
               "cost": "3",
               "source": "Metis, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wriggle",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Guardians of the Caern, pg. 105"
             }
           ],
           "intermediate": [
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Badger's Heart",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Guardians of the Caern, pg. 105"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Eyes of the Cat",
               "cost": "6",
               "source": "Metis, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Frozen Form",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Guardians of the Caern, pg. 105"
             },
             {
               "level": null,
@@ -238,9 +360,30 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Lash of Rage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 157"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Mental Speech",
               "cost": "6",
               "source": "Metis, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shell",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 185; Werewolf the Apocalypse W20, pg. 157"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Splintered Claws",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 35"
             },
             {
               "level": null,
@@ -261,9 +404,23 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Protean Form",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 157"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Totem Gift",
               "cost": "9",
               "source": "Metis, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Umbral Body",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 185"
             }
           ]
         }
@@ -317,6 +474,27 @@
               "power_name": "Sense the Unnatural",
               "cost": "3",
               "source": "Lupus"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Predator's Arsenal",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 159"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Prey Mind",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 185; Werewolf the Apocalypse W20, pg. 159"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyld",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 133; Umbra The Velvet Shadow, pg. 133"
             }
           ],
           "intermediate": [
@@ -337,6 +515,20 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Death Whispers",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 185"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Detect Spirit",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: MET Apocalypse, pg. 87"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Gnaw",
               "cost": "6",
               "source": "Lupus"
@@ -347,9 +539,37 @@
               "power_name": "Name the Spirit",
               "cost": "6",
               "source": "Lupus"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Silence the Weaver",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 160"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Strength of Gaia",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 71; Werewolf the Apocalypse W20, pg. 160"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Terror of the Dire Wolf",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 160"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Boon of the Animal Fathers",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Way of the Wolf, pg. 51"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -392,6 +612,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Beyond Fear",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Ghost Towns, pg. 100"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Blissful Ignorance",
               "cost": "3",
               "source": "Ragabash"
@@ -406,9 +633,37 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Emergency Exit",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 133; Umbra The Velvet Shadow, pg. 133"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hush",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 32"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Obscure the Truth",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 36"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Open Seal",
               "cost": "3",
               "source": "Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 161"
             },
             {
               "level": null,
@@ -427,9 +682,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Slip of the Tongue",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 33"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Taking the Forgotten",
               "cost": "3",
               "source": "Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trickster Beacon",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 33"
             }
           ],
           "intermediate": [
@@ -467,9 +736,51 @@
               "power_name": "Whelp Body",
               "cost": "6",
               "source": "Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Open Moon Bridge",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Fly Feet",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 36"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Ingenuity",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 33"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "The Usual Suspects",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 33"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Madness Season",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 34"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Blank",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 186"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -487,9 +798,32 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Turn the Moon",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 34"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Violation",
               "cost": "9",
               "source": "Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Weakest Link",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 34"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Firebringer",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 34; Werewolf the Apocalypse W20, pg. 164"
             }
           ]
         }
@@ -519,6 +853,34 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Name the Spirit",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Chiminage",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 56"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyld",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 133; Umbra The Velvet Shadow, pg. 133"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyrm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sight from Beyond",
               "cost": "3",
               "source": "Theurge"
@@ -526,12 +888,47 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Spirit Knife",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 57"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Skin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 186"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Spirit Speech",
               "cost": "3",
               "source": "Theurge"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "The Spirit's Displeasure",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 57"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Whispers from Thoth",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Ghost Towns, pg. 101"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Evocation of Ceremony",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 57"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -549,6 +946,20 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Parting the Velvet Curtain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 133; Umbra The Velvet Shadow, pg. 133"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Placation",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 57"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Pulse of the Invisible",
               "cost": "6",
               "source": "Theurge"
@@ -559,6 +970,27 @@
               "power_name": "Spirit Drain",
               "cost": "6",
               "source": "Theurge"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Spirit Path",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 36"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Sight",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Caerns Places of Power, pg. 13; Rage Across the World Volume 1, pg. 14; Werewolf Players Guide, pg. 36"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Tracking",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 187"
             }
           ],
           "advanced": [
@@ -572,6 +1004,13 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Healing the Soul",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 58"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Malleable Spirit",
               "cost": "9",
               "source": "Theurge"
@@ -579,9 +1018,32 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Poisoned Legacy",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 58"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Spirit Vessel",
               "cost": "9",
               "source": "Theurge"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "The Malleable Spirit",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Invoked Presence",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 58"
             }
           ]
         }
@@ -604,6 +1066,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Detect Balance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Wendigo Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "King of the Beasts",
               "cost": "3",
               "source": "Philodox"
@@ -611,9 +1080,44 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Ma'at's Feather",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 187"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Moon Lore",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 79"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Omen of Truth",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 79"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Realm Wisdom",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 134; Umbra The Velvet Shadow, pg. 134"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Resist Pain",
               "cost": "3",
               "source": "Philodox"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the True Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
             },
             {
               "level": null,
@@ -628,9 +1132,37 @@
               "power_name": "Truth of Gaia",
               "cost": "3",
               "source": "Philodox"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wrongful Death",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Ghost Towns, pg. 101"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bonds that Tie Us",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 187"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Divided Heart",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 79"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Reality's Path",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 79"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -671,6 +1203,13 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Soul's Guilt",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 79"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Take the True Form",
               "cost": "9",
               "source": "Philodox"
@@ -681,6 +1220,22 @@
               "power_name": "Wall of Granite",
               "cost": "9",
               "source": "Philodox"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Breaking the Bonds",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 168"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Release from Bondage",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 79"
             }
           ]
         }
@@ -731,12 +1286,40 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Howls in the Night",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 169"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Memory Circle",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 187"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Mindspeak",
               "cost": "3",
               "source": "Galliard"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "United Force",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 101"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Book of Years",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 101"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -754,6 +1337,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Scent of Distinction",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 134; Umbra The Velvet Shadow, pg. 134"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Shadows by the Firelight",
               "cost": "6",
               "source": "Galliard"
@@ -761,9 +1351,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Sing the Spirits",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 188"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Song of Rage",
               "cost": "6",
               "source": "Galliard"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "View the Battlefield",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 101"
             }
           ],
           "advanced": [
@@ -784,9 +1388,25 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Legend's Insight",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 101"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Song of the Siren",
               "cost": "9",
               "source": "Galliard"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Break the Bonds",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 170"
             }
           ]
         }
@@ -799,6 +1419,13 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Empathy of Hatred",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 122"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -837,12 +1464,26 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Spur Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 188; Werewolf the Apocalypse W20, pg. 171"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "True Fear",
               "cost": "3",
               "source": "Ahroun"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Body Shift",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 172"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -860,6 +1501,20 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Purity of Spirit",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 122"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shatter Bone",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 37"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Silver Claws",
               "cost": "6",
               "source": "Ahroun"
@@ -870,6 +1525,20 @@
               "power_name": "Stoking Fury's Furnace",
               "cost": "6",
               "source": "Ahroun"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Touch of Rage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 123"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wind Claws",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 172"
             }
           ],
           "advanced": [
@@ -887,6 +1556,22 @@
               "cost": "9",
               "source": "Ahroun"
             }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "One on One",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of Auspices, pg. 123"
+            },
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Unstoppable Warrior",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 172"
+            }
           ]
         }
       },
@@ -898,6 +1583,13 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Arion's Burden",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 189"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -915,9 +1607,44 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Heightened Senses",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Kali's Tongue",
               "cost": "3",
               "source": "Black Furies"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 173"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyld",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 134; Umbra The Velvet Shadow, pg. 134"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyrm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
             },
             {
               "level": null,
@@ -933,6 +1660,13 @@
               "power_name": "Watchful Eyes",
               "cost": "3",
               "source": "Black Furies"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyld Resurgence",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 173"
             }
           ],
           "intermediate": [
@@ -962,6 +1696,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Calm Before the Storm",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 190"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Coup de Grace",
               "cost": "6",
               "source": "Black Furies"
@@ -976,6 +1717,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Heart Claw",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 173"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Visceral Agony",
               "cost": "6",
               "source": "Black Furies"
@@ -986,6 +1734,13 @@
               "power_name": "Wasp Talons",
               "cost": "6",
               "source": "Black Furies"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wings of Pegasus",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 174"
             }
           ],
           "advanced": [
@@ -995,6 +1750,20 @@
               "power_name": "Bacchantes' Rage",
               "cost": "9",
               "source": "Black Furies"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "The Thousand Forms of Gaia",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild, pg. 107"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Thousand Forms",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
             },
             {
               "level": null,
@@ -1089,6 +1858,132 @@
               "power_name": "Wyrm Hide",
               "cost": "3",
               "source": "Black Spiral Dancers"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bale Armor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spiral-Shadow Dance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Grave Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Plague Rat",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Apocalypse, pg. 196"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sprint in Shadow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Apocalypse, pg. 197"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Acid Talons",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121; Book of the Wyrm W20, pg. 120; Ahroun; Philodox"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tar Shadow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121; Ahroun"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shadows of the Impergium",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121; Galliard"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Aura of Poison",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 118; Homid"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ways of the Urban Wolf",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 119; Lupus"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bleed",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 119; Metis"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bestowing the Predator's Shadow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 119; Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bale Aura",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 122; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Rat Head",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse, pg. 273; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Repress Taint",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 122; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Toxic Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse, pg. 273; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Terrify",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse, pg. 273; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Poisoned Gauntlet",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 120; Theurge"
             }
           ],
           "intermediate": [
@@ -1118,9 +2013,37 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Blue Breath",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Rage Across the World V.2, pg. 183"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Burning Scars",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse, pg. 273; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Call Elemental",
               "cost": "6",
               "source": "Black Spiral Dancers"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Cassandra's Blessing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 119; Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Claws of Corrosion",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121"
             },
             {
               "level": null,
@@ -1146,6 +2069,69 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Feast of Essence",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 120; Theurge"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Feast of Man-Flesh",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 118; Homid"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Foaming Fury",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 185; Werewolf the Apocalypse W20, pg. 427; Werewolf The Wild West, pg. 272; Werewolf the Apocalypse, pg. 273; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gift of the Tainted Totem",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 123; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Howl of the Bane",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 123; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Hungry Rust",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 122"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Ichor Blade",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 123; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Landwasher",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Apocalypse, pg. 214"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Nobody's Bastard",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 119; Metis"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Open Wounds",
               "cost": "6",
               "source": "Black Spiral Dancers"
@@ -1167,6 +2153,27 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Silver Reprisal",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 120; Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Stolen Hide",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 122"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Thousand Teeth",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 119; Lupus"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Touch of the Eel",
               "cost": "6",
               "note": "ragabash",
@@ -1184,6 +2191,13 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Avatar of the Wyrm",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse, pg. 274; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Balefire",
               "cost": "9",
               "source": "Black Spiral Dancers"
@@ -1191,9 +2205,74 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Halo of Anthelios",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 123; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Instincts Unbound",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 119; Lupus"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mask Taint",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 123; Werewolf the Apocalypse, pg. 275; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Omen Claws",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 120; Philodox"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Patience of the Wyrm",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 120; Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Strength Without Limit",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 121; Ahroun"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Summon Wyrm Elemental",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 123; Stolen"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "The White Howl",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 122"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Totem Form",
               "cost": "9",
               "source": "Black Spiral Dancers"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Prelude to Apocalypse",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 120; Theurge"
             }
           ]
         }
@@ -1387,6 +2466,76 @@
               "power_name": "Trust Me",
               "cost": "3",
               "source": "Bone Gnawer"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Blissful Ignorance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Desperate Strength",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Bone Gnawers, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Stone-Throwing Devil",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Bone Gnawers, pg. 69"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cardboard Mansion",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 190; Werewolf Players Guide, pg. 38"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Stench and the City",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 113"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trash is Treasure",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Between the Cracks",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cornered Rat Ferocity",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Guise of the Hound",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trash Magnet",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 190; Werewolf Players Guide, pg. 39"
             }
           ],
           "intermediate": [
@@ -1396,6 +2545,20 @@
               "power_name": "Attunement",
               "cost": "6",
               "source": "Bone Gnawer"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Beg",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 39"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Cliche Curse",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 190"
             },
             {
               "level": null,
@@ -1424,6 +2587,13 @@
               "power_name": "Infest",
               "cost": "6",
               "source": "Bone Gnawer"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Reshape Object",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
             }
           ],
           "advanced": [
@@ -1528,6 +2698,48 @@
               "power_name": "Water-Conning",
               "cost": "3",
               "source": "Children of Gaia"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Mother’s Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Pain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spellbinding Oration",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Child of Gaia Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Para Bellum",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 177"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Stinging Blows",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 190"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Unicorn Arsenal",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 177"
             }
           ],
           "intermediate": [
@@ -1614,6 +2826,62 @@
               "power_name": "Words of the Alpha",
               "cost": "6",
               "source": "Children of Gaia"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Beast Life",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Eyes of the Cobra",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Child of Gaia Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Good Faith",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Child of Gaia Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Guilt Trip",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Child of Gaia Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Calm the Savage Beast",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 178"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Chant of Morpheus",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 39"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Pain Chest",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 191"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Parting the Velvet Curtain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 134; Umbra The Velvet Shadow, pg. 134"
             }
           ],
           "advanced": [
@@ -1649,6 +2917,13 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Brew",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 39"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -1694,6 +2969,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Persuasion",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Toxin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Reverie",
               "cost": "3",
               "note": "galliard",
@@ -1712,9 +3001,30 @@
               "power_name": "Spear Dancing",
               "cost": "3",
               "source": "Fianna"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "St. Herve's Folly",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 191"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Two Tounges",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 179"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Airitech's Daughters",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 191"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -1747,6 +3057,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Ley Lines",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 191; Werewolf Players Guide, pg. 40; Werewolf the Apocalypse W20, pg. 179"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Phantasm",
               "cost": "6",
               "source": "Fianna"
@@ -1757,6 +3074,20 @@
               "power_name": "Pin the Eagle's Wing",
               "cost": "6",
               "source": "Fianna"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Reshape Object",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Song of the Dire",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 40"
             },
             {
               "level": null,
@@ -1773,6 +3104,13 @@
               "power_name": "Call the Hunt",
               "cost": "9",
               "source": "Fianna"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Fog on the Moor",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 135; Werewolf the Apocalypse W20, pg. 180"
             },
             {
               "level": null,
@@ -1824,9 +3162,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Fangs of the North",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 180"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Halt the Coward's Flight",
               "cost": "3",
               "source": "Get of Fenris"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Razor Claws",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Pain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
             },
             {
               "level": null,
@@ -1841,6 +3200,13 @@
               "power_name": "Sense Guilt",
               "cost": "3",
               "source": "Get of Fenris"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sigurd's Stride",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 192"
             },
             {
               "level": null,
@@ -1875,9 +3241,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Alberich's Claws",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 192"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Berserker's Song",
               "cost": "6",
               "source": "Get of Fenris"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Body Shift",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 181"
             },
             {
               "level": null,
@@ -1897,6 +3277,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Heart of the Mountain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 181"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Hero's Stand",
               "cost": "6",
               "source": "Get of Fenris"
@@ -1911,9 +3298,23 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Mark of the Enemy",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 9; Werewolf Players Guide, pg. 41"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Might of Thor",
               "cost": "6",
               "source": "Get of Fenris"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Redirect Pain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 133; Werewolf the Apocalypse W20, pg. 181"
             },
             {
               "level": null,
@@ -1958,6 +3359,13 @@
               "power_name": "Strength of the Ancestors",
               "cost": "9",
               "source": "Get of Fenris"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Endurance of Heimdall",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 182"
             }
           ],
           "legend": [
@@ -2027,15 +3435,155 @@
               "power_name": "Skyscraper Vision",
               "cost": "3",
               "source": "Glass Walkers"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trick Shot",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Budget Approval Process",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 77; Corporate Wolves"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Buzzword Language",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 77; Corporate Wolves"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cool Mind",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 78; Cyber Dogs"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Steel Made Flesh",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 78; Cyber Dogs"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Last Ditch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 78; Dies Ultimate"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Network Terminal",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 79; Random Interrupts"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Mind Partition",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 79; Random Interrupts"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tommy's New Trick",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 80; Wise Guys"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Image of the Saints",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 80; Wise Guys"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Plug and Play",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 183"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Weaver's Eye",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 113"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Garafena's Crown",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 193"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hands Full of Thunder",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 184"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Overclock",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 114"
             }
           ],
           "intermediate": [
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Attunement",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Call the City's Wolves",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 114"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Control Complex Machine",
               "cost": "6",
               "source": "Glass Walkers"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Cooling System",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 79; Random Interrupts"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Corner Shot",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 81; Wise Guys"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Data Flow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 193; Werewolf Players Guide, pg. 41"
             },
             {
               "level": null,
@@ -2075,9 +3623,51 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Signal Rider",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 184"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Steel Blowfish",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 78; Dies Ultimate"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Tech Speak",
               "cost": "6",
               "source": "Glass Walkers"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Motorcade",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 80; Wise Guys"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Universal Interface",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 79; Random Interrupts"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Virtual Umbra",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Umbra, pg. 135; Umbra The Velvet Shadow, pg. 135"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Whispers on the Street",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 80; Wise Guys"
             }
           ],
           "advanced": [
@@ -2122,6 +3712,34 @@
               "power_name": "Summon Net-Spider",
               "cost": "9",
               "source": "Glass Walkers"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Takeover",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 77; Corporate Wolves"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Family Debt",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 81; Wise Guys"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Song of the City-Beast",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the City, pg. 114"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Technotheocratic Apocalyptica",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 193"
             }
           ]
         }
@@ -2137,9 +3755,44 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Beast Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Beastmind",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cub's Lesson",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 70; Whelp's Compromise"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cull the Herd",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 41"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Eye of the Hunter",
               "cost": "3",
               "source": "Red Talons"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Feed the Pack",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 78; Kucha Ekundu"
             },
             {
               "level": null,
@@ -2159,6 +3812,27 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Howls in the Night",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 186"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Mark of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 69; Warders of the Land"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Offering of the Slain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 70; Lodge of the Predator Kings"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Predator's Leap",
               "cost": "3",
               "source": "Red Talons"
@@ -2174,6 +3848,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Primal Instinct",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 193; Werewolf Players Guide, pg. 41"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 186"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Purify Meat",
               "cost": "3",
               "source": "Red Talons"
@@ -2185,6 +3873,34 @@
               "cost": "3",
               "note": "winter pack",
               "source": "Red Talons"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Reap the Soul",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 71; Dying Cubs"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of Running Water",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shadows of the Impergium",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 186"
             },
             {
               "level": null,
@@ -2267,6 +3983,62 @@
               "power_name": "Quicksand",
               "cost": "6",
               "source": "Red Talons"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Elemental Favor",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Pain of the Land",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 71; Dying Cubs"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Predator's Many Eyes",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 78; Kucha Ekundu"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Clenched Eyes",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Red Talons, pg. 78; Kucha Ekundu"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Herding the Infant Ape",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 193"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Render Down",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 186"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Form of Akhlut",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 193"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Recycle",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 41"
             }
           ],
           "advanced": [
@@ -2276,6 +4048,13 @@
               "power_name": "Blessing of the First Pack",
               "cost": "9",
               "source": "Red Talons"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Crocodile Pact",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 186; Kucha Ekundu"
             },
             {
               "level": null,
@@ -2301,10 +4080,24 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Scabwalker Curse",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 187"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Shattering Howl",
               "cost": "9",
               "note": "howl",
               "source": "Red Talons"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Shield of Gaia",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 188"
             }
           ],
           "legend": [
@@ -2364,9 +4157,72 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Hidden Secrets",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 72; Children of Crow"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Howls in the Night",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 190"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Luna’s Armor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Perceptive Servant",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 72; Children of Crow"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pure Identity",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 69; Bringer of Light"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Purify Scent",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 69; Bringer of Light"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Rains of Mercy",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 194"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Seizing the Edge",
               "cost": "3",
               "source": "Shadow Lords"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shadow Weaving",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 188"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Song of the Earth Mother",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 70; Children of Bat"
             },
             {
               "level": null,
@@ -2387,9 +4243,30 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Curse of Corruption",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 42"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Dark Aerie",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 72; Children of Crow"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Direct the Storm",
               "cost": "6",
               "source": "Shadow Lords"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Durance",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 190"
             },
             {
               "level": null,
@@ -2401,9 +4278,30 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Open Wounds",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Paralyzing Stare",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Raven's Wings",
               "cost": "6",
               "source": "Shadow Lords"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Seeds of Doubt",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 68"
             },
             {
               "level": null,
@@ -2418,9 +4316,37 @@
               "power_name": "Strength of the Dominator",
               "cost": "6",
               "source": "Shadow Lords"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Summon Stormcrow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 194; Werewolf Players Guide, pg. 42"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Ubiquitous Presence",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 194"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Under the Gun",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 190"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Find the Transgressor",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Shadow Lords, pg. 73; Judges of Doom"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -2456,6 +4382,34 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Blissful Ignorance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dark Peering",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Ghost Towns, pg. 101"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Graceful Strike",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silent Striders, pg. 76; Dispossessed"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Grim Resolved",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silent Striders, pg. 75; Harbingers"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Heaven's Guidance",
               "cost": "3",
               "source": "Silent Striders"
@@ -2466,6 +4420,13 @@
               "power_name": "Messenger's Fortitude",
               "cost": "3",
               "source": "Silent Striders"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyrm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
             },
             {
               "level": null,
@@ -2494,6 +4455,13 @@
               "power_name": "Tread Sebek's Back",
               "cost": "3",
               "source": "Silent Striders"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Visions of Duat",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 191"
             }
           ],
           "intermediate": [
@@ -2507,6 +4475,20 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Attunement",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Black Mark",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 193"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Dam the Heartflood",
               "cost": "6",
               "source": "Silent Striders"
@@ -2514,9 +4496,37 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Ghost Touched",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silent Striders, pg. 75; Seeker"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Great Leap",
               "cost": "6",
               "source": "Silent Striders"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Guiding Hand of Djeheuty",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 194"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Mark of the Death-Wolf",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 192"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Message Glance",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: MET Apocalypse, pg. 99"
             },
             {
               "level": null,
@@ -2576,6 +4586,34 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Austere Mind",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 69; Austere Howl"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Crescent Moon's Awareness",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 74; Moon Lodge Waxing"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Deep Roots",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 71; Wise Heart"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Eagle's Break",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 71; Wyrmfoe"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Empathy",
               "cost": "3",
               "source": "Silver Fangs"
@@ -2590,12 +4628,194 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Full Moon Cleansing",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 76; Moon Lodge Waning"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Gibbous Moon Song",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 76; Moon Lodge Waning"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hand Blade",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 71; Wyrmfoe"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Harrier's View",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 70; Unbreakable Hearth"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ice Dance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 66"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Lambent Flame",
               "cost": "3",
               "source": "Silver Fangs"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Locate Spirit Tutor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 71; Wise Heart"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Luna’s Armor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Merlin's Call",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 69; Blood Red Crest"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "New Moon's Laughter",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 73; Moon Lodge Waxing"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Osprey's Eye",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 68; Austere Howl"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Osprey's Flight",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 68; Austere Howl"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Reason",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 49"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Reason's Grasp",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Wyrm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Truce of Helios",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 72; Sun Lodge"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Unity of the Pack",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 194"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wind of Buzzard's Wings",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 69; Crescent Moon"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Word of Honor",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 43"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Claim Authority",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 195"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Crescent Moon Fata",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 77; Moon Lodge Waning"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Dominance Blow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 195"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gibbous Moon's Understanding",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 74; Moon Lodge Waxing"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Half Moon Mnemonics",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 76; Moon Lodge Waning"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Half Moon's Diplomacy",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 74; Moon Lodge Waxing"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Honor Pact",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 72; Sun Lodge"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Leshii's Boon",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 69; Crescent Moon"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -2613,12 +4833,47 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Sidestep Death",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 141; Werewolf the Apocalypse W20, pg. 194"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Silver Claws",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Talons of Falcon",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Wrath of Gaia",
               "cost": "6",
               "source": "Silver Fangs"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Full Moon's Wrath",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 75; Moon Lodge Waxing"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Ignore Death Blow",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 195"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -2636,9 +4891,30 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "New Moon Ledgemain",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 77; Moon Lodge Waning"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Paws of the Newborn Cub",
               "cost": "9",
               "source": "Silver Fangs"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Renew the Cycle",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 195"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "The Secret of Gaia",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Silver Fangs, pg. 67"
             }
           ]
         }
@@ -2661,6 +4937,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Drunken Spider",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Imbalance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Inner Strength",
               "cost": "3",
               "source": "Stargazers"
@@ -2668,18 +4958,151 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Iron Resolve",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 195"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Manipura",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Muladhara",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Paper Butterfly",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 64"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Temptation",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 119; Werewolf the Apocalypse W20, pg. 195"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Reverie of the Kol-Kin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 71; Demon-Eater"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Seed of Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 68"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense the Demonic",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 71; Demon-Eater"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sound of Suffering",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 68"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Surface Attunement",
               "cost": "3",
               "source": "Stargazers"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "The Teacher's Ease",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 72; The Sacred Thread"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Word-to-Weapon",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 72; The Sacred Thread"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wuxing",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 66"
             }
           ],
           "intermediate": [
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Anahata",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Avoid Fate",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 43"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bird Bones",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 73; Trance Runner"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Burning-Fire Mind",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 69"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Clarity",
               "cost": "6",
               "source": "Stargazers"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Conundrum",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 43"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Cunning Koan",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Imaginal Mantra",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
             },
             {
               "level": null,
@@ -2691,12 +5114,89 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Mouthpiece of the Successor",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 66"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Prenatural Awareness",
               "cost": "6",
               "source": "Stargazers"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Seeking the Void",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 69"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Seven Mile Leap",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 73; Trance Runner"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Summon Chu-Mong",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "The Silken Cloth",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Visuddha",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Walk the Web",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wind's Returning Favor",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 66"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Ancestral Incarnation",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Atma",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Break the Loom",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 120"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -2707,9 +5207,46 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Directing the Soul",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 43"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Eyes of Ignorance",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 72; The Sacred Thread"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Harmonious Unity of the Emerald Mother",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 196"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Liberation of Flesh",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 69"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Wisdom of the Seer",
               "cost": "9",
               "source": "Stargazers"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Thought-Form of the Twelve Ministers",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Stargazers, pg. 70"
             }
           ]
         }
@@ -2722,6 +5259,97 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Another's Moccasins",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 66"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Blending",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Coils of the Serpents",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 66"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fast Track",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 190; Scouts"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fetish Fetch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77; Werewolf the Apocalypse W20, pg. 197"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Implacable Grip",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Indian Giver",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Medicine Dreams",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 195"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Moonstruck Path",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 117"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Natural Camouflage",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 187"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Overlook",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pull Water",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 118"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Reveal the Hidden",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 66"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -2739,6 +5367,13 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Sight of Hidden Places",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 118"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Spirit of the Bird",
               "cost": "3",
               "source": "Uktena"
@@ -2749,9 +5384,51 @@
               "power_name": "Spirit of the Fish",
               "cost": "3",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit of the Lizard",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 197"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Strut",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 64"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Uktena's Freezing Stare",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Umbral Compass",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 190; Skywalkers"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Ancestral Recall",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 188; Earth Guides"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -2762,9 +5439,72 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Bare the Heart",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 188; Earth Guides"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Call Elemental",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Call Flame Spirit",
               "cost": "6",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Call Forth the Wyld",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Uktena Packet; Children of the Wyld"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Chains of Mist",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 198"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Curse of Corruption",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 189; Bane Tenders"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Death Trance",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Durance",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 199"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Eyes of Smoking Mirrors",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Uktena Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Guardian's Fortitude",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 69"
             },
             {
               "level": null,
@@ -2783,12 +5523,75 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Null Zone Travel",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Uktena Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Rending the Craft",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 198"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Secrets",
               "cost": "6",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sideways Attack",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 44"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sing Down the Rain",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 68"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Spirit's Horse",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 68"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Strength of the Guardian",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Litany of the Tribes Vol. 4, pg. 189; Bane Tenders"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Uktena's Passage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 118"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Sight",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Caerns Places of Power, pg. 13; Rage Across the World Volume 1, pg. 14; Werewolf Players Guide, pg. 44"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Fabric of the Mind",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -2802,6 +5605,22 @@
               "power_name": "Pointing the Bone",
               "cost": "9",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Uktena's Glare",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 70"
+            }
+          ],
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Becoming Uktena",
+              "cost": "12",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Uktena, pg. 70"
             }
           ]
         }
@@ -2814,6 +5633,20 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Beat of the Heart-Drum",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 199"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Call Forth the Wyld",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Wendigo Packet"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -2831,6 +5664,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Claw-to-Thumb",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 73; Sacred Hoop"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Claws of Frozen Death",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 118; Werewolf the Apocalypse W20, pg. 200"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Cutting Wind",
               "cost": "3",
               "source": "Wendigo"
@@ -2838,12 +5685,124 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Devouring Rime",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 60"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dread Stick",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 196"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ghost Pack",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 196; Werewolf Players Guide, pg. 44"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ice Echo",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 59"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Lift-Your-Leg",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 59"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Nose-to-Tail",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 58"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Pain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Salmon Swim",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 59"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the Man-Eater",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 59"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Snow Sight",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 118"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Speak with the Wind Spirits",
               "cost": "3",
               "source": "Wendigo"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Speak with Wind Spirits",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tourniquet",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 60"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trash Attraction",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Wendigo Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Virgin Snow",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 72; Ghost Dance"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bark of Willow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 62"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Blood of the North",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 201"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -2861,12 +5820,96 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Call the Ice",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 118"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Chill of Early Frost",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Curse of Harano",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 196"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Firewater's Quench",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 73; Sacred Hoop"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Icicle-Hide",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 60"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Last Stand",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 63"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shelter of Needles",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 62"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Sky Running",
               "cost": "6",
               "source": "Wendigo"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Strength of Pine",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 61"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wasitiplaju's Bow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 63"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Whiteout",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 61"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wisdom of the Ancient Ways",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wild Revised"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Balance of Wyrmwood",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Wendigo, pg. 63"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -2945,6 +5988,34 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Bunyip's Song",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 83"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bunyip's Spell",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 394"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Burrow-Bed",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 83"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Crocodile's Cunning",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 83; Werewolf the Apocalypse W20, pg. 394"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Dreamwalk",
               "cost": "3",
               "source": "Bunyip"
@@ -2965,6 +6036,20 @@
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Dance of the Lightning Snakes",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 84; Werewolf the Apocalypse W20, pg. 395"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gnowee's Torch",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 84"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -2994,6 +6079,13 @@
               "power_name": "Billabong Bridge",
               "cost": "9",
               "source": "Bunyip"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Black Swans",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 84"
             },
             {
               "level": null,
@@ -3178,6 +6270,13 @@
               "power_name": "Judgment of Hades",
               "cost": "9",
               "source": "Tetrasomians"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Perfect Balance of the Soul",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Tribebook: Glass Walkers, pg. 87"
             }
           ]
         }
@@ -3226,6 +6325,416 @@
               "power_name": "Weaponmaster",
               "cost": "6",
               "source": "Warders of Man"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Croatan",
+        "category_values": {
+          "tribe": "Croatan"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cookfire",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 114"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Safe Cafe",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 85"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Safe Cave",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 115"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shell Game",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 115"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Turtle Body",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 114; Past Lives, pg. 85; Werewolf the Apocalypse W20, pg. 395"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Turtle Shell",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 115; Litany of the Tribes Vol. 4, pg. 261; Past Lives, pg. 85; Werewolf the Apocalypse W20, pg. 395"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyld Resurgence",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 395"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyld Sight",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 114; Litany of the Tribes Vol. 4, pg. 261; Past Lives, pg. 85"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Call Earth Spirit",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 116; Litany of the Tribes Vol. 4, pg. 261; Past Lives, pg. 85; Werewolf the Apocalypse W20, pg. 395"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gift of Plenty",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 116; Past Lives, pg. 86"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shell",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 395"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Stronger on Stone",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 86; Werewolf the Apocalypse W20, pg. 396"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Underearth",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 116; Past Lives, pg. 86"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Katanoka-Sonnak's Spear",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 116; Past Lives, pg. 86; Werewolf the Apocalypse W20, pg. 396"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Resolute Vow",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 116; Litany of the Tribes Vol. 4, pg. 261"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Umbral Burrowing",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Croatan Song, pg. 117; Past Lives, pg. 86"
+            }
+          ]
+        }
+      },
+      {
+        "name": "White Howlers",
+        "category_values": {
+          "tribe": "White Howlers"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Haunting Howl",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 87; Werewolf the Apocalypse W20, pg. 396"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Howls in the Night",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 397"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Lion's Bite",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 87; White Howlers Tribebook W20, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pain-Strength",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 87; Werewolf the Apocalypse W20, pg. 397"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shining Sigils",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: White Howlers Tribebook W20, pg. 65"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spectral Authority",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: White Howlers Tribebook W20, pg. 66"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Blooding Fury",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 88; White Howlers Tribebook W20, pg. 66"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Collapse the Barrow",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: White Howlers Tribebook W20, pg. 66"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Ley Lines",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf the Apocalypse W20, pg. 397"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Maddening Howl",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 88; Werewolf the Apocalypse W20, pg. 397"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sense of the Deep",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 88; Werewolf the Apocalypse W20, pg. 397"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Visions of Slaughter",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 89; White Howlers Tribebook W20, pg. 66"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Fog on the Moor",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: White Howlers Tribebook W20, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Howl of Hearing",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: White Howlers Tribebook W20, pg. 67"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mad Strength",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 89; Werewolf the Apocalypse W20, pg. 397"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "White Fire",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Past Lives, pg. 89; White Howlers Tribebook W20, pg. 67"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Blade Slave",
+        "category_values": {
+          "tribe": "Blade Slave"
+        },
+        "levels": [],
+        "elder": {
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Blessed Frenzy",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 189"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Followers of Turu the Kookaburra",
+        "category_values": {
+          "tribe": "Followers of Turu the Kookaburra"
+        },
+        "levels": [],
+        "elder": {
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Laughter",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Rage Across the World V.2, pg. 270"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Kailindo",
+        "category_values": {
+          "tribe": "Kailindo"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Harrying Wind",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 202"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gathering Storm",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf Players Guide, pg. 202"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Kinfolk",
+        "category_values": {
+          "tribe": "Kinfolk"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dona Nobis Pacem",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Kinfolk Unsung Heroes, pg. 55; Werewolf the Apocalypse W20, pg. 383"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Eve's Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Kinfolk Unsung Heroes, pg. 55; Werewolf the Apocalypse W20, pg. 383"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Ronin",
+        "category_values": {
+          "tribe": "Ronin"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Buffalo Run",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Outcasts, pg. 62"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hide the Wolf",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Outcasts, pg. 62"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Vengence of the Scorned",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Outcasts, pg. 62"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Elude the Posse",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Outcasts, pg. 62"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Skin Dancer",
+        "category_values": {
+          "tribe": "Skin Dancer"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "See Past the Skin",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 211; Werewolf the Apocalypse W20, pg. 199; Outcasts, pg. 62"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mask Taint",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Players Guide to Garou, pg. 211; Werewolf the Apocalypse W20, pg. 199; Outcasts, pg. 62"
             }
           ]
         }

@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';
 import api from '../../api/client';
+import { includesNote } from '../../lib/blockIncludes';
 import AiAssistButton from '../shared/AiAssistButton';
 import HelpButton from '../shared/HelpButton';
 import type {
@@ -188,7 +189,11 @@ export function AdminApprovalRules() {
 			api.approvalRules( gameSlug ).list(),
 			api.approvalRules( gameSlug ).options(),
 			everyPage( ( page ) =>
-				api.schemaBlocks.listPaginated( { page, per_page: 100 } )
+				api.schemaBlocks.listPaginated( {
+					own: true,
+					page,
+					per_page: 100,
+				} )
 			),
 			api.approvalRules( gameSlug ).defaultPolicy(),
 			api.creatureStacks.list( { game_slug: gameSlug } ),
@@ -237,14 +242,15 @@ export function AdminApprovalRules() {
 			.finally( () => setLoading( false ) );
 	}, [ gameSlug ] );
 
-	// Fetches the picked block's own resolved definition, so target_name/level offer real catalog values.
+	// Fetches the picked block's own resolved definition, its own entries alone, so target_name/level offer real
+	// catalog values the rule can be set on.
 	useEffect( () => {
 		if ( ! form.block_slug || ! gameSlug ) {
 			setActiveBlock( null );
 			return;
 		}
 		api.schemaBlocks
-			.get( form.block_slug, gameSlug )
+			.get( form.block_slug, gameSlug, true )
 			.then( setActiveBlock )
 			.catch( () => setActiveBlock( null ) );
 	}, [ form.block_slug, gameSlug ] );
@@ -807,6 +813,13 @@ export function AdminApprovalRules() {
 						} }
 					/>
 				</label>
+
+				{ activeBlock &&
+					includesNote( activeBlock.definition, blocks ) && (
+						<p className="be-admin__note">
+							{ includesNote( activeBlock.definition, blocks ) }
+						</p>
+					) }
 
 				{ activeBlock && (
 					<label>

@@ -167,6 +167,7 @@ class ShippedCatalogMarkersTest extends TestCase {
 				'changeling-abilities'  => 'ability',
 				'demon-abilities'       => 'ability',
 				'fera-abilities'        => 'ability',
+				'general-abilities'     => 'ability',
 				'hunter-abilities'      => 'ability',
 				'kueijin-abilities'     => 'ability',
 				'mage-abilities'        => 'ability',

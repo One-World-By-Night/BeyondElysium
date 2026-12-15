@@ -56,7 +56,9 @@ class CompendiumThreadTest extends WP_UnitTestCase {
 				'name' => 'Auspex', 'source' => 'OWbN Ventrue Packet',
 				'levels' => [
 					[ 'level' => 1, 'tier' => 'basic', 'power_name' => 'Cmp Heightened Senses', 'cost' => '3' ],
-					[ 'level' => 2, 'tier' => 'basic', 'power_name' => 'Aura Perception', 'cost' => '3', 'description' => [ 'description' => 'Reads auras.' ] ],
+					[ 'level' => 2, 'tier' => 'basic', 'power_name' => 'Aura Perception', 'cost' => '3', 'description' => [ 'description' => 'Reads auras.' ],
+						'alternates' => [ [ 'power_name' => 'Cmp Spirit Sight', 'description' => [ 'description' => 'Sees spirits.[ST]Alternate secret.[/ST]' ] ] ],
+					],
 				],
 				'elder' => [ 'elder' => [ [ 'level' => null, 'tier' => 'elder', 'power_name' => 'Spirit Touch', 'cost' => '12' ] ] ],
 			] ] ],
@@ -197,14 +199,29 @@ class CompendiumThreadTest extends WP_UnitTestCase {
 		$this->assertSame( 'elder', $family['levels'][2]['tier'] );
 	}
 
+	public function test_a_rung_lists_its_alternates_under_its_level(): void {
+		$family = $this->get( $this->player, '/cmp-stack/cmp-power' )->get_data()['entries'][0];
+
+		$this->assertSame( [], $family['levels'][0]['alternates'] );
+		$this->assertCount( 1, $family['levels'][1]['alternates'] );
+		$alternate = $family['levels'][1]['alternates'][0];
+		$this->assertSame( 'Cmp Spirit Sight', $alternate['power_name'] );
+		$this->assertNull( $alternate['power_name_pt'] );
+		$this->assertSame( 'Sees spirits.', $alternate['description'] );
+		$this->assertSame( [], $family['levels'][2]['alternates'] );
+		$this->assertCount( 3, $family['levels'] );
+	}
+
 	public function test_no_player_response_carries_storyteller_text(): void {
 		foreach ( [ '/cmp-stack/cmp-merits', '/cmp-stack', '' ] as $route ) {
 			$json = $this->json( $this->get( $this->player, $route ) );
 			$this->assertStringNotContainsString( '[ST]', $json, $route );
 			$this->assertStringNotContainsString( 'Storyteller secret', $json, $route );
+			$this->assertStringNotContainsString( 'Alternate secret', $json, $route );
 		}
 		$this->assertSame( 404, $this->get( $this->player, '/cmp-stack/cmp-hidden-block' )->get_status() );
 		$this->assertStringContainsString( 'Storyteller secret', $this->json( $this->get( $this->hst, '/cmp-stack/cmp-merits' ) ) );
+		$this->assertStringContainsString( 'Alternate secret', $this->json( $this->get( $this->hst, '/cmp-stack/cmp-power' ) ) );
 	}
 
 	public function test_a_section_the_type_does_not_have_is_not_found(): void {
@@ -225,6 +242,14 @@ class CompendiumThreadTest extends WP_UnitTestCase {
 		$level = current( array_filter( $found, static fn( $row ) => $row['name'] === 'Aura Perception' ) );
 		$this->assertSame( 'Auspex', $level['family'] );
 		$this->assertSame( 'cmp-power', $level['block_slug'] );
+	}
+
+	public function test_search_finds_an_alternate_by_name_under_its_family(): void {
+		$found = $this->get( $this->player, '/search', [ 'stack' => 'cmp-stack', 'q' => 'spirit sight' ] )->get_data();
+
+		$this->assertSame( [ 'Cmp Spirit Sight' ], array_column( $found, 'name' ) );
+		$this->assertSame( 'Auspex', $found[0]['family'] );
+		$this->assertSame( 'cmp-power', $found[0]['block_slug'] );
 	}
 
 	public function test_search_matches_a_portuguese_name(): void {

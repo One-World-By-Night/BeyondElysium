@@ -9,7 +9,8 @@ const BOOK_WORDS =
 
 const BUILD_PART = /GVM|\.csv|samples\/|\.pdf|resolved\.json/i;
 
-const CSV_BOOK = /^met-mechanics\.csv\s*:\s*(.+)$/i;
+const CSV_BOOK =
+	/^met-mechanics\.(?:csv\s*:|xlsx\s*,\s*[a-z -]+? row\s*:)\s*(.+)$/i;
 
 /**
  * The book a source names, or null when it names none.

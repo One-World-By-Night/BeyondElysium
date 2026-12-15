@@ -105,7 +105,7 @@ class Catalog_Translator {
 	private static function decorate_tiered_power( object $definition, array $map ): void {
 		foreach ( $definition->powers ?? [] as $power ) {
 			self::set_pt( $power, 'name', 'name_pt', $map );
-			foreach ( Power_Levels::all( $power ) as $level ) {
+			foreach ( Power_Levels::named( $power ) as $level ) {
 				self::set_pt( $level, 'power_name', 'power_name_pt', $map );
 			}
 		}
@@ -292,6 +292,47 @@ class Catalog_Translator {
 	}
 
 	/**
+	 * Adds the shipped Portuguese draft to each catalog name that has no Portuguese translation yet. A name that has one
+	 * keeps it, and a shipped name no block uses adds nothing.
+	 *
+	 * @param string $path The shipped names file.
+	 * @return int How many translations it added.
+	 */
+	public static function fill_shipped_names( string $path = self::PT_BR_NAMES_PATH ): int {
+		$have  = Translation::map_for_locale( 'pt_BR' );
+		$added = 0;
+
+		foreach ( self::shipped_pt_pairs( $path ) as [ $name, $name_pt ] ) {
+			$key = Name_Key::for( $name );
+			if ( '' === $key || isset( $have[ $key ] ) ) {
+				continue;
+			}
+
+			$string = Translation_String::find_by_source_key( $key );
+			if ( ! $string ) {
+				continue;
+			}
+
+			$id = Translation::create( [
+				'string_id'   => (int) $string->id,
+				'locale'      => 'pt_BR',
+				'translation' => $name_pt,
+				'status'      => 'draft',
+			] );
+			if ( $id ) {
+				$have[ $key ] = $name_pt;
+				++$added;
+			}
+		}
+
+		if ( $added > 0 ) {
+			self::bust_cache();
+		}
+
+		return $added;
+	}
+
+	/**
 	 * Every `(name, name_pt)` / `(power_name, power_name_pt)` pair already baked into the seeded catalog.
 	 *
 	 * @return array<int,array{0:string,1:string}> [source_text, existing_pt].
@@ -321,7 +362,7 @@ class Catalog_Translator {
 					if ( ! empty( $power->name ) && ! empty( $power->name_pt ) ) {
 						$pairs[] = [ $power->name, $power->name_pt ];
 					}
-					foreach ( Power_Levels::all( $power ) as $level ) {
+					foreach ( Power_Levels::named( $power ) as $level ) {
 						if ( ! empty( $level->power_name ) && ! empty( $level->power_name_pt ) ) {
 							$pairs[] = [ $level->power_name, $level->power_name_pt ];
 						}
@@ -357,7 +398,7 @@ class Catalog_Translator {
 					if ( ! empty( $power->name ) ) {
 						$terms[] = [ $power->name, 'family' ];
 					}
-					foreach ( Power_Levels::all( $power ) as $level ) {
+					foreach ( Power_Levels::named( $power ) as $level ) {
 						if ( ! empty( $level->power_name ) ) {
 							$terms[] = [ $level->power_name, 'level' ];
 						}

@@ -4,6 +4,7 @@
 import { __, sprintf } from '@wordpress/i18n';
 import type { CatalogDescription } from '../types';
 import type {
+	CatalogCreatureType,
 	CatalogEntryFlag,
 	CatalogFamilyEntry,
 	CatalogInTypeMap,
@@ -79,6 +80,41 @@ export function priceLine( section: CatalogSection ): string {
 			__( 'Out-of-clan %s.', 'beyond-elysium' ),
 			modifiers[ 0 ]
 		)
+	);
+}
+
+/**
+ * The line under a section shared through the General group: for a General section, that every creature type
+ * including it sees a change; for a creature type's section, which General sections it also offers. Null for a
+ * section that shares nothing.
+ */
+export function generalNote(
+	section: CatalogSection,
+	group: CatalogCreatureType | undefined,
+	groups: CatalogCreatureType[]
+): string | null {
+	if ( group?.general ) {
+		return __(
+			"Every creature type whose list includes this one offers these entries. A change here reaches all of them; a creature type's own entry of the same name wins for that type.",
+			'beyond-elysium'
+		);
+	}
+	const general = groups.find( ( each ) => each.general );
+	const names = ( section.includes ?? [] ).map(
+		( slug ) =>
+			general?.sections.find( ( each ) => each.block_slug === slug )
+				?.label ?? slug
+	);
+	if ( names.length === 0 ) {
+		return null;
+	}
+	return sprintf(
+		/* translators: %s: the name of a General section, or names joined by commas */
+		__(
+			'Also offers every entry of %s, which you change under General.',
+			'beyond-elysium'
+		),
+		names.join( ', ' )
 	);
 }
 

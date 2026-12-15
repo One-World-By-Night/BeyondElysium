@@ -33,9 +33,9 @@ Toda rota abaixo é protegida por exatamente uma capacidade do WordPress (ou, on
 
 | Método | Caminho | Capacidade | Notas |
 |---|---|---|---|
-| GET | `/schema-blocks` | `be_view_characters` | Lista os blocos |
+| GET | `/schema-blocks` | `be_view_characters` | Lista os blocos; `?own=true` dá os itens próprios de cada bloco, sem os itens dos blocos que ele inclui |
 | POST | `/schema-blocks` | `be_manage_games` | Recusado com `403 book_read_only`: o livro é somente leitura; uma crônica cria os próprios blocos na rota dela abaixo |
-| GET | `/schema-blocks/{slug}` | `be_view_characters` | Obtém um bloco; `?game_slug=` substitui pela bifurcação própria da crônica se ela tem uma |
+| GET | `/schema-blocks/{slug}` | `be_view_characters` | Obtém um bloco; `?game_slug=` substitui pela bifurcação própria da crônica se ela tem uma; `?own=true` dá os itens próprios do bloco, sem os itens dos blocos que ele inclui (cada item fundido traz `included_from`) |
 | PUT | `/schema-blocks/{slug}` | `be_manage_games` | Recusado com `403 book_read_only`; um pedido que nomeia `?game_slug=` é `400 use_chronicle_route` |
 | DELETE | `/schema-blocks/{slug}` | `be_manage_games` | Recusado com `403 book_read_only` |
 | POST | `/{game_slug}/schema-blocks` | `be_manage_schemas` | Cria um bloco próprio desta crônica, sem livro por baixo. O slug dele precisa ser um que nenhum bloco usa |
@@ -367,7 +367,7 @@ Uma lista de itens vinda do livro, sem crônica, um arquivo JSON por livro de re
 
 | Método | Caminho | Capacidade | Notas |
 |---|---|---|---|
-| GET | `/items/catalog` | `be_view_characters` | Não restrito a um jogo - qualquer conta autenticada o lê. `{ items, books }`: `items` filtrados por `search` (trecho do nome, sem diferenciar caixa), `book` (o slug do próprio livro, exato) e `item_type` (correspondência exata sem diferenciar caixa contra `properties.item_type`); cada um traz `key`, `name`, `object_type`, `description`, `properties`, `source { book, code, page }`, `book`, `book_slug` e `book_ref` (`{book_slug}:{key}`, o que `properties.book_ref` recebe depois de copiado para uma crônica). `books` lista todo livro com pelo menos um item, cada um `{slug, name}` |
+| GET | `/items/catalog` | `be_view_characters` | Não restrito a um jogo - qualquer conta autenticada o lê. `{ items, books, total, page, per_page, item_types, kinds, creature_types }`: `items` filtrados por `search` (trecho do nome ou do nome em português, sem diferenciar caixa), `book` (o slug do próprio livro, exato), `item_type` (correspondência exata sem diferenciar caixa contra `properties.item_type`), `item_kind` (Weapon, Armor, Equipment, Wonder, Relic, Talen, Treasure, Fetish ou Spirit Charm) e `creature_type` (um tipo de criatura de que o item precisa, ou `none` para os itens que não precisam de nenhum), na ordem da lista - tipo, depois os itens que não precisam de tipo de criatura, depois o nome - uma página por vez (`page`, `per_page`, padrão 20, no máximo 100; cabeçalhos `X-WP-Total` e `X-WP-TotalPages`); cada um traz `key`, `name`, `name_pt` quando há, `object_type`, `description`, `properties`, `source { book, code?, page? }`, `book`, `book_slug` e `book_ref` (`{book_slug}:{key}`, o que `properties.book_ref` recebe depois de copiado para uma crônica). `books` lista todo livro com pelo menos um item, cada um `{slug, name}`; `item_types`, `kinds` e `creature_types` listam o que o catálogo inteiro tem, para os filtros |
 
 ## Anexos
 

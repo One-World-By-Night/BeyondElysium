@@ -302,3 +302,61 @@ describe( 'onScreenOptions', () => {
 		expect( onScreenOptions( [], 0, 20, 10 ) ).toEqual( [] );
 	} );
 } );
+
+describe( 'search aliases', () => {
+	// A Portuguese label listed with the English name it stands for.
+	const options = [ 'Efeito Programado', 'Escudo da Alma', 'Look Away' ];
+	const aliases = {
+		'Efeito Programado': 'Programmed Effect',
+		'Escudo da Alma': 'Shield of Soul',
+	};
+
+	it( 'finds an option by its alias as well as by its label', () => {
+		expect( filterOptions( options, 'programmed', aliases ) ).toEqual( [
+			'Efeito Programado',
+		] );
+		expect( filterOptions( options, 'efeito', aliases ) ).toEqual( [
+			'Efeito Programado',
+		] );
+		expect( filterOptions( options, 'look', aliases ) ).toEqual( [
+			'Look Away',
+		] );
+	} );
+
+	it( 'filters exactly as before when there are no aliases', () => {
+		expect( filterOptions( options, 'programmed' ) ).toEqual( [] );
+		expect( filterOptions( options, 'programmed', {} ) ).toEqual( [] );
+	} );
+
+	it( 'keeps a group row when only an alias matches', () => {
+		const groups: OptionGroup[] = [
+			{ label: 'Group', options: [ 'Efeito Programado', 'Look Away' ] },
+		];
+		expect( buildOptionRows( groups, 'programmed', aliases ) ).toEqual( [
+			{ kind: 'heading', label: 'Group' },
+			{ kind: 'option', value: 'Efeito Programado' },
+		] );
+	} );
+
+	it( 'does not offer a typed alias as a custom entry', () => {
+		expect(
+			canUseCustomEntry( 'Programmed Effect', options, true, aliases )
+		).toBe( false );
+		expect(
+			canUseCustomEntry( 'programmed effect', options, true, aliases )
+		).toBe( false );
+		expect(
+			canUseCustomEntry( 'Something Else', options, true, aliases )
+		).toBe( true );
+	} );
+
+	it( 'commits nothing for an empty query even though some options carry no alias', () => {
+		expect( resolveBlurCommit( '   ', options, true, aliases ) ).toBeNull();
+	} );
+
+	it( 'commits an exactly typed alias as the option it stands for, never as custom', () => {
+		expect(
+			resolveBlurCommit( 'programmed effect', options, true, aliases )
+		).toEqual( { value: 'Efeito Programado', isCustom: false } );
+	} );
+} );

@@ -21,6 +21,7 @@ Minha Crônica → visualização Editar, dentro de qualquer seção montada com
     - **Contador** (o padrão) - botões **−** e **+** ao redor do nível atual.
     - **Lista de verificação** - uma caixa por degrau da escada desta seção, cada uma rotulada com o poder nomeado de verdade daquele degrau (por exemplo, "Presteza", "Rapidez" e assim por diante, em Celerity). Marcar uma caixa sobe o nível até aquele degrau; desmarcar uma o baixa para logo abaixo dele.
     A escada tem o mesmo tamanho para todo poder de uma seção - cinco degraus para Disciplinas, Arcanoi, Artes, Esferas e Reinos por igual - então o contador para no mesmo lugar em qualquer poder em que você esteja.
+  - **Escolhas por nível** - quando o livro dá a um nível mais de um poder, uma lista sob a linha, para cada nível desses que você tem, diz qual deles você tem ali, por exemplo **Nível 1** em Protean: Eyes of the Beast, Dolphin's Unsight, Phocidaean Webbing ou Interred in the Earth. Ela abre no poder do próprio nível. Escolher outro não custa nada.
   - **Tradição** - um campo de texto livre com sugestões, para a tradição ou fonte do próprio poder. Um poder de Magia de Sangue adicionado antes de esta seção pedir uma logo de início mostra o texto "Escolher paradigma" até você definir uma - nunca obrigatório, já que a revisão de um Narrador é o que de fato confere.
   - **Remover** / **Desfazer** - marca o poder para remoção, ou o traz de volta.
   - Uma escolha de Ancião ou superior mostra a família e o nome do poder juntos (por exemplo, "Celerity: Precision") sem contador nem lista de verificação - só Remover/Desfazer, já que é uma única escolha nomeada, não um nível com classificação. Onde o nome de um poder importado é tudo o que o catálogo tem, ele aparece uma vez em vez de duas.
@@ -40,6 +41,12 @@ Numa tela estreita, Tradição e Remover/Desfazer passam para trás de um botão
 
 1. Ache a linha do poder.
 2. Use o contador **−** / **+** dele, ou troque para **Listar cada nível** e marque ou desmarque um degrau.
+
+### Escolher qual poder você tem em um nível
+
+1. Ache a linha do poder. Um nível que oferece mais de um poder tem a sua própria lista sob a linha, chamada **Nível 1**, **Nível 2** e assim por diante.
+2. Escolha o poder que você tem naquele nível. Escolher de novo o poder do próprio nível o devolve ao que era.
+3. A alteração vai para o carrinho sem custo, como qualquer outra.
 
 ### Adicionar uma escolha de Ancião ou superior
 
@@ -67,12 +74,16 @@ Numa tela estreita, Tradição e Remover/Desfazer passam para trás de um botão
 - **Um Narrador é avisado quando uma ficha tem um caminho duas vezes.** Um caminho mantido com duas grafias de uma tradição mostra um aviso no topo da ficha e do editor; o editor pode remover a linha extra.
 - **Um paradigma é exigido para adicionar um poder novo de Magia de Sangue, mas nunca para mantê-lo.** Um poder adicionado antes de esta seção pedir um paradigma logo de início só mostra "Escolher paradigma" na sua linha - um empurrão, não uma trava. Um Narrador revisando a mudança é a conferência de verdade, de um jeito ou de outro.
 - **Qualquer paradigma que esta seção oferece vale para qualquer poder nela.** Os professores listados no catálogo para um caminho só vêm primeiro por conveniência - escolher outro paradigma real da lista é permitido e corretamente revisado.
+- **Um nível tem um poder de cada vez.** Escolher outro poder em um nível troca o que você tinha ali; você nunca tem dois no mesmo nível, e o nível custa o que sempre custou. Um personagem que já tem o nível mantém o poder que tem hoje até escolher outro.
+- **A escolha acompanha o nível.** Se o nível cai abaixo daquele em que você escolheu, a escolha cai junto.
+- **Onde a sua crônica pede que um Narrador aprove uma troca, mudar uma escolha também espera aprovação.** Veja [Regras de Aprovação](approval-rules.md).
 - **Remover marca, não apaga** - nada sai da ficha até você enviar as alterações pela visualização Editar.
 - **Toda exibição de nível combina exatamente com a ficha e com um PDF assinado.**
 
 ## Solução de problemas
 
 - **Não vejo Adicionar poder… nem um contador.** Você está olhando um personagem que não pode editar - veja o [Editor de Personagem](character-editor.md).
+- **Não vejo uma lista de Nível sob um poder.** Você não tem nenhum nível desse poder em que o livro ofereça uma escolha, ou o nível em que você o tem só oferece o seu próprio poder.
 - **Não vejo Adicionar um poder de Ancião ou superior….** Você ainda não tem nenhum nível numa família que tenha escolhas além da escada numerada.
 - **Um nome que digitei diz que não está no catálogo.** Confira a grafia. Se é mesmo novo, esta seção pode não aceitar entradas personalizadas - pergunte a um Narrador.
 - **O contador não sobe mais.** Você está no topo da escada desta seção - uma escolha de Ancião ou superior, se a família tem alguma, é um controle separado abaixo da lista.

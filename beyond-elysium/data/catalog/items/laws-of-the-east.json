@@ -24,6 +24,7 @@
       "name": "Shuriken",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 1,
         "negatives": [ { "name": "Tiny" } ],
@@ -31,14 +32,16 @@
         "damage_amount": 1,
         "powers": "Spray"
       },
-      "description": "A character must possess either Melee or Martial Arts to throw shuriken; Athletics alone is not enough, though Athletics may be used to throw them if the other requirements are met. Spray: a character with at least one level in both Melee or Martial Arts and Athletics may throw up to half their permanent Melee/Martial Arts level (round up) in one attack.",
+      "description": "<p>A character must possess either Melee or Martial Arts to throw shuriken; Athletics alone is not enough, though Athletics may be used to throw them if the other requirements are met. Spray: a character with at least one level in both Melee or Martial Arts and Athletics may throw up to half their permanent Melee/Martial Arts level (round up) in one attack.</p><p>These small thrown weapons — the “throwing stars” of ninja legend — come in an endless variety of shapes, and they are easy to conceal. This category also covers any thrown weapon that does not normally double as a regular melee weapon, such as some throwing knives and even hair needles. A character must possess either Melee or Martial Arts to throw shuriken. Mere Athletics is not enough, though Athletics may be used to throw them if the other requirements are met.</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 186 }
     },
     {
       "key": "broken-bottle",
       "name": "Broken Bottle",
+      "name_pt": "Garrafa Quebrada",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 1,
         "negatives": [ { "name": "Fragile" } ],
@@ -46,13 +49,16 @@
         "damage_amount": 1,
         "availability": [ { "name": "Corner bar, maybe the floor" } ]
       },
+      "description": "<p>One of many improvised weapons; use this as a guideline for grabbing random handheld artifacts and using them in a fight.</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 186 }
     },
     {
       "key": "sash",
       "name": "Sash",
+      "name_pt": "Faixa",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Delicate" } ],
@@ -60,7 +66,7 @@
         "damage_amount": 1,
         "availability": [ { "name": "Almost any clothing store, though most Kuei-jin prefer sashes of fairly high quality, if only for aesthetic purposes" } ]
       },
-      "description": "A weapon unique to the East. Melee alone is not enough - appropriate Martial Arts training lets skilled practitioners entangle and blind their foes, and true masters can even whip the sash with sufficient force and precision to slash their foes as if it were metal.",
+      "description": "<p>A weapon unique to the East. Melee alone is not enough - appropriate Martial Arts training lets skilled practitioners entangle and blind their foes, and true masters can even whip the sash with sufficient force and precision to slash their foes as if it were metal.</p><p>A weapon unique to the East, a sash may be used as a weapon by any character with appropriate Martial Arts training. Melee alone is not enough. Skilled practitioners can entangle and blind their foes, and true masters can even whip the sash with sufficient force and precision to slash their foes as if it were metal!</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 186 }
     },
     {
@@ -68,6 +74,7 @@
       "name": "Nunchaku",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Short" } ],
@@ -76,7 +83,7 @@
         "availability": [ { "name": "Any" } ],
         "powers": "Speed"
       },
-      "description": "Covers the manriki-gusari, sa tjat joen, kawanga and similar bladed or unbladed East Asian flail weapons, considered to have the same basic characteristics for game purposes.",
+      "description": "<p>Covers the manriki-gusari, sa tjat joen, kawanga and similar bladed or unbladed East Asian flail weapons, considered to have the same basic characteristics for game purposes.</p><p>Popularized by Bruce Lee in the West, there are actually thousands of variations on this concept in the East. The manriki-gusari, sa tjat joen and the kawanga are but a few of the more well-known examples. They deliver their damage primarily through crushing force delivered by lightning-fast strikes. Some are bladed, while others are nothing more than a humble length of wood and chain. However, they are considered to have the same basic characteristics for game purposes.</p><p>Negative Traits: Clumsy, Heavy or Slow, the nunchaku-wielder gains the option to pre-empt the opponent’s attacks and strike first in any turn, as long as he has the Melee Ability.</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 187 }
     },
     {
@@ -84,6 +91,7 @@
       "name": "Staff",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Clumsy" } ],
@@ -99,6 +107,7 @@
       "name": "Spear",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Clumsy" } ],
@@ -111,8 +120,10 @@
     {
       "key": "shortsword",
       "name": "Shortsword",
+      "name_pt": "Espada Curta",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Short" } ],
@@ -121,14 +132,16 @@
         "availability": [ { "name": "Typically must be special-ordered, although cheap versions are available in many military-supply stores (these are of dubious quality at best)" } ],
         "powers": "Speed"
       },
-      "description": "Any bladed weapon between the size of a dagger and a katana; most notably the wakizashi, typically worn paired with a katana.",
+      "description": "<p>Any bladed weapon between the size of a dagger and a katana; most notably the wakizashi, typically worn paired with a katana.</p><p>Any bladed weapon that falls between the size of a dagger and a katana is covered in this category. The most notable weapon in this group is the wakizashi, a short blade typically worn paired with a katana.</p><p>Negative Traits: Clumsy, Heavy or Slow, the wielder gains the option to pre-empt the opponent’s attacks and strike first in any turn, as long as he has the Melee or Martial Arts (weapon style) Ability.</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 188 }
     },
     {
       "key": "longsword",
       "name": "Longsword",
+      "name_pt": "Espada Longa",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Heavy" } ],
@@ -136,7 +149,7 @@
         "damage_amount": 2,
         "availability": [ { "name": "Typically must be special-ordered, although cheap versions are available in many military-supply stores (these are of dubious quality at best)" } ]
       },
-      "description": "Any blade of medium length, excluding the katana - from scimitars to Western broadswords.",
+      "description": "<p>Any blade of medium length, excluding the katana - from scimitars to Western broadswords.</p><p>This category covers every blade of medium length, from Western broadswords to scimitars; while few hunters carry them as their primary weapons, they can be extremely effective close combat weapons regardless, and quite a few monsters born in earlier times still use them as matter of course.</p><p>Negative Traits: Longsword: Heavy</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 188 }
     },
     {
@@ -144,6 +157,7 @@
       "name": "Katana",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [],
@@ -151,14 +165,16 @@
         "damage_amount": 3,
         "availability": [ { "name": "Almost certainly crafted for the individual wielding it; mass-produced katana are treated the same as longswords due to their inferior craftsmanship. Hand-crafted katana command extremely high prices and are worth every penny - they never dull, and win all ties to resist breaking or shattering" } ]
       },
-      "description": "Creations of master swordsmiths, deadlier than many firearms in close combat, and especially favored by elder Kuei-jin both as weapons and status symbols. Flawed katanas are rejected by their craftsmen.",
+      "description": "<p>Creations of master swordsmiths, deadlier than many firearms in close combat, and especially favored by elder Kuei-jin both as weapons and status symbols. Flawed katanas are rejected by their craftsmen.</p><p>Creations of master swordsmiths, these powerful blades are deadlier than many firearms in close combat, and they are especially favored by elder Kuei-jin both as weapons and status symbols.</p><p>Negative Traits: None (Flawed katanas are rejected by their craftsmen.)</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 188 }
     },
     {
       "key": "greatsword",
       "name": "Greatsword",
+      "name_pt": "Montante",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 5,
         "negatives": [ { "name": "Heavy" }, { "name": "Clumsy" }, { "name": "Slow" } ],
@@ -166,7 +182,7 @@
         "damage_amount": 3,
         "availability": [ { "name": "Expensive but available through the same sources as other swords" } ]
       },
-      "description": "Mighty blades requiring two hands to wield, such as the Japanese nodachi.",
+      "description": "<p>Mighty blades requiring two hands to wield, such as the Japanese nodachi.</p><p>These mighty blades require two hands to wield, such as the Japanese nodachi.</p>",
       "source": { "book": "Laws of the East", "code": "WW05016", "page": 188 }
     }
   ]

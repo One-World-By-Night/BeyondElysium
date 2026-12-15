@@ -200,7 +200,7 @@ class XpHoldsThreadTest extends WP_UnitTestCase {
 		$homebrew = $this->submit_one( [
 			'change_type' => 'add_trait',
 			'category'    => 'vampire-backgrounds',
-			'change_data' => [ 'block_slug' => 'vampire-backgrounds', 'trait' => [ 'name' => 'Occult Library', 'count' => 3, 'custom' => true ] ],
+			'change_data' => [ 'block_slug' => 'vampire-backgrounds', 'trait' => [ 'name' => 'Moth Archive', 'count' => 3, 'custom' => true ] ],
 		] )->get_data();
 		$this->assertTrue( $homebrew->change_data['cost_pending'] );
 		$this->assertSame( 0, (int) $this->read_character()->xp_held );

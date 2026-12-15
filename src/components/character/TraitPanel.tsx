@@ -397,6 +397,31 @@ export function TraitPanel( {
 													) }
 												</span>
 											) }
+											{ ( level.alternates?.length ??
+												0 ) > 0 && (
+												<ul className="be-trait-panel__alternates">
+													{ level.alternates?.map(
+														( alternate ) => (
+															<li
+																key={
+																	alternate.power_name
+																}
+															>
+																{ sprintf(
+																	/* translators: %s: another power a character may hold at the same level */
+																	__(
+																		'Or %s',
+																		'beyond-elysium'
+																	),
+																	localizedPowerName(
+																		alternate
+																	)
+																) }
+															</li>
+														)
+													) }
+												</ul>
+											) }
 										</li>
 									) ) }
 								</ul>

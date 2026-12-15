@@ -48,16 +48,23 @@ class Backgrounds_Catalog {
 	/**
 	 * Returns every distinct background/influence name across every `{stack}-backgrounds` block in the catalog,
 	 * fork-aware, for the background_actions picker and for validating a chronicle's chosen list against real catalog
-	 * names.
+	 * names. A block another block includes counts through the blocks that include it.
 	 *
 	 * @param string $game_slug
 	 * @return array<int,array<string,mixed>> {name, stacks: string[], is_influence: bool}
 	 */
 	public static function union_names( string $game_slug ): array {
-		$by_name = [];
+		$by_name  = [];
+		$blocks   = Schema_Block::all_for_game_by_types( [ 'trait_list' ], $game_slug );
+		$included = [];
+		foreach ( $blocks as $block ) {
+			foreach ( Block_Includes::slugs( $block->definition ) as $slug ) {
+				$included[ $slug ] = true;
+			}
+		}
 
-		foreach ( Schema_Block::all_for_game_by_types( [ 'trait_list' ], $game_slug ) as $block ) {
-			if ( substr( $block->slug, -12 ) !== '-backgrounds' ) {
+		foreach ( $blocks as $block ) {
+			if ( substr( $block->slug, -12 ) !== '-backgrounds' || isset( $included[ (string) $block->slug ] ) ) {
 				continue;
 			}
 			$stack = substr( $block->slug, 0, -12 );

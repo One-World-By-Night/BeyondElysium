@@ -197,7 +197,7 @@ class Catalog_Variants {
 			return false;
 		}
 		$pick = (string) ( $row['power_name'] ?? '' );
-		return $pick === '' || Trait_Alias_Resolver::find_level_by_name( Power_Levels::all( $family ), $pick ) !== null;
+		return $pick === '' || Power_Levels::find_named( $family, $pick ) !== null;
 	}
 
 	/**

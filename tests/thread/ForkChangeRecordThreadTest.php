@@ -73,12 +73,15 @@ class ForkChangeRecordThreadTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * The costs of the two Master picks these cases edit, read from Animalism in the order they sit.
+	 *
 	 * @param array<string,mixed> $definition
 	 * @return array<string,string>
 	 */
 	private static function animalism_master_costs( array $definition ): array {
 		$animalism = array_column( $definition['powers'], null, 'name' )['Animalism'];
-		return array_column( $animalism['elder']['master'], 'cost', 'power_name' );
+		$costs     = array_column( $animalism['elder']['master'], 'cost', 'power_name' );
+		return array_intersect_key( $costs, [ 'Conquer the Beast' => true, 'Stampede' => true ] );
 	}
 
 	public function test_a_chronicles_cost_is_recorded_where_it_sits_over_the_catalogs_value(): void {

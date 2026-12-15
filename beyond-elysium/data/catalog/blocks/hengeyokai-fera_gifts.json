@@ -68,6 +68,19 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Courtly Speech",
+              "cost": "3"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Resist Temptation",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 284"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sense Imbalance",
               "cost": "3",
               "source": "Hengeyokai"
@@ -94,6 +107,22 @@
               "power_name": "Waking Dream of Unity",
               "cost": "6",
               "source": "Hengeyokai"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Walking the Bone Road",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 284"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Way of Ten Thousand Cities",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 284"
             }
           ]
         }

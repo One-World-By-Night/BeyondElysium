@@ -109,7 +109,7 @@ class Compendium {
 					];
 				}
 				if ( $powers ) {
-					foreach ( Power_Levels::all( $row ) as $level ) {
+					foreach ( Power_Levels::named( $row ) as $level ) {
 						if ( self::matches( $level, $query, 'power_name' ) ) {
 							$found[] = [
 								'block_slug' => (string) $section['block']->slug,
@@ -234,6 +234,14 @@ class Compendium {
 					'power_name_pt' => isset( $level->power_name_pt ) ? (string) $level->power_name_pt : null,
 					'cost'          => isset( $level->cost ) ? (string) $level->cost : null,
 					'description'   => self::description( $level ),
+					'alternates'    => array_map(
+						static fn( $alternate ) => [
+							'power_name'    => (string) ( $alternate->power_name ?? '' ),
+							'power_name_pt' => isset( $alternate->power_name_pt ) ? (string) $alternate->power_name_pt : null,
+							'description'   => self::description( $alternate ),
+						],
+						Power_Levels::alternates( $level )
+					),
 				],
 				Power_Levels::all( $family )
 			),

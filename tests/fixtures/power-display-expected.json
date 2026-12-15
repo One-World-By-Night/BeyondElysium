@@ -178,5 +178,43 @@
   {
     "name": "a held power with neither a level nor a pick prints its name alone, with no number",
     "output": "Heightened Senses"
+  },
+  {
+    "name": "a choice at a level with alternates replaces the rung's own power in the list",
+    "output": [
+      "First Step",
+      "Second Step Again",
+      "Third Step"
+    ]
+  },
+  {
+    "name": "a choice at each level with alternates is listed at its own level",
+    "output": [
+      "First Step",
+      "Second Step Third",
+      "Third Step Again"
+    ]
+  },
+  {
+    "name": "a choice above the held level is not listed",
+    "output": [
+      "First Step"
+    ]
+  },
+  {
+    "name": "a choice the catalog does not offer at that level reads as the rung's own power",
+    "output": [
+      "First Step",
+      "Second Step",
+      "Third Step"
+    ]
+  },
+  {
+    "name": "a holding with no choices lists every rung's own power",
+    "output": [
+      "First Step",
+      "Second Step",
+      "Third Step"
+    ]
   }
 ]

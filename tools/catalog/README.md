@@ -35,6 +35,9 @@ Each builder reads a snapshot of the seeded block (its raw `definition` column, 
 | `build_mage_rotes.py <definition.json>` | `mage-rotes.json`, with `group` filled on 45 of the 134 rotes that had none | The `mage-rotes` row's `definition`, exported as the script's docstring shows |
 | `build_demon_evocations.py` | `demon-evocations.json` | `samples/research/demon/owbn/lores.json` |
 | `build_demon_rituals.py` | `demon-rituals.json` | `samples/research/demon/owbn/rituals.json` |
+| `build_general.py [--check]` | `general-abilities.json`, `general-backgrounds.json`, `general-merits.json`, `general-flaws.json`, and every creature block that includes one (its own entries, each copy equal to the General entry dropped, `includes` added) | The catalog files and `rulings/general-lists.json` |
+
+`build_general.py` reads the catalog files, not a snapshot. For each name it compares every creature block's copy on everything but `source` and `note`, makes the most common copy the General entry, and drops each creature copy equal to it; a copy that differs stays and wins by name. Before writing, it checks that every creature block's own entries with the General entries it does not hold give back every entry the block held. `--check` reports and writes nothing, and a second run writes the same files. `build_various.py` reads each Various block through its `includes` and keeps Various's own differing copies.
 
 `kueijin-rites.json` has no builder: its twelve Rites are hand-entered from `samples/research/kuei-jin/rites.json`, and its `provenance` block cites the books.
 

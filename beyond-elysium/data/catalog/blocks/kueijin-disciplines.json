@@ -173,7 +173,13 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Blood Atemi",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Spit Blood",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet"
+              }
+            ]
           },
           {
             "level": 3,
@@ -386,19 +392,49 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Lotus Cloud",
-            "cost": "7"
+            "cost": "7",
+            "alternates": [
+              {
+                "power_name": "Gentle Yielding",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Bone Flowers, pg. 66"
+              },
+              {
+                "power_name": "Gender Change",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Thrashing Dragons, pg. 62"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Pelesit",
-            "cost": "7"
+            "cost": "7",
+            "alternates": [
+              {
+                "power_name": "Taking What is Given",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Bone Flowers, pg. 67"
+              },
+              {
+                "power_name": "Fur and Fangs",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Thrashing Dragons, pg. 62"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "The Thousand Forms",
-            "cost": "10"
+            "cost": "10",
+            "alternates": [
+              {
+                "power_name": "Thousand Lice Spies",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Thrashing Dragons, pg. 63"
+              },
+              {
+                "power_name": "Polong",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Thrashing Dragons, pg. 63"
+              }
+            ]
           }
         ],
         "elder": {},
@@ -657,7 +693,17 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Eightfold Yang Mantle",
-            "cost": "7"
+            "cost": "7",
+            "alternates": [
+              {
+                "power_name": "Animal Form Dragon Dance",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Thrashing Dragons, pg. 62"
+              },
+              {
+                "power_name": "Eightfold Yang Barrier",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Thrashing Dragons, pg. 62"
+              }
+            ]
           },
           {
             "level": 5,
@@ -683,7 +729,13 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Yin Mantle",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Spider's Blessing",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Bone Flowers, pg. 67"
+              }
+            ]
           },
           {
             "level": 3,
@@ -695,13 +747,25 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Eightfold Yin Mantle",
-            "cost": "7"
+            "cost": "7",
+            "alternates": [
+              {
+                "power_name": "Bitter Yin Caress",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Bone Flowers, pg. 67"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Semblance of the Ebon Dragon",
-            "cost": "10"
+            "cost": "10",
+            "alternates": [
+              {
+                "power_name": "Bitter Yin Cloud",
+                "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Bone Flowers, pg. 67"
+              }
+            ]
           }
         ],
         "elder": {},
@@ -744,6 +808,191 @@
         ],
         "elder": {},
         "group": "Chi Arts"
+      },
+      {
+        "name": "The Godbody of Earth",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Blood & Silk, pg. 86; Blood & Silk, pg. 87",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Understanding with the Earth",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Harmony with the Earth",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Unity with the Earth",
+            "cost": "7"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Moving with the Earth",
+            "cost": "7"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "The Elemental Self",
+            "cost": "10"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "The Godbody of Fire",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Blood & Silk, pg. 90; Blood & Silk, pg. 88; Blood & Silk, pg. 89",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Fire in the Eye",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Fire in the Hand",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Self in the Fire",
+            "cost": "7"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Draining the Fire",
+            "cost": "7"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "The Tempered Soul",
+            "cost": "10"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "The Godbody of Metal",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Blood & Silk, pg. 91; Blood & Silk, pg. 90",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "The Bright Metal Self",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Metal Within",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Dark Metal Self",
+            "cost": "7"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Metal Rain",
+            "cost": "7"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Yin Metal Soul",
+            "cost": "10"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "The Godbody of Water",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Blood & Silk, pg. 92; Blood & Silk, pg. 93",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Command of Flow in Self",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Command of Flow in Other",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "The Self of Water",
+            "cost": "7"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "The Water Lash",
+            "cost": "7"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "The Soul Tide",
+            "cost": "10"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "The Godbody of Wood",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Blood & Silk, pg. 93; Blood & Silk, pg. 94",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Pruning the Self",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Transplanting the Self",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "The World Garden",
+            "cost": "7"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "The Vital Command",
+            "cost": "7"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "The Spark of Life",
+            "cost": "10"
+          }
+        ],
+        "elder": {}
       }
     ]
   }

@@ -5,6 +5,7 @@
 
 import type { SchemaBlock, TraitListDefinition } from '../types';
 import { allowsMultiples, traitRowIdentity } from './traitIdentity';
+import { pruneChoices, type ChosenAlternates } from './powerLevels';
 import type { ChangeRequest, SheetData } from '../types/character';
 import type { EditableTrait } from '../components/editors/TraitListEditor';
 import type { EditableHeldPower } from '../components/editors/TieredPowerEditor';
@@ -166,19 +167,44 @@ function tieredPowerKey( row: EditableHeldPower ): string {
 }
 
 /**
- * The trait a change names for one held tiered-power row. A tradition is carried through verbatim.
+ * The alternates a held row records at or below its level, by level.
+ */
+function choicesOf( row: EditableHeldPower ): ChosenAlternates {
+	return row.level === undefined
+		? {}
+		: pruneChoices( row.alternates, row.level );
+}
+
+/**
+ * Whether two rows record the same alternate at every level.
+ */
+function sameChoices( a: EditableHeldPower, b: EditableHeldPower ): boolean {
+	const key = ( row: EditableHeldPower ) =>
+		JSON.stringify(
+			Object.entries( choicesOf( row ) ).sort(
+				( x, y ) => Number( x[ 0 ] ) - Number( y[ 0 ] )
+			)
+		);
+	return key( a ) === key( b );
+}
+
+/**
+ * The trait a change names for one held tiered-power row. A tradition is carried through verbatim, and the alternates
+ * held at its levels when there are any.
  */
 function powerTraitOf( row: EditableHeldPower ): {
 	name: string;
 	level?: number;
 	power_name?: string;
 	tradition?: string;
+	alternates?: ChosenAlternates;
 } {
 	const trait: {
 		name: string;
 		level?: number;
 		power_name?: string;
 		tradition?: string;
+		alternates?: ChosenAlternates;
 	} = {
 		name: row.name,
 		level: row.level,
@@ -188,6 +214,30 @@ function powerTraitOf( row: EditableHeldPower ): {
 	}
 	if ( row.tradition ) {
 		trait.tradition = row.tradition;
+	}
+	if ( Object.keys( choicesOf( row ) ).length > 0 ) {
+		trait.alternates = choicesOf( row );
+	}
+	return trait;
+}
+
+/**
+ * The trait a change names for a row that replaces another: the same as `powerTraitOf`, with an explicit empty set of
+ * alternates where the row no longer holds any the old one did, since a merge cannot remove a key.
+ */
+function replacementTraitOf(
+	old: EditableHeldPower,
+	row: EditableHeldPower
+): ReturnType< typeof powerTraitOf > {
+	const trait = powerTraitOf( row );
+	if ( old.tradition && ! row.tradition ) {
+		trait.tradition = '';
+	}
+	if (
+		trait.alternates === undefined &&
+		Object.keys( choicesOf( old ) ).length > 0
+	) {
+		trait.alternates = {};
 	}
 	return trait;
 }
@@ -264,11 +314,12 @@ function diffTieredPowerByTradition(
 			return;
 		}
 		const c = current[ at ];
-		if ( o.level !== c.level || o.tradition !== c.tradition ) {
-			const trait = powerTraitOf( c );
-			if ( o.tradition && ! c.tradition ) {
-				trait.tradition = '';
-			}
+		if (
+			o.level !== c.level ||
+			o.tradition !== c.tradition ||
+			! sameChoices( o, c )
+		) {
+			const trait = replacementTraitOf( o, c );
 			changes.push( {
 				change_type: 'modify_trait',
 				category: blockSlug,
@@ -326,37 +377,20 @@ function diffTieredPower(
 	);
 	const allKeys = new Set( [ ...origByKey.keys(), ...curByKey.keys() ] );
 
-	// Tradition is carried through verbatim and omitted when absent.
-	const traitOf = ( row: EditableHeldPower ) => {
-		const trait: {
-			name: string;
-			level?: number;
-			power_name?: string;
-			tradition?: string;
-		} = {
-			name: row.name,
-			level: row.level,
-		};
-		if ( row.power_name ) {
-			trait.power_name = row.power_name;
-		}
-		if ( row.tradition ) {
-			trait.tradition = row.tradition;
-		}
-		return trait;
-	};
+	const traitOf = powerTraitOf;
 
 	for ( const key of allKeys ) {
 		const o = origByKey.get( key );
 		const c = curByKey.get( key );
 
 		if ( o && c ) {
-			if ( o.level !== c.level || o.tradition !== c.tradition ) {
-				// A cleared tradition is sent as an explicit empty string.
-				const trait = traitOf( c );
-				if ( o.tradition && ! c.tradition ) {
-					( trait as { tradition?: string } ).tradition = '';
-				}
+			if (
+				o.level !== c.level ||
+				o.tradition !== c.tradition ||
+				! sameChoices( o, c )
+			) {
+				// A cleared tradition or set of alternates is sent as an explicit empty value.
+				const trait = replacementTraitOf( o, c );
 				changes.push( {
 					change_type: 'modify_trait',
 					category: blockSlug,

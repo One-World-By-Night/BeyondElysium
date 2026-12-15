@@ -31,7 +31,7 @@ class Catalog_Corrections {
 	public static function for_game( object $game ): array {
 		$corrections = [];
 		foreach ( self::layers( $game ) as $layer ) {
-			foreach ( Fork_Merge::flags( $layer['book'], $layer['copy'], $layer['changes'] ) as $flag ) {
+			foreach ( Fork_Merge::flags( $layer['beneath'], $layer['copy'], $layer['changes'] ) as $flag ) {
 				$corrections[] = [
 					'kind'        => $layer['kind'],
 					'target'      => $layer['target'],
@@ -66,7 +66,7 @@ class Catalog_Corrections {
 		if ( $layer === null ) {
 			return null;
 		}
-		return self::store( $layer, $layer['copy'], Fork_Merge::keep( $layer['book'], $layer['copy'], $layer['changes'], $path ) );
+		return self::store( $layer, $layer['copy'], Fork_Merge::keep( $layer['beneath'], $layer['copy'], $layer['changes'], $path ) );
 	}
 
 	/**
@@ -96,11 +96,11 @@ class Catalog_Corrections {
 	public static function keep_all( object $game ): int {
 		$cleared = 0;
 		foreach ( self::layers( $game ) as $layer ) {
-			$flags = Fork_Merge::flags( $layer['book'], $layer['copy'], $layer['changes'] );
+			$flags = Fork_Merge::flags( $layer['beneath'], $layer['copy'], $layer['changes'] );
 			if ( $flags === [] ) {
 				continue;
 			}
-			if ( self::store( $layer, $layer['copy'], Fork_Merge::keep_all( $layer['book'], $layer['copy'], $layer['changes'] ) ) ) {
+			if ( self::store( $layer, $layer['copy'], Fork_Merge::keep_all( $layer['beneath'], $layer['copy'], $layer['changes'] ) ) ) {
 				$cleared += count( $flags );
 			}
 		}
@@ -163,7 +163,8 @@ class Catalog_Corrections {
 		$labels = Schema_Block::names_with_creature( $names );
 		foreach ( $rows as $row ) {
 			$row->name          = $labels[ (string) $row->slug ];
-			$row->book_document = Schema_Block::under_for_game( (string) $row->slug, (string) $game->slug );
+			$row->book_document    = Schema_Block::under_for_game( (string) $row->slug, (string) $game->slug );
+			$row->beneath_document = Schema_Block::beneath_for_game( (string) $row->slug, (string) $game->slug );
 		}
 		return self::shape( 'block', $rows, static fn( object $row ): string => (string) $row->slug, false );
 	}
@@ -208,8 +209,9 @@ class Catalog_Corrections {
 	}
 
 	/**
-	 * Layer rows as layers: each with its kind, target, name, id, the book's document, the chronicle's and its changes,
-	 * by name.
+	 * Layer rows as layers: each with its kind, target, name, id, the book's document, what the chronicle's changes are
+	 * compared with (a block's book document with the book's entries of every block it includes beneath, else the
+	 * book's document), the chronicle's document and its changes, by name.
 	 *
 	 * @param array<int,object>        $rows
 	 * @param callable(object):string  $target
@@ -228,6 +230,7 @@ class Catalog_Corrections {
 				'name'    => (string) $row->name,
 				'id'      => (int) $row->id,
 				'book'    => $book,
+				'beneath' => property_exists( $row, 'beneath_document' ) ? self::decode( $row->beneath_document ) : $book,
 				'copy'    => $copy,
 				'changes' => Fork_Merge::is_by_path( $changes ) ? $changes : Fork_Merge::changes_against( $book, $copy, $removals ),
 			];

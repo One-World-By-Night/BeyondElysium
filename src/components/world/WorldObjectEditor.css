@@ -18,6 +18,13 @@
 
 .be-world-editor__row .be-world-editor__field {
 	flex: 1;
+	min-width: 0;
+}
+
+.be-world-editor__row .be-world-editor__field input {
+	box-sizing: border-box;
+	max-width: 100%;
+	width: 100%;
 }
 
 .be-world-editor__trait-list {
@@ -28,15 +35,17 @@
 
 .be-world-editor__trait-row {
 	display: flex;
+	flex-wrap: wrap;
 	gap: 0.4rem;
 }
 
 .be-world-editor__trait-row input[type="text"]:first-child {
-	flex: 2;
+	flex: 2 1 8rem;
 }
 
 .be-world-editor__trait-row input {
-	flex: 1;
+	flex: 1 1 5rem;
+	min-width: 0;
 }
 
 .be-world-editor__actions {

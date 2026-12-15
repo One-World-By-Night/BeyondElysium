@@ -12,7 +12,7 @@ Open the [Storyteller Toolkit](storyteller-toolkit.md), pick the chronicle, then
 
 ## The screen
 
-- **Creature type** and **Section** - pick the creature type, then the part of its sheet you want to change. Only sections that take entries of their own are listed, so Health, Bonds and Hunter Edges are not.
+- **Creature type** and **Section** - pick the creature type, then the part of its sheet you want to change. **General** comes first in the creature type list and holds the Abilities, Backgrounds, Merits and Flaws that more than one creature type offers (see [The General group](#the-general-group)). Only sections that take entries of their own are listed, so Health, Bonds and Hunter Edges are not.
 - The line under them says how the section prices, for example "Priced by rank: basic 3, intermediate 6, advanced 9. Out-of-clan +1." or "Priced per dot."
 - **Search** and **Show** - narrow the list by name, or to **Added here**, **Changed here** or **Needs a look**, the entries where the book has changed something you also changed.
 - **+ New** - opens an empty pop-up for a new entry.
@@ -42,6 +42,17 @@ An entry from the book can have its **price** and **description** changed for th
 
 When the book later changes something you also changed, the entry shows **The book changed this**. Its pop-up lists both values with **Keep mine** and **Use the book's**. You can settle it here without opening wp-admin.
 
+## The General group
+
+Abilities, Backgrounds, Merits and Flaws that more than one creature type offers are kept once, in four shared lists: General Abilities, General Backgrounds, General Merits and General Flaws. Each creature type's own list names the General lists it also offers, and a character of that type is offered its own entries with every General entry beneath them, in name order. The **General** group shows one section for each General list your chronicle's creature types offer.
+
+- **A change under General reaches every creature type at once.** Change what General Merits charges for a Merit and a Vampire, a Mage and a Hunter all pay the new price. Your chronicle copies the General list, not each creature type's list.
+- **A creature type's own entry of the same name wins for that type.** If Vampire keeps its own Retainers at a different price, a Vampire is offered that one and every other type is offered the General one.
+- **A creature type's section lists its own entries only.** A line under it says which General lists it also offers, for example "Also offers every entry of General Merits, which you change under General."
+- **An entry a General list already offers can't be added to a creature type's section.** Change the General entry, or give the new entry another name. The message reads "The General group already offers an entry with that name to this creature type. Change it there."
+- **An entry's count of holders adds every creature type.** A General entry that "3 characters hold" counts the characters of every creature type that offers it, so a rename or a removal is refused while any of them holds it.
+- **A change you made before the lists were shared stays yours.** If your chronicle had changed an entry in a creature type's own list, such as a price, that entry stays in the creature type's list and still wins by name, and an entry you removed there stays out. **Use the book's** on it drops your entry, so the General entry shows.
+
 ## Common tasks
 
 ### Add a Discipline
@@ -55,6 +66,12 @@ When the book later changes something you also changed, the entry shows **The bo
 
 1. Open the Merit, change **Price per pick** and **Save**.
 2. Players are quoted the new price from now on. Nobody who already holds the Merit is charged or refunded.
+
+### Change what a General Merit costs for every creature type
+
+1. Choose **General**, then **General Merits**.
+2. Open the Merit, change **Price per pick** and **Save**.
+3. Every creature type that offers the Merit is quoted the new price from now on. Nobody who already holds it is charged or refunded.
 
 ### Take the book's price back
 
@@ -74,6 +91,7 @@ When the book later changes something you also changed, the entry shows **The bo
 - **There is no Catalog tab.** You don't hold the Catalog here. Ask the HST to give it to you on the Players tab.
 - **"4 characters hold this."** Those characters have the entry on their sheets, so it can't be renamed or removed. Change its price or description instead.
 - **"A book entry can only have its price and description changed here."** The name, group and levels of a book entry belong to the book.
+- **"The General group already offers an entry with that name to this creature type. Change it there."** The name is already in a General list this creature type offers. Change that entry under **General**, or choose another name.
 - **"A price is a whole number, a range..."** Type a price such as 3, 1-3 or 1 or 3, with no number above 500.
 
 ## Related

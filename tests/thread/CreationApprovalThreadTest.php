@@ -77,7 +77,7 @@ class CreationApprovalThreadTest extends WP_UnitTestCase {
 
 	private function occult_needs_a_storyteller(): void {
 		$this->rule( [
-			'block_slug' => 'vampire-abilities', 'target_type' => 'item', 'target_name' => 'Occult',
+			'block_slug' => 'general-abilities', 'target_type' => 'item', 'target_name' => 'Occult',
 			'approval' => 'st', 'reason' => 'The chronicle reviews Occult.',
 		] );
 	}

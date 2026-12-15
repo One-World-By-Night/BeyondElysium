@@ -131,6 +131,31 @@ class CatalogTranslatorThreadTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * A ladder rung's alternate takes its own power_name_pt, as a rung does.
+	 */
+	public function test_decorate_tiered_power_translates_a_rungs_alternates(): void {
+		$this->make_translated_string( 'Decorated Level Two', 'Nivel Dois Decorado' );
+		$this->make_translated_string( 'Decorated Alternate', 'Alternativa Decorada' );
+
+		$block = (object) [
+			'section_type' => 'tiered_power',
+			'definition'   => (object) [
+				'powers' => [
+					(object) [
+						'name'   => 'Decorated Path',
+						'levels' => [ (object) [ 'level' => 2, 'power_name' => 'Decorated Level Two', 'alternates' => [ (object) [ 'power_name' => 'Decorated Alternate' ] ] ] ],
+					],
+				],
+			],
+		];
+
+		$rung = Catalog_Translator::decorate( $block, self::LOCALE )->definition->powers[0]->levels[0];
+
+		$this->assertSame( 'Nivel Dois Decorado', $rung->power_name_pt );
+		$this->assertSame( 'Alternativa Decorada', $rung->alternates[0]->power_name_pt );
+	}
+
+	/**
 	 * Identity_field gets label_pt on the field, options_pt as a canonical=>translated map, options untouched.
 	 */
 	public function test_decorate_identity_field_adds_label_pt_and_options_pt(): void {

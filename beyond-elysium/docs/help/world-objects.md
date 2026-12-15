@@ -64,12 +64,13 @@ Copying carries over every field and property, and any file attached to the sour
 
 ### Add from the book
 
-Items only - starts a new item from the declared, read-only book catalog (gear from the Mind's Eye Theatre rulebooks) instead of a blank form.
+Items only - starts a new item from the declared, read-only book catalog instead of a blank form. The catalog holds the gear in the Mind's Eye Theatre rulebooks and a General items list: weapons, armor, equipment, Wonders, Relics, Talens, Treasures, Fetishes and Spirit Charms, each listed once for every creature type.
 
 1. Click **New item from the book**.
-2. Search by name, or narrow by **Book** or **Type**.
-3. Click **Use this** on the entry you want. The ordinary create form opens, pre-filled with that entry's name, description, and every stat the book prints.
-4. Change anything you need, then click **Create**.
+2. Search by name (a Portuguese name finds it too), or narrow by **Item kind** (Weapon, Armor, Equipment, Wonder, Relic, Talen, Treasure, Fetish or Spirit Charm), **Creature type**, **Book** or **Type**. **Creature type** offers **Needs no creature type** for the items every creature type can use, and **Needs** a creature type for the ones that belong to one, such as a Fera's Fetish.
+3. The list shows a hundred entries at a time. Click **Show more** for the next hundred; the line under the list says how many of the matches are showing.
+4. Click **Use this** on the entry you want. The ordinary create form opens, pre-filled with that entry's name and every stat the book prints - plus its **Item kind**, the creature type it needs, the tribe or faction it belongs to, its **Category**, what it **Needs**, the **Cost in the book** and **Also printed in**, where it has them. Where the entry has a description, the **Description** box holds it in the source's own words, ready to keep, shorten or rewrite.
+5. Change anything you need, then click **Create**.
 
 The book itself is read-only - what you get is an ordinary new item in your own chronicle's catalog, free to edit or delete from here on, same as one built by hand. It isn't connected to any character and carries no visible link back to the book entry it started from.
 
@@ -120,7 +121,7 @@ Printing the same item's card again reuses the same code as long as nothing abou
 ### Add an item from the book
 
 1. Click **New item from the book**.
-2. Search or filter to find the entry, then click **Use this**.
+2. Search or filter (by **Item kind**, **Creature type**, **Book** or **Type**) to find the entry, then click **Use this**.
 3. Change anything you need on the pre-filled form, then click **Create**.
 
 ### Edit an existing entry

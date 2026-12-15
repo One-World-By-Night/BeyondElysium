@@ -32,7 +32,7 @@ class Catalog_Citation {
 
 		foreach ( explode( ';', $source ) as $part ) {
 			$part = trim( $part );
-			if ( preg_match( '/^met-mechanics\.csv\s*:\s*(.+)$/i', $part, $match ) === 1 ) {
+			if ( preg_match( '/^met-mechanics\.(?:csv\s*:|xlsx\s*,\s*[a-z -]+? row\s*:)\s*(.+)$/i', $part, $match ) === 1 ) {
 				$title = trim( $match[1] );
 				if ( $title !== '' ) {
 					return $title;

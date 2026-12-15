@@ -347,6 +347,217 @@ describe( 'computeChanges — tiered_power', () => {
 	} );
 } );
 
+describe( 'computeChanges — the power held at a ladder level', () => {
+	const blocks = { disciplines: block( 'disciplines', 'tiered_power' ) };
+
+	it( 'sends one modify_trait when an alternate is chosen at a held level', () => {
+		const original: SheetData = {
+			disciplines: [ { name: 'Auspex', level: 3 } ],
+		};
+		const current: SheetData = {
+			disciplines: [
+				{
+					name: 'Auspex',
+					level: 3,
+					alternates: { '2': 'Spirit Sight' },
+				},
+			],
+		};
+
+		expect( computeChanges( original, current, blocks ) ).toEqual( [
+			{
+				change_type: 'modify_trait',
+				category: 'disciplines',
+				change_data: {
+					block_slug: 'disciplines',
+					trait: {
+						name: 'Auspex',
+						level: 3,
+						alternates: { '2': 'Spirit Sight' },
+					},
+					previous: { name: 'Auspex', level: 3 },
+				},
+			},
+		] );
+	} );
+
+	it( 'sends an explicit empty map when the choices are cleared', () => {
+		const original: SheetData = {
+			disciplines: [
+				{
+					name: 'Auspex',
+					level: 3,
+					alternates: { '2': 'Spirit Sight' },
+				},
+			],
+		};
+		const current: SheetData = {
+			disciplines: [ { name: 'Auspex', level: 3, alternates: {} } ],
+		};
+
+		const [ change ] = computeChanges( original, current, blocks );
+		expect( change.change_data.trait ).toEqual( {
+			name: 'Auspex',
+			level: 3,
+			alternates: {},
+		} );
+		expect( change.change_data.previous ).toEqual( {
+			name: 'Auspex',
+			level: 3,
+			alternates: { '2': 'Spirit Sight' },
+		} );
+	} );
+
+	it( 'sends the whole new set when one alternate replaces another', () => {
+		const original: SheetData = {
+			disciplines: [
+				{
+					name: 'Auspex',
+					level: 3,
+					alternates: { '1': 'Mind Sight', '2': 'Spirit Sight' },
+				},
+			],
+		};
+		const current: SheetData = {
+			disciplines: [
+				{
+					name: 'Auspex',
+					level: 3,
+					alternates: { '1': 'Mind Sight', '2': 'Spirit Touch' },
+				},
+			],
+		};
+
+		const [ change ] = computeChanges( original, current, blocks );
+		expect(
+			( change.change_data.trait as { alternates?: unknown } ).alternates
+		).toEqual( {
+			'1': 'Mind Sight',
+			'2': 'Spirit Touch',
+		} );
+	} );
+
+	it( 'produces nothing when the same choices are held', () => {
+		const original: SheetData = {
+			disciplines: [
+				{
+					name: 'Auspex',
+					level: 3,
+					alternates: { '1': 'Mind Sight', '2': 'Spirit Sight' },
+				},
+			],
+		};
+		const current: SheetData = {
+			disciplines: [
+				{
+					name: 'Auspex',
+					level: 3,
+					alternates: { '2': 'Spirit Sight', '1': 'Mind Sight' },
+				},
+			],
+		};
+
+		expect( computeChanges( original, current, blocks ) ).toEqual( [] );
+	} );
+
+	it( 'ignores a choice above the level held', () => {
+		const original: SheetData = {
+			disciplines: [
+				{ name: 'Auspex', level: 2, alternates: { '4': 'Soul Mask' } },
+			],
+		};
+		const current: SheetData = {
+			disciplines: [ { name: 'Auspex', level: 2 } ],
+		};
+
+		expect( computeChanges( original, current, blocks ) ).toEqual( [] );
+	} );
+
+	it( 'drops the choices above a lowered level and clears what the character held', () => {
+		const original: SheetData = {
+			disciplines: [
+				{ name: 'Auspex', level: 3, alternates: { '3': 'Soul Mask' } },
+			],
+		};
+		const current: SheetData = {
+			disciplines: [
+				{ name: 'Auspex', level: 2, alternates: { '3': 'Soul Mask' } },
+			],
+		};
+
+		const [ change ] = computeChanges( original, current, blocks );
+		expect( change.change_data.trait ).toEqual( {
+			name: 'Auspex',
+			level: 2,
+			alternates: {},
+		} );
+	} );
+
+	it( 'carries the choices of a newly added power', () => {
+		const current: SheetData = {
+			disciplines: [
+				{
+					name: 'Auspex',
+					level: 2,
+					alternates: { '2': 'Spirit Sight' },
+				},
+			],
+		};
+
+		const [ change ] = computeChanges( {}, current, blocks );
+		expect( change.change_type ).toBe( 'add_trait' );
+		expect( change.change_data.trait ).toEqual( {
+			name: 'Auspex',
+			level: 2,
+			alternates: { '2': 'Spirit Sight' },
+		} );
+	} );
+
+	it( 'leaves alternates out of a power that has none chosen', () => {
+		const original: SheetData = {
+			disciplines: [ { name: 'Auspex', level: 1 } ],
+		};
+		const current: SheetData = {
+			disciplines: [ { name: 'Auspex', level: 2 } ],
+		};
+
+		const [ change ] = computeChanges( original, current, blocks );
+		expect( change.change_data.trait ).not.toHaveProperty( 'alternates' );
+		expect( change.change_data.previous ).not.toHaveProperty(
+			'alternates'
+		);
+	} );
+
+	it( 'names the choice of a path held under two traditions', () => {
+		const original: SheetData = {
+			disciplines: [
+				{ name: 'Ash Path', level: 3, tradition: 'Mortis' },
+				{ name: 'Ash Path', level: 3, tradition: 'Sadhana' },
+			],
+		};
+		const current: SheetData = {
+			disciplines: [
+				{ name: 'Ash Path', level: 3, tradition: 'Mortis' },
+				{
+					name: 'Ash Path',
+					level: 3,
+					tradition: 'Sadhana',
+					alternates: { '1': 'Ash Eyes' },
+				},
+			],
+		};
+
+		const [ change ] = computeChanges( original, current, blocks );
+		expect( change.change_type ).toBe( 'modify_trait' );
+		expect( change.change_data.trait ).toEqual( {
+			name: 'Ash Path',
+			level: 3,
+			tradition: 'Sadhana',
+			alternates: { '1': 'Ash Eyes' },
+		} );
+	} );
+} );
+
 describe( 'computeChanges — tiered_power rows for one path in two traditions', () => {
 	const blocks = { magic: block( 'magic', 'tiered_power' ) };
 	const good = {

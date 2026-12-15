@@ -23,6 +23,13 @@ export interface WorldObjectCardProps {
 const LABELS: Record< string, string > = {
 	item_type: __( 'Type', 'beyond-elysium' ),
 	item_subtype: __( 'Subtype', 'beyond-elysium' ),
+	item_kind: __( 'Item kind', 'beyond-elysium' ),
+	creature_type: __( 'Needs creature type', 'beyond-elysium' ),
+	affiliation: __( 'Tribe or faction', 'beyond-elysium' ),
+	item_group: __( 'Category', 'beyond-elysium' ),
+	prerequisites: __( 'Needs', 'beyond-elysium' ),
+	book_cost: __( 'Cost in the book', 'beyond-elysium' ),
+	printed_in: __( 'Also printed in', 'beyond-elysium' ),
 	level: __( 'Level', 'beyond-elysium' ),
 	bonus: __( 'Bonus', 'beyond-elysium' ),
 	damage_type: __( 'Damage Type', 'beyond-elysium' ),

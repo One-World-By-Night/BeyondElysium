@@ -23,8 +23,11 @@
     {
       "key": "ursas-healing-balm",
       "name": "Ursa's Healing Balm",
+      "name_pt": "Bálsamo Curativo de Ursa",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Healing, Honey, Bee",
         "level": 1,
@@ -32,65 +35,85 @@
         "uses_max": 2,
         "powers": "This balm heals up to three health levels, including lethal or aggravated wounds, seals wounds shut, acts as an antiseptic, and lowers fevers. Most applications hold enough balm for two uses."
       },
+      "description": "<p>Fetish Trait Cost: 1 for two applications</p><p>This sweet-smelling paste looks and feels like honey. Spread on a wound, the paste heals up to three health levels of damage (including lethal and aggravated). The substance also seals bleeding wounds, acts as an antiseptic to prevent infection and lowers fevers.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 101 }
     },
     {
       "key": "claws-of-the-cave-bear",
       "name": "Claws of the Cave Bear",
+      "name_pt": "Garras do Urso das Cavernas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Bear Spirits (particularly Cave Bear), War",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 4 } ],
         "powers": "These dagger-form fetish weapons inflict aggravated damage, though they do not do any more damage than a normal dagger. They warn their holder of Wyrm-creatures nearby. Unlike a Garou klaive, carrying one grants no Renown status."
       },
+      "description": "<p>These daggers contain slivers of fossilized bone from prehistoric cave bears. Used by a Gurahl, these fetish weapons inflict aggravated damage on their opponents, though they do not do any more damage than a normal dagger. When in the presence of a Wyrm-creature, these daggers give off a soft warning growl, making it difficult for the Pattern Breaker or its minions to surprise anyone who carries one of these weapons. While these daggers do not have the same status as Garou klaives, Gurahl privileged to possess one of the Claws of the Cave Bear do not lightly lend it to another. Loss of one of these weapons incurs no Renown penalty unless the specific circumstances dictate otherwise.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 101 }
     },
     {
       "key": "mother-tongues",
       "name": "Mother Tongues",
+      "name_pt": "Línguas Maternas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Appropriate Changing Breed Totems",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "powers": "This fetish lets its Gurahl holder speak and understand a specific Changing Breed's secret language. The tongues currently known to exist among the Gurahl are those of the Bastet, Corax, Garou, Nuwisha and Ratkin, with a Mokole tongue rumored."
       },
+      "description": "<p>Intricately carved stones that resemble the fetish animals popularized by the recent interest in shamanism, these stones are unique fetishes. Each of the “tongues” allows the user to understand and speak the secret language of the Changing Breeds it represents. (Physical limitations may restrict the speaker’s ability to form the words, thus causing her to speak a sometimes heavily accented version of the language.) Only a handful of these stones still exist. The Gurahl hold them in trust against the day when they feel they can once more trust the other Changing Breeds enough to share their knowledge with them. Currently, the Gurahl hold in their possession (safely stored with their most respected elders or carefully loaned out to worthy bearers) Tongues that allow them to speak and understand the languages of the Bastet, Corax, Garou, Nuwisha, Ratkin and, it is rumored, Mokolé. Gurahl elders still debate whether or not Mother Tongues exist which enable knowledge of the secret languages of the Rokea, Ananasi or Nagah.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 102 }
     },
     {
       "key": "soul-brush",
       "name": "Soul Brush",
+      "name_pt": "Pincel da Alma",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Tree, Beauty, Truth",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "powers": "This paint-brush fetish reveals a subject's true nature in portrait form. It was created by a Gurahl artist, Turgiv Bruzov, who has since vanished; the technique for making another is now lost."
       },
+      "description": "<p>Looking like a slender twig slightly frayed at one end, this fetish, when used by a Gurahl artist, serves as a paint brush with which to paint a portrait of a subject’s true nature as in the Gift: Eyes of the Soul. Supposedly conceived of and created by Turgiv Bruzov, a noted Gurahl artist who smuggled perhaps half a dozen of these fetishes out of Russia following World War II, these brushes are rarities — highly prized by Gurahl despite their usual disavowal of material possessions. During the period in which Eastern Europe’s Changing Breeds were cut off from the rest of the world, Bruzov disappeared and, with him, the knowledge of how to make these fetishes. Some Gurahl speak of questing for him in the Umbra in order to recover the secret of making these priceless fetishes.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 102 }
     },
     {
       "key": "net-of-stars",
       "name": "Net of Stars",
+      "name_pt": "Rede de Estrelas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Bear Spirits, Star Spirits",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "powers": "This fishing-net-shaped fetish fills with fish when cast upon water. Thrown in combat, it traps enemies in an unbreakable hold. It can also purify a contaminated, finite body of water."
       },
+      "description": "<p>This finely woven net appears similar in appearance to a fishing seine. When activated, it casts a silvery glow that resembles starlight. If cast upon the water, this fetish net fills with enough fish to feed up to 20 normal bears or several Gurahl in Crinos form (with the appropriate appetite). When successfully thrown at an enemy in combat, the Net traps its victim in an almost unbreakable hold, requiring the person or creature trapped to win three successive Static Challenges involving Strength related Attributes in order to break free. Otherwise, movement is impossible until the Gurahl using the Net releases the victim. If a Gurahl uses the Net to troll a contaminated river, pond, lake or other finite body of water (i.e., not the ocean), the Net has a purifying effect on the water.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 103 }
     },
     {
       "key": "dragon-crystal",
       "name": "Dragon Crystal",
+      "name_pt": "Cristal do Dragão",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Sun, Insect",
         "level": 1,
@@ -102,21 +125,28 @@
     {
       "key": "hatchlings-tail",
       "name": "Hatchling's Tail",
+      "name_pt": "Cauda do Filhote",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Glass Snake, Palolo Worm, Father",
         "level": 1,
         "tempers": [ { "name": "Gnosis", "count": 3 } ],
         "powers": "This fetish appears to be little more than a dried lizard's tail. A Mokole attaches this fetish to his belt and grows a second tail while in Archid. Swimming increases to five steps of movement while the tail is active (as long as the Mokole keeps the fetish attached to his belt and remains in Archid). He may also gain two Traits any time he makes a tail attack in combat. Most Mokole tend to \"grow out of\" these and pass them on to young hatchlings."
       },
+      "description": "<p>This fetish appears to be little more than a dried lizard’s tail. A Mokolé attaches this fetish to his belt and grows a second tail while in Archid. Swimming increases to five steps of movement while the tail is active (as long as the Mokolé keeps the fetish attached to his belt and remains in Archid). He may also gain two Traits any time he makes a tail attack in combat. Most Mokolé tend to “grow out of” these and pass them on to young hatchlings.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 190 }
     },
     {
       "key": "tray-of-the-teachers",
       "name": "Tray of the Teachers",
+      "name_pt": "Bandeja dos Mestres",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Visions",
         "level": 1,
@@ -128,8 +158,11 @@
     {
       "key": "egg-basket",
       "name": "Egg Basket",
+      "name_pt": "Cesta de Ovos",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Weaverbird, Oriole",
         "level": 2,
@@ -141,8 +174,11 @@
     {
       "key": "spirit-jar",
       "name": "Spirit Jar",
+      "name_pt": "Pote Espiritual",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "various",
         "level": 2,
@@ -154,8 +190,11 @@
     {
       "key": "mirror-of-amaterasu-omikami",
       "name": "Mirror of Amaterasu Omikami",
+      "name_pt": "Espelho de Amaterasu Omikami",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Sun",
         "level": 3,
@@ -167,21 +206,28 @@
     {
       "key": "bowl-of-mnesis",
       "name": "Bowl of Mnesis",
+      "name_pt": "Tigela de Mnesis",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Ancestor",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "powers": "An adobe bowl, fired in an oven, the Bowl of Mnesis allows a Mokole to gain memories of a dead supernatural being. Placing the intact brain of the creature into the bowl filled with the water of an untainted wallow, the user sets the bowl in sunlight for one day. (If the creature was a vampire or a Kuei-jin, the brain dissolves into the water, until only the water remains.) As the sun sets on the bowl, the Mokole drinks deep of the water and gains the Mnesis of the creature. The player makes a Static Mental Challenge versus a number of Traits dependent on the type of fallen creature: Mokole 8; Mokole Kin, Corax or Nagah 10; other Bete, mortal or changeling 12; Mummy or True Fae 14; Vampire, Bane, Kuei-jin or Dissolver-Beast 16. Each successful test grants memories of the target - in other Mokole, this can mean raising the caster's permanent Mnesis if the success is great; with mummies and fae, this can awaken remembrance and thousands of years of forgotten stories; in vampires and creatures of the Dissolver, any number of private secrets may be divulged, but at the risk of Harano or even corruption by the Wyrm."
       },
+      "description": "<p>The player makes a Static Mental Challenge versus a number of Traits dependent on the type of fallen creature. Each successful test grants memories of the target. In other Mokolé, this can mean raising the caster’s permanent Mnesis if the success is great; with mummies and fae, this can awaken remembrance and thousands of years of forgotten stories; in vampires and creatures of the Dissolver, any number of private secrets may be divulged, but at the risk of Harano or even corruption by the Wyrm. (One really doesn’t want to remember dancing the Spiral, after all.)</p><p>Mokolé | 8</p><p>Mokolé Kin, Corax, Nagah | 10</p><p>Other Bête, mortal, changeling | 12</p><p>Mummy or True Fae | 14</p><p>Vampire, Bane, Kuei-jin, Dissolver-Beasat | 16</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 191 }
     },
     {
       "key": "edge-of-the-sun",
       "name": "Edge of the Sun",
+      "name_pt": "Fio do Sol",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "War",
         "level": 4,
@@ -189,13 +235,17 @@
         "bonus": 3,
         "powers": "The Edge of the Sun is an extremely rare weapon carried by Noonday Suns for ritual duels and executions as part of their office. It is a gold machete with a teakwood hilt adorned with gems. It inflicts aggravated damage on anything it strikes. Like Garou klaives, it must have a War-spirit bound into it, and it causes the Mokole who carries it to lose one Gnosis per day. The expense in creating one of these weapons is tremendous - it requires Resources x4 to have enough disposable cash to put to something that may cost over $50,000 to create. Using a Sun's Edge without the sanction of Duty is a serious offense. Noonday Suns do not dare use them outside the Duties for fear of losing Dragon's acceptance."
       },
+      "description": "<p>The Edge of the Sun is an extremely rare weapon carried by Noonday Suns for ritual duels and executions as part of their office. It is a gold machete with a teakwood hilt adorned with gems. It inflicts aggravated damage on anything it strikes. Like Garou klaives, it must have a War-spirit bound into it, and it causes the Mokolé who carries it to lose one Gnosis per day. The expense in creating one of these weapons is tremendous — it requires Resources x 4 to have enough disposable cash to put to something that may cost over $50,000 to create. Using a Sun’s Edge without the sanction of Duty is a serious offense. Noonday Suns do not dare use them outside of the Duties for fear of losing Dragon’s acceptance.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 192 }
     },
     {
       "key": "spirit-tether",
       "name": "Spirit Tether",
+      "name_pt": "Amarra Espiritual",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Awakened",
         "level": 4,
@@ -207,8 +257,11 @@
     {
       "key": "blade-of-kings",
       "name": "Blade of Kings",
+      "name_pt": "Lâmina dos Reis",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Butterfly, Octopus",
         "level": 5,
@@ -220,8 +273,11 @@
     {
       "key": "blowpipe-of-anamnesis",
       "name": "Blowpipe of Anamnesis",
+      "name_pt": "Zarabatana da Anamnese",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Poison",
         "level": 5,
@@ -235,6 +291,8 @@
       "name": "Lungin",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Fire",
         "level": 1,
@@ -246,8 +304,11 @@
     {
       "key": "pearlshell-of-healing",
       "name": "Pearlshell of Healing",
+      "name_pt": "Madrepérola da Cura",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Fish",
         "level": 1,
@@ -261,6 +322,8 @@
       "name": "Kurdaitcha",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Tokampini the devil-bird",
         "level": 2,
@@ -274,6 +337,8 @@
       "name": "Rangga",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Perenty",
         "level": 2,
@@ -287,6 +352,8 @@
       "name": "Tokoyanga",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Bird",
         "level": 3,
@@ -298,8 +365,11 @@
     {
       "key": "warshell",
       "name": "Warshell",
+      "name_pt": "Concha de Guerra",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Snake",
         "level": 3,
@@ -313,6 +383,8 @@
       "name": "Bret",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Wraith",
         "level": 4,
@@ -324,8 +396,11 @@
     {
       "key": "beggars-mantle",
       "name": "Beggar's Mantle",
+      "name_pt": "Manto do Mendigo",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Snake",
         "level": 3,
@@ -337,8 +412,11 @@
     {
       "key": "mace-of-the-winds",
       "name": "Mace of the Winds",
+      "name_pt": "Maça dos Ventos",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "War",
         "level": 4,
@@ -351,21 +429,28 @@
     {
       "key": "mask-of-mnante",
       "name": "Mask of Mnante",
+      "name_pt": "Máscara de Mnante",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Chameleon, Mirror",
         "level": 1,
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "powers": "This is a carved mask that may be of any size - large enough to be worn on the face down to small enough to place on a necklace. It deceives the senses, making it impossible to tell the Mokole's Breed through Perception-related Gifts such as Scent of the True Form. The perceiver believes the Mokole to be a member of her own kind. This was devised during the Wars of Rage and may have helped the Mokole survive slaughter."
       },
+      "description": "<p>This is a carved mask that may be of any size — large enough to be worn on the face down to small enough to place on a necklace. It deceives the senses, making it impossible to tell the Mokole’s Breed through Perception-related Gifts such as Scent of the True Form. The perceiver believes the Mokolé to be a member of her own kind. This was devised during the Wars of Rage and may have helped the Mokolé survive slaughter.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 195 }
     },
     {
       "key": "box-of-rice",
       "name": "Box of Rice",
+      "name_pt": "Caixa de Arroz",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Snake",
         "level": 1,
@@ -377,8 +462,11 @@
     {
       "key": "dragon-skin",
       "name": "Dragon Skin",
+      "name_pt": "Pele de Dragão",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Sun",
         "level": 2,
@@ -390,8 +478,11 @@
     {
       "key": "pearls-of-flood-and-ebb-tide",
       "name": "Pearls of Flood and Ebb Tide",
+      "name_pt": "Pérolas da Enchente e da Vazante",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Luna",
         "level": 5,
@@ -403,8 +494,11 @@
     {
       "key": "arrows-of-the-sun",
       "name": "Arrows of the Sun",
+      "name_pt": "Flechas do Sol",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Sun",
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
@@ -416,21 +510,28 @@
     {
       "key": "cacao-moons-chocolate",
       "name": "Cacao Moon's Chocolate",
+      "name_pt": "Chocolate da Lua de Cacau",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Awakened cocoa beans",
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "uses_max": 1,
         "powers": "These rare cocoa beans are grown only in a small area of Guatemala near the wallow of a Mayan Mokole. Anyone brewing Aztec-style chocolate from them may share it with another. Any Gifts, rites or Abilities are learned in half the time while under this chocolate's influence. Aztec-style chocolate is far less sweet than regular hot chocolate, and the beans are Awakened as they are harvested. Attempting to Awaken brand-name chocolate (no matter how tasty) will not have the same effect."
       },
+      "description": "<p>These rare cocoa beans are grown only in a small area of Guatemala near the wallow of a Mayan Mokolé. Anyone brewing Aztec-style chocolate from them may share it with another. Any Gifts, rites or Abilities are learned in half the time while under this chocolate’s influence. Aztec-style chocolate is far less sweet than regular hot chocolate, and the beans are A wakened as they are harvested. Attempting to Awaken brand-name chocolate (no matter how tasty) will not have the same effect.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 196 }
     },
     {
       "key": "matre-medicine",
       "name": "Matre Medicine",
+      "name_pt": "Medicina Matre",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Fertility",
         "tempers": [ { "name": "Gnosis", "count": 3 } ],
@@ -442,21 +543,28 @@
     {
       "key": "quipu-of-the-amautas",
       "name": "Quipu of the Amautas",
+      "name_pt": "Quipu dos Amautas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Memory",
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "uses_max": 1,
         "powers": "The amautas served a similar function as the Mokole as memory-carriers in the Incan empire. A quipu is a bundle of knotted cords which carries a Mnesis message. When a cord is tied in knots by a Mokole-mbembe with the proper skill and expending a Gnosis Trait, one memory can be bound into the cord. The quipu may be dyed or stained to further retain memory. When the recipient \"reads\" the knots by handling them, the memory passes into her mind. Similar forms exist for other streams."
       },
+      "description": "<p>The amautas served a similar function as the Mokolé as memory-carriers in the Incan empire. A quipu is a bundle of knotted cords which carries a Mnesis message. When a cord is tied in knots by a Mokolé-mbembe with the proper skill and expending a Gnosis Trait, one memory can be bound into the cord. The quipu may be dyed or stained to further retain memory. When the recipient “reads” the knots by handling them, the memory passes into her mind. Similar forms exist for other streams.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 196 }
     },
     {
       "key": "snake-herbs",
       "name": "Snake Herbs",
+      "name_pt": "Ervas de Cobra",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Awakened",
         "tempers": [ { "name": "Gnosis", "count": 4 } ],
@@ -468,20 +576,27 @@
     {
       "key": "bloodstone",
       "name": "Bloodstone",
+      "name_pt": "Pedra de Sangue",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "tempers": [ { "name": "Gnosis", "count": 7 } ],
         "uses_max": 1,
         "powers": "This talen is created by magically extracting blood from a human and preserving it in a hollow tree. Over a year's time, the blood congeals into a stonelike substance, which may be rubbed into the skin or eaten. For each Blood Trait of bloodstone used (most usually contain three), the user may gain either a Mental Trait or a level of Primal-Urge for one scene."
       },
+      "description": "<p>found mainly among the Sabbat, these simple, clear crystals let the Kindred who bathed it with a point of her own blood keep track of it wherever it may be. Often placed secretly on enemies or new members of the Sabbat, few members of the Camarilla know of their existence or how to keep them from working.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 196 }
     },
     {
       "key": "message-stick",
       "name": "Message Stick",
+      "name_pt": "Bastão de Mensagens",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Mynah-bird",
         "tempers": [ { "name": "Gnosis", "count": 4 } ],
@@ -495,6 +610,8 @@
       "name": "Pituri",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Awakened",
         "tempers": [ { "name": "Gnosis", "count": 3 } ],
@@ -506,21 +623,28 @@
     {
       "key": "thunder-dart",
       "name": "Thunder Dart",
+      "name_pt": "Dardo do Trovão",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Thunder, rain",
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "uses_max": 1,
         "powers": "Binding a spirit into a carved oversize dart, about the size of a lawn dart, the fetish-maker can craft an incredibly deadly weapon that releases the fury of a thunderbolt in a single strike. The results are devastating; a successful strike does seven levels of aggravated damage instantly. This is crafted from the bone of a monster and fletched with peacock feathers."
       },
+      "description": "<p>Binding a spirit into a carved oversize dart, about the size of a lawn dart, the fetish-maker can craft an incredibly deadly weapon that release the fury of a thunderbolt in a single strike. The results are devastating; a successful strike does seven levels of aggravated damage instantly. This is crafted from the bone of a monster and fletched with peacock feathers.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds II", "code": "WW05024", "page": 197 }
     },
     {
       "key": "dragons-spittle",
       "name": "Dragon's Spittle",
+      "name_pt": "Cuspe do Dragão",
       "object_type": "item",
       "properties": {
+        "item_kind": "Talen",
+        "creature_type": "Fera",
         "item_type": "Talen",
         "item_subtype": "Dragon",
         "tempers": [ { "name": "Gnosis", "count": 4 } ],

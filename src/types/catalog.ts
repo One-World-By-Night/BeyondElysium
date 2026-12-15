@@ -57,11 +57,19 @@ export interface CatalogSection {
 	out_of_type?: Record< string, string >;
 	ladder?: CatalogLadderRung[];
 	pick_ranks?: string[];
+	/**
+	 * The slugs of the blocks whose entries this section also offers; they are listed in the General group.
+	 */
+	includes?: string[];
 }
 
 export interface CatalogCreatureType {
 	stack: string;
 	name: string;
+	/**
+	 * The General group: one section for each block a creature type's section includes, shared by every type.
+	 */
+	general?: boolean;
 	sections: CatalogSection[];
 }
 

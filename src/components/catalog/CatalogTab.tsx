@@ -11,6 +11,7 @@ import {
 	entryBadges,
 	entryShows,
 	filterLabel,
+	generalNote,
 	groupItems,
 	priceLine,
 	type CatalogFilter,
@@ -123,6 +124,9 @@ export function CatalogTab( { gameSlug }: CatalogTabProps ) {
 	const section: CatalogSection | undefined = creature?.sections.find(
 		( each ) => each.block_slug === block
 	);
+	const sharedNote = section
+		? generalNote( section, creature, types ?? [] )
+		: null;
 
 	function pickStack( next: string ) {
 		const type = types?.find( ( each ) => each.stack === next );
@@ -219,6 +223,9 @@ export function CatalogTab( { gameSlug }: CatalogTabProps ) {
 					<p className="be-catalog__price-line">
 						{ priceLine( section ) }
 					</p>
+					{ sharedNote && (
+						<p className="be-catalog__hint">{ sharedNote }</p>
+					) }
 					<div className="be-catalog__controls">
 						<label className="be-catalog__field">
 							<span>{ __( 'Search', 'beyond-elysium' ) }</span>

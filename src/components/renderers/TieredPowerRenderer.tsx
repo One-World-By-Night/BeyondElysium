@@ -5,7 +5,12 @@
 import { __ } from '@wordpress/i18n';
 import { localizedPowerName } from '../../lib/localizeName';
 import { seamQualifier } from '../../lib/levelQualifier';
-import { allLevels, pickRank } from '../../lib/powerLevels';
+import {
+	allLevels,
+	choicesAt,
+	pickRank,
+	type ChosenAlternates,
+} from '../../lib/powerLevels';
 import TapTarget, { type TraitTap } from './TapTarget';
 import type {
 	TieredPowerDefinition,
@@ -29,6 +34,10 @@ export interface HeldPower {
 	 * Sorcery tradition this entry belongs to (Necromancy, Sadhana,...).
 	 */
 	tradition?: string;
+	/**
+	 * The power held at each ladder level that has alternates, by level; a level not listed holds the rung's own.
+	 */
+	alternates?: ChosenAlternates;
 }
 
 /**
@@ -206,7 +215,13 @@ export function namedModeRows(
 	for ( let level = 1; level <= ( held.level ?? 0 ); level++ ) {
 		for ( const entry of findLevelsAtRank( power, level ) ) {
 			// One rung of a concatenated family can hold powers from both ladders.
-			const label = localizedPowerName( entry );
+			const chosen = choicesAt( power, level ).find(
+				( choice ) =>
+					entry.level === level &&
+					choice.alternate &&
+					choice.power_name === held.alternates?.[ String( level ) ]
+			);
+			const label = localizedPowerName( chosen ?? entry );
 			if ( ! label ) {
 				continue;
 			}

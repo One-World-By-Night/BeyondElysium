@@ -12,7 +12,7 @@ class Schema {
 	/**
 	 * The plugin's current database schema version, matching the plugin release version.
 	 */
-	const DB_VERSION = '1.7.10';
+	const DB_VERSION = '1.8.8';
 
 	/**
 	 * Option key holding the installed schema version.
@@ -3178,6 +3178,9 @@ class Schema {
 
 		// Re-indexes the catalog's terms for translation.
 		\BeyondElysium\Services\Catalog_Translator::rescan();
+
+		// Gives each catalog name without Portuguese its shipped draft.
+		\BeyondElysium\Services\Catalog_Translator::fill_shipped_names();
 
 		// Names any character left holding a path under two spellings of one tradition.
 		\BeyondElysium\Services\Repeated_Holdings::report();

@@ -55,7 +55,9 @@
       "Thaumaturgy (Camarilla)",
       "Wanga"
     ],
-    "tradition_aliases": { "Sadhanna": "Sadhana" },
+    "tradition_aliases": {
+      "Sadhanna": "Sadhana"
+    },
     "powers": [
       {
         "name": "Alchemy",
@@ -103,7 +105,12 @@
       {
         "name": "Ash Path",
         "source": "Ash Path",
-        "moved_from": [ { "block": "vampire-disciplines", "name": "Ash Path" } ],
+        "moved_from": [
+          {
+            "block": "vampire-disciplines",
+            "name": "Ash Path"
+          }
+        ],
         "levels": [
           {
             "level": 1,
@@ -139,7 +146,8 @@
         "elder": {},
         "traditions": {
           "Wanga": null,
-          "Sadhana": null
+          "Sadhana": null,
+          "Necromancy": null
         }
       },
       {
@@ -194,6 +202,86 @@
         ]
       },
       {
+        "name": "Better Self",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tremere Arcane Compendium",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Gentle Words",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Bad Form",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Babbling Brook",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Incompetence",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Bring forth the Inner Child",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Thaumaturgy (Camarilla)": null
+        }
+      },
+      {
+        "name": "Binding the Abyss",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tremere Arcane Compendium",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Tenebrious Breath",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Hand of Night",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Enveloping Darkness",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Sacrament of the Void",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Abyssal Exorcism",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Thaumaturgy (Camarilla)": null
+        }
+      },
+      {
         "name": "Biothaumaturgy",
         "source": "Biothaumaturgy",
         "levels": [
@@ -239,9 +327,61 @@
         }
       },
       {
+        "name": "Blessings of the Great Dark Mother",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Masters of Heaven and Earth Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Cradlesong",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Kessep",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Sotheq",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Allah",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Memo",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Dur An Ki": null
+        },
+        "pick_restrictions": {
+          "Cradlesong": "Assamite",
+          "Kessep": "Assamite",
+          "Sotheq": "Assamite",
+          "Allah": "Assamite",
+          "Memo": "Assamite"
+        }
+      },
+      {
         "name": "Bone Path",
         "source": "Bone Path",
-        "moved_from": [ { "block": "vampire-disciplines", "name": "Bone Path" } ],
+        "moved_from": [
+          {
+            "block": "vampire-disciplines",
+            "name": "Bone Path"
+          }
+        ],
         "levels": [
           {
             "level": 1,
@@ -277,7 +417,48 @@
         "elder": {},
         "traditions": {
           "Wanga": null,
-          "Sadhana": null
+          "Sadhana": null,
+          "Necromancy": null
+        }
+      },
+      {
+        "name": "Borealis",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tremere Arcane Compendium",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Ran’s Touch",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Grasp of Magni",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Forseti’s Silence",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Hel’s Kiss",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Tomb of Buri",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Thaumaturgy (Camarilla)": null
         }
       },
       {
@@ -387,7 +568,12 @@
       {
         "name": "Corpse in the Monster",
         "source": "Corpse in the Monster",
-        "moved_from": [ { "block": "vampire-disciplines", "name": "Corpse in the Monster" } ],
+        "moved_from": [
+          {
+            "block": "vampire-disciplines",
+            "name": "Corpse in the Monster"
+          }
+        ],
         "levels": [
           {
             "level": 1,
@@ -1117,7 +1303,12 @@
       {
         "name": "Grave's Decay",
         "source": "Grave's Decay",
-        "moved_from": [ { "block": "vampire-disciplines", "name": "Grave's Decay" } ],
+        "moved_from": [
+          {
+            "block": "vampire-disciplines",
+            "name": "Grave's Decay"
+          }
+        ],
         "levels": [
           {
             "level": 1,
@@ -1625,7 +1816,12 @@
       {
         "name": "Mortuus Path",
         "source": "Mortuus Path",
-        "moved_from": [ { "block": "vampire-disciplines", "name": "Mortuus Path" } ],
+        "moved_from": [
+          {
+            "block": "vampire-disciplines",
+            "name": "Mortuus Path"
+          }
+        ],
         "levels": [
           {
             "level": 1,
@@ -1781,7 +1977,13 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Prison of Water",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Jail of Water",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Players Guide, pg. 86"
+              }
+            ]
           },
           {
             "level": 3,
@@ -1793,7 +1995,13 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Flowing Wall",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Flowing Water",
+                "source": "MET-Mechanics.xlsx, Vampire row: Vampire The Masquerade V20, pg. 219"
+              }
+            ]
           },
           {
             "level": 5,
@@ -1806,6 +2014,10 @@
         "traditions": {
           "Thaumaturgy (Anarch)": "The Covenant of Enki",
           "Thaumaturgy (Camarilla)": null
+        },
+        "pick_restrictions": {
+          "Jail of Water": "Tremere",
+          "Flowing Water": "Tremere"
         }
       },
       {
@@ -1998,7 +2210,16 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Taste for Blood",
-            "cost": "3"
+            "cost": "3",
+            "aliases": [
+              "A Taste for Blood"
+            ],
+            "alternates": [
+              {
+                "power_name": "Inquisition of Captivite Vitae",
+                "source": "MET-Mechanics.xlsx, Vampire row: The Long Night, pg. 123"
+              }
+            ]
           },
           {
             "level": 2,
@@ -2040,7 +2261,10 @@
             "block": "vampire-disciplines",
             "name": "Rego Vitae"
           }
-        ]
+        ],
+        "pick_restrictions": {
+          "Inquisition of Captivite Vitae": "Tremere"
+        }
       },
       {
         "name": "Path of Blood Nectar",
@@ -2228,7 +2452,8 @@
         "traditions": {
           "Akhu": "The False Heart",
           "Wanga": null,
-          "Dark Thaumaturgy": null
+          "Dark Thaumaturgy": null,
+          "Thaumaturgy (Camarilla)": null
         }
       },
       {
@@ -2374,7 +2599,13 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Song of the Dead",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Morbid Fascination",
+                "source": "MET-Mechanics.xlsx, Vampire row: Guide to the High Clans"
+              }
+            ]
           },
           {
             "level": 2,
@@ -2742,35 +2973,65 @@
             "tier": "basic",
             "power_name": "The Numbing",
             "cost": "3",
-            "note": "Assamite"
+            "note": "Assamite",
+            "alternates": [
+              {
+                "power_name": "Strike the Broken Limb",
+                "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 107"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Anguish",
             "cost": "3",
-            "note": "Assamite"
+            "note": "Assamite",
+            "alternates": [
+              {
+                "power_name": "Phantom Pain",
+                "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 107"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Shattering",
             "cost": "6",
-            "note": "Assamite"
+            "note": "Assamite",
+            "alternates": [
+              {
+                "power_name": "Curse the Senses",
+                "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 107"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Agony Within",
             "cost": "6",
-            "note": "Assamite"
+            "note": "Assamite",
+            "alternates": [
+              {
+                "power_name": "Feed the Corruption",
+                "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 107"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Hundred Deaths",
             "cost": "9",
-            "note": "Assamite"
+            "note": "Assamite",
+            "alternates": [
+              {
+                "power_name": "Eternal Torment",
+                "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 107"
+              }
+            ]
           }
         ],
         "elder": {},
@@ -3052,6 +3313,46 @@
         "elder": {},
         "traditions": {
           "Sadhana": null
+        }
+      },
+      {
+        "name": "Path of Solomon’s Will",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tremere Arcane Compendium",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Ars Goetia",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Ars Theurgia Goetia",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Ars Almadel",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Ars Paulina",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Ars Nova",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Thaumaturgy (Camarilla)": null
         }
       },
       {
@@ -3614,6 +3915,53 @@
         }
       },
       {
+        "name": "Prey on the Soul's Fear",
+        "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 95; Dark Ages Companion, pg. 94",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Startle the Superstitious Mind",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Rout the Charging Hordes",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Wrath of God",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "The Inner Demon",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Demonic Horde",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Thaumaturgy (Camarilla)": null
+        },
+        "pick_restrictions": {
+          "Startle the Superstitious Mind": "Tremere",
+          "Rout the Charging Hordes": "Tremere",
+          "Wrath of God": "Tremere",
+          "The Inner Demon": "Tremere",
+          "Demonic Horde": "Tremere"
+        }
+      },
+      {
         "name": "Rego Manes",
         "source": "Rego Manes",
         "levels": [
@@ -3665,35 +4013,38 @@
           {
             "level": 1,
             "tier": "basic",
-            "power_name": "Rego Venalis (Path of Corruption)",
+            "power_name": "Night’s Terror",
             "cost": "3",
-            "note": "Assamite"
+            "note": "Assamite",
+            "aliases": [
+              "Rego Venalis (Path of Corruption)"
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
-            "power_name": "Rego Venalis (Path of Corruption)",
+            "power_name": "Poison Heart",
             "cost": "3",
             "note": "Assamite"
           },
           {
             "level": 3,
             "tier": "intermediate",
-            "power_name": "Rego Venalis (Path of Corruption)",
+            "power_name": "Fool the Heart’s Eye",
             "cost": "6",
             "note": "Assamite"
           },
           {
             "level": 4,
             "tier": "intermediate",
-            "power_name": "Rego Venalis (Path of Corruption)",
+            "power_name": "Name the Crime",
             "cost": "6",
             "note": "Assamite"
           },
           {
             "level": 5,
             "tier": "advanced",
-            "power_name": "Rego Venalis (Path of Corruption)",
+            "power_name": "Unleash the Dark Soul",
             "cost": "9",
             "note": "Assamite"
           }
@@ -3841,7 +4192,12 @@
       {
         "name": "Sepulchre Path",
         "source": "Sepulchre Path",
-        "moved_from": [ { "block": "vampire-disciplines", "name": "Sepulchre Path" } ],
+        "moved_from": [
+          {
+            "block": "vampire-disciplines",
+            "name": "Sepulchre Path"
+          }
+        ],
         "levels": [
           {
             "level": 1,
@@ -3881,7 +4237,8 @@
         ],
         "elder": {},
         "traditions": {
-          "Wanga": null
+          "Wanga": null,
+          "Necromancy": null
         }
       },
       {
@@ -4143,12 +4500,21 @@
             "note": "Assamite",
             "aliases": [
               "The Gift of Servatitude"
+            ],
+            "alternates": [
+              {
+                "power_name": "The Gift of Servitude",
+                "source": "MET-Mechanics.xlsx, Vampire row: MET Sabbat Guide"
+              }
             ]
           }
         ],
         "elder": {},
         "traditions": {
           "Dur An Ki": null
+        },
+        "pick_restrictions": {
+          "The Gift of Servitude": "Assamite"
         }
       },
       {
@@ -4212,6 +4578,335 @@
         }
       },
       {
+        "name": "The Black Sea Kraina",
+        "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 277; Vampire the Dark Ages V20, pg. 278",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Danubian Voices",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Grave of the Marea Neagra",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Pontos Euxeinos",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Minions of Deep Marmora",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Pontos Axeinos",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        },
+        "pick_restrictions": {
+          "Danubian Voices": "Tzimisce",
+          "Grave of the Marea Neagra": "Tzimisce",
+          "Pontos Euxeinos": "Tzimisce",
+          "Minions of Deep Marmora": "Tzimisce",
+          "Pontos Axeinos": "Tzimisce"
+        }
+      },
+      {
+        "name": "The Path of the Corpse in the Monster",
+        "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 282",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Mortuus in Vultus",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Algor Mortis",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Intimations of Mortality",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Benedictio Mortem",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Benedictio Vitae",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Necromancy": null
+        },
+        "pick_restrictions": {
+          "Mortuus in Vultus": "Cappadocian",
+          "Algor Mortis": "Cappadocian",
+          "Intimations of Mortality": "Cappadocian",
+          "Benedictio Mortem": "Cappadocian",
+          "Benedictio Vitae": "Cappadocian"
+        }
+      },
+      {
+        "name": "The Transylvanian Kraina",
+        "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 275; Vampire the Dark Ages V20, pg. 276",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Burebista’s Throne",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Pietrosu’s Hospitality",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "The Banks of the Basca",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Kupala’s Exhalation",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Restless Medias",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        },
+        "pick_restrictions": {
+          "Burebista’s Throne": "Tzimisce",
+          "Pietrosu’s Hospitality": "Tzimisce",
+          "The Banks of the Basca": "Tzimisce",
+          "Kupala’s Exhalation": "Tzimisce",
+          "Restless Medias": "Tzimisce"
+        }
+      },
+      {
+        "name": "The Vitreous Path",
+        "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 291; Vampire the Dark Ages V20, pg. 292",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Eyes of the Wraith",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Aura of Decay",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Pischacha’s Feast",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Curse of the Maelstrom",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Night Cry",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Necromancy": null
+        },
+        "pick_restrictions": {
+          "Eyes of the Wraith": "Nagaraja",
+          "Aura of Decay": "Nagaraja",
+          "Pischacha’s Feast": "Nagaraja",
+          "Curse of the Maelstrom": "Nagaraja",
+          "Night Cry": "Nagaraja"
+        }
+      },
+      {
+        "name": "The Way of Blood",
+        "source": "MET-Mechanics.xlsx, Vampire row: Koldunic Sorcery Mastery of the Elements and of Self, pg. 12; Koldunic Sorcery Mastery of the Elements and of Self, pg. 13",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Taste of Blood",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Blood Strength",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Awaken the Body",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Water to Blood",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Elements of the Blood",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        },
+        "pick_restrictions": {
+          "Taste of Blood": "Tzimisce",
+          "Blood Strength": "Tzimisce",
+          "Awaken the Body": "Tzimisce",
+          "Water to Blood": "Tzimisce",
+          "Elements of the Blood": "Tzimisce"
+        }
+      },
+      {
+        "name": "The Way of Spirit",
+        "source": "MET-Mechanics.xlsx, Vampire row: Koldunic Sorcery Mastery of the Elements and of Self, pg. 8",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Ears of the Spirit",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Eyes of the Spirit",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Awareness of the Spirit",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Hands of the Spirit",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Body of the Spirit",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        },
+        "pick_restrictions": {
+          "Ears of the Spirit": "Tzimisce",
+          "Eyes of the Spirit": "Tzimisce",
+          "Awareness of the Spirit": "Tzimisce",
+          "Hands of the Spirit": "Tzimisce",
+          "Body of the Spirit": "Tzimisce"
+        }
+      },
+      {
+        "name": "The Way of Weather",
+        "source": "MET-Mechanics.xlsx, Vampire row: Koldunic Sorcery Mastery of the Elements and of Self, pg. 11",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Control Temperature",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Control Wind",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Control Rain",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Zeus' Arrow",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Wrath of the Storm",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        },
+        "pick_restrictions": {
+          "Control Temperature": "Tzimisce",
+          "Control Wind": "Tzimisce",
+          "Control Rain": "Tzimisce",
+          "Zeus' Arrow": "Tzimisce",
+          "Wrath of the Storm": "Tzimisce"
+        }
+      },
+      {
         "name": "Transitus Velociter",
         "source": "Transitus Velociter",
         "levels": [
@@ -4257,6 +4952,46 @@
         }
       },
       {
+        "name": "Tricks of the Loa",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tremere Arcane Compendium",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Fugue Dance",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Fugue Death",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Steal the Eyes",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Snakes in the Belly",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Perish",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Thaumaturgy (Camarilla)": null
+        }
+      },
+      {
         "name": "Tyranny of the Wyrm",
         "source": "Tyranny of the Wyrm",
         "levels": [
@@ -4293,12 +5028,21 @@
             "tier": "advanced",
             "power_name": "House of Maelin",
             "cost": "9",
-            "note": "Assamite"
+            "note": "Assamite",
+            "alternates": [
+              {
+                "power_name": "House the Maeljin",
+                "source": "MET-Mechanics.xlsx, Vampire row: Tome of Secrets"
+              }
+            ]
           }
         ],
         "elder": {},
         "traditions": {
           "Dur An Ki": null
+        },
+        "pick_restrictions": {
+          "House the Maeljin": "Assamite"
         }
       },
       {
@@ -4578,6 +5322,46 @@
         }
       },
       {
+        "name": "Way of Blood",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tzimisce Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "A Taste for Blood",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Blood Rage",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Theft of Vitae",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Potency of Blood",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Cauldron of Blood",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        }
+      },
+      {
         "name": "Way of Earth",
         "source": "Way of Earth",
         "levels": [
@@ -4668,6 +5452,126 @@
         }
       },
       {
+        "name": "Way of Harmony",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tremere Arcane Compendium",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Kindness",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Honesty",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Empathy",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Generosity",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Loyalty",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Thaumaturgy (Camarilla)": null
+        }
+      },
+      {
+        "name": "Way of Ice",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tzimisce Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Frost Bite",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Blizzard",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Icy Chill of Despair",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Mask of Winter",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Cold Heart",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        }
+      },
+      {
+        "name": "Way of Iron",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tzimisce Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Gift of Iron",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Bending the Earth",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Grasping the Mountain",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Armor Born of Iron",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Form of the Titan",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
+        }
+      },
+      {
         "name": "Way of Levinbolt",
         "source": "Way of Levinbolt",
         "levels": [
@@ -4713,6 +5617,46 @@
         "elder": {},
         "traditions": {
           "Mortis": null
+        }
+      },
+      {
+        "name": "Way of Lightning",
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Tzimisce Genre Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Hand of Perun",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Inner Surge",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Perun’s Wrath",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Storm’s Wrath",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Fury of the Heavens",
+            "cost": "9"
+          }
+        ],
+        "elder": {},
+        "traditions": {
+          "Koldunism": null
         }
       },
       {
@@ -4959,7 +5903,13 @@
             "tier": "basic",
             "power_name": "Map the Skies",
             "cost": "3",
-            "note": "Tremere"
+            "note": "Tremere",
+            "alternates": [
+              {
+                "power_name": "Map of the Skys",
+                "source": "MET-Mechanics.xlsx, Vampire row: Guide to the Low Clans, pg. 177"
+              }
+            ]
           },
           {
             "level": 2,
@@ -4993,6 +5943,9 @@
         "elder": {},
         "traditions": {
           "Thaumaturgy (Camarilla)": null
+        },
+        "pick_restrictions": {
+          "Map of the Skys": "Assamite"
         }
       },
       {

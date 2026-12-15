@@ -195,4 +195,39 @@ class WorldObjectWritesThreadTest extends WP_UnitTestCase {
 			'Gnosis becomes a tempers entry'
 		);
 	}
+
+	public function test_a_general_fetish_saves_with_its_kind_creature_type_and_tribe(): void {
+		$entry = Item_Catalog::find( 'general-items:apeskin' );
+		$this->assertNotNull( $entry );
+
+		$response = $this->send( 'POST', '/world-objects', [
+			'object_type' => 'item',
+			'name'        => $entry['name'],
+			'properties'  => array_merge( $entry['properties'], [ 'book_ref' => $entry['book_ref'] ] ),
+		] );
+
+		$this->assertSame( 201, $response->get_status(), wp_json_encode( $response->get_data() ) );
+		$saved = World_Object::find( (int) $response->get_data()->id );
+
+		$this->assertSame( 'Fetish', $saved->properties['item_kind'] );
+		$this->assertSame( 'Fera', $saved->properties['creature_type'] );
+		$this->assertSame( 'Garou', $saved->properties['affiliation'] );
+		$this->assertSame( 'Fetishes', $saved->properties['item_group'] );
+		$this->assertSame( 'general-items:apeskin', $saved->properties['book_ref'] );
+		$this->assertSame( [ [ 'name' => 'Gnosis', 'count' => 6 ] ], $saved->properties['tempers'] );
+	}
+
+	public function test_every_general_item_property_is_one_a_world_object_accepts(): void {
+		$schema = World_Object::schemas()['item'];
+		$seen   = [];
+		foreach ( Item_Catalog::search( '', 'general-items' ) as $entry ) {
+			foreach ( array_keys( $entry['properties'] ) as $property ) {
+				$seen[ $property ] = true;
+			}
+		}
+		$this->assertNotEmpty( $seen );
+		foreach ( array_keys( $seen ) as $property ) {
+			$this->assertArrayHasKey( $property, $schema, "a General item carries `{$property}`, which a world object would refuse" );
+		}
+	}
 }

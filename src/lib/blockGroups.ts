@@ -2,6 +2,7 @@
  * Groups schema blocks by the creature type that owns them, so a picker can tell two blocks with the same name apart.
  */
 import type { CreatureStack, SchemaBlock } from '../types';
+import { includedSlugs } from './blockIncludes';
 import { pickList, type OptionGroup } from './searchableSelect';
 
 export interface BlockGroup {
@@ -34,10 +35,12 @@ function slugsInOrder( stack: CreatureStack ): string[] {
 }
 
 /**
- * Every creature type whose template includes each block slug, in creature type order.
+ * Every creature type whose template includes each block slug, in creature type order, and for a block another block
+ * includes, every creature type behind the blocks that include it.
  */
 function templateOwners(
-	stacks: CreatureStack[]
+	stacks: CreatureStack[],
+	blocks: SchemaBlock[] = []
 ): Map< string, CreatureStack[] > {
 	const listed = new Map< string, CreatureStack[] >();
 	for ( const stack of stacks ) {
@@ -47,6 +50,21 @@ function templateOwners(
 				owners.push( stack );
 			}
 			listed.set( slug, owners );
+		}
+	}
+	for ( const block of blocks ) {
+		const named = creatureTypeNamedBy( block.slug, stacks );
+		const behind = named ? [ named ] : ( listed.get( block.slug ) ?? [] );
+		for ( const slug of includedSlugs( block.definition ) ) {
+			const owners = listed.get( slug ) ?? [];
+			for ( const stack of behind ) {
+				if ( ! owners.includes( stack ) ) {
+					owners.push( stack );
+				}
+			}
+			if ( owners.length > 0 ) {
+				listed.set( slug, owners );
+			}
 		}
 	}
 	return listed;
@@ -98,7 +116,7 @@ export function creatureTypesOfBlock(
 	stacks: CreatureStack[],
 	blocks: SchemaBlock[] = []
 ): Map< string, string[] > {
-	const listed = templateOwners( stacks );
+	const listed = templateOwners( stacks, blocks );
 	const slugs = new Set( [
 		...listed.keys(),
 		...blocks.map( ( block ) => block.slug ),
@@ -129,7 +147,7 @@ export function groupBlocksByCreatureType(
 	enabledSlugs: Set< string >,
 	labels: BlockGroupLabels
 ): BlockGroup[] {
-	const listed = templateOwners( stacks );
+	const listed = templateOwners( stacks, blocks );
 	const bySlug = new Map( blocks.map( ( block ) => [ block.slug, block ] ) );
 	const unique = [ ...bySlug.values() ];
 	const ownerOf = new Map< string, string >();

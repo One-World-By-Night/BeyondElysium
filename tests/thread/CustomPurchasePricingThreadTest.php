@@ -69,7 +69,7 @@ class CustomPurchasePricingThreadTest extends WP_UnitTestCase {
 	}
 
 	private function homebrew( int $count = 3, array $extra = [] ): array {
-		return [ 'name' => 'Occult Library', 'count' => $count, 'custom' => true ] + $extra;
+		return [ 'name' => 'Moth Archive', 'count' => $count, 'custom' => true ] + $extra;
 	}
 
 	// --- A purchase with no price is held for one ----------------------------------------
@@ -350,8 +350,8 @@ class CustomPurchasePricingThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_raising_an_unpriced_custom_row_prices_only_the_new_dots(): void {
-		Character::update_sheet_data( $this->character_id, [ 'vampire-backgrounds' => [ [ 'name' => 'Occult Library', 'count' => 3, 'custom' => true ] ] ] );
-		$response = $this->modify( 'vampire-backgrounds', [ 'name' => 'Occult Library', 'count' => 5, 'custom' => true ] );
+		Character::update_sheet_data( $this->character_id, [ 'vampire-backgrounds' => [ [ 'name' => 'Moth Archive', 'count' => 3, 'custom' => true ] ] ] );
+		$response = $this->modify( 'vampire-backgrounds', [ 'name' => 'Moth Archive', 'count' => 5, 'custom' => true ] );
 		$change   = $response->get_data();
 		$this->assertTrue( $change->change_data['cost_pending'] );
 
@@ -364,9 +364,9 @@ class CustomPurchasePricingThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_raising_a_row_that_already_has_a_price_needs_no_prompt(): void {
-		Character::update_sheet_data( $this->character_id, [ 'vampire-backgrounds' => [ [ 'name' => 'Occult Library', 'count' => 3, 'custom' => true, 'chosen_cost' => 2 ] ] ] );
+		Character::update_sheet_data( $this->character_id, [ 'vampire-backgrounds' => [ [ 'name' => 'Moth Archive', 'count' => 3, 'custom' => true, 'chosen_cost' => 2 ] ] ] );
 
-		$change = $this->modify( 'vampire-backgrounds', [ 'name' => 'Occult Library', 'count' => 5, 'custom' => true ] )->get_data();
+		$change = $this->modify( 'vampire-backgrounds', [ 'name' => 'Moth Archive', 'count' => 5, 'custom' => true ] )->get_data();
 
 		$this->assertArrayNotHasKey( 'cost_pending', $change->change_data );
 		$this->assertSame( 4.0, (float) $change->xp_cost );
@@ -548,8 +548,8 @@ class CustomPurchasePricingThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_the_queue_counts_only_the_new_dots_of_a_raise(): void {
-		Character::update_sheet_data( $this->character_id, [ 'vampire-backgrounds' => [ [ 'name' => 'Occult Library', 'count' => 3, 'custom' => true ] ] ] );
-		$id = (int) $this->modify( 'vampire-backgrounds', [ 'name' => 'Occult Library', 'count' => 5, 'custom' => true ] )->get_data()->id;
+		Character::update_sheet_data( $this->character_id, [ 'vampire-backgrounds' => [ [ 'name' => 'Moth Archive', 'count' => 3, 'custom' => true ] ] ] );
+		$id = (int) $this->modify( 'vampire-backgrounds', [ 'name' => 'Moth Archive', 'count' => 5, 'custom' => true ] )->get_data()->id;
 
 		$this->assertSame( 2, $this->queue()[ $id ]->price_basis['units'] );
 	}

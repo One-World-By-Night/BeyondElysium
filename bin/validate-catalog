@@ -8,10 +8,12 @@
 // The service guards on ABSPATH, as every shipped file does; define it before requiring.
 defined( 'ABSPATH' ) || define( 'ABSPATH', __DIR__ . '/' );
 
+require_once __DIR__ . '/../beyond-elysium/includes/Services/Block_Includes.php';
 require_once __DIR__ . '/../beyond-elysium/includes/Services/Catalog_Validator.php';
 require_once __DIR__ . '/../beyond-elysium/includes/Services/Cost_Engine.php';
 require_once __DIR__ . '/../beyond-elysium/includes/Services/In_Type.php';
 require_once __DIR__ . '/../beyond-elysium/includes/Services/Creation_Tally.php';
+require_once __DIR__ . '/../beyond-elysium/includes/Services/Item_Catalog.php';
 
 use BeyondElysium\Services\Catalog_Validator;
 
@@ -86,6 +88,7 @@ foreach ( $decoded as $path => $data ) {
 		Catalog_Validator::validate_derived( $data, $blocks_by_slug[ (string) ( $data['definition']['_meta']['untiered']['derived_from'] ?? '' ) ] ?? null ),
 		Catalog_Validator::validate_in_type_refs( $data, $blocks_by_slug ),
 		Catalog_Validator::validate_identity_field_refs( $data, $blocks_by_slug ),
+		Catalog_Validator::validate_includes_refs( $data, $blocks_by_slug ),
 		Catalog_Validator::validate_creation_rules_refs( $data, $blocks_by_slug )
 	);
 	if ( $errors === [] ) {

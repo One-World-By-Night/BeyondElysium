@@ -63,9 +63,32 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Dead-Eye",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 70"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Jam Gun",
               "cost": "3",
               "source": "Homid, Werewolf"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shape Smoke",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 7"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gaia's Embrace",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 70"
             }
           ],
           "advanced": [
@@ -87,6 +110,13 @@
         "levels": [],
         "elder": {
           "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hunting Stare",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 71"
+            },
             {
               "level": null,
               "tier": "basic",
@@ -126,9 +156,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Cousin's Coat",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 8"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Jackrabbit Jump",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 142"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Spook the Herd",
               "cost": "3",
               "source": "Lupus"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyld Ferocity",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 71"
             }
           ],
           "advanced": [
@@ -167,9 +218,23 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Fool's Gold",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 8"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Spider's Song",
               "cost": "3",
               "source": "Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trailblazer",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 71"
             },
             {
               "level": null,
@@ -190,6 +255,13 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Empty Hand",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 71"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Hide in Plain Sight",
               "cost": "6",
               "source": "Ragabash"
@@ -206,9 +278,23 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Ghost Town",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 144; Wild West Expansion Pack W20, pg. 31"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Mark of Shame",
               "cost": "9",
               "source": "Ragabash"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Steal Spirit",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 71"
             }
           ]
         }
@@ -220,7 +306,32 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tinker's Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 72"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Obscure the Spirit World",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 72"
+            }
+          ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mold the Spirit",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 145"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -238,6 +349,29 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Aura of the Just",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 72"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Call to Arms",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 146"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Strength of Vision",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 8"
+            }
+          ],
           "intermediate": [
             {
               "level": null,
@@ -245,6 +379,13 @@
               "power_name": "Balance Man and Beast",
               "cost": "6",
               "source": "Philodox"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Curse the Betrayer",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 72"
             },
             {
               "level": null,
@@ -279,6 +420,29 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Coyote Howl",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 72"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dream Chaser",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 72"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Primal Song",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 72"
+            }
+          ],
           "intermediate": [
             {
               "level": null,
@@ -324,9 +488,32 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Steadfast",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 73"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Strength of the Pack",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 73"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Trick Shot",
               "cost": "3",
               "source": "Ahroun"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Shake the Earth",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 73"
             }
           ],
           "advanced": [
@@ -368,6 +555,13 @@
               "power_name": "Song of the Seasons",
               "cost": "3",
               "source": "Black Furies"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Whore's Vengeance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 73"
             }
           ],
           "intermediate": [
@@ -381,12 +575,26 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Dispel the Golden Waste",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 9; Wild West Expansion Pack W20, pg. 31"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Spirit Ripper",
               "cost": "6",
               "source": "Black Furies"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Anger of the Goddess",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 73"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -422,9 +630,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Beneath Notice",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 73"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Cornered Rat",
               "cost": "3",
               "source": "Bone Gnawer"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Drunkard's Luck",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 74"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Play Possum",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 73"
             },
             {
               "level": null,
@@ -475,6 +704,29 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fertile Lands",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 9"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Nature's Bounty",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 9"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Voice of Reason",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 74"
+            }
+          ],
           "intermediate": [
             {
               "level": null,
@@ -485,6 +737,13 @@
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Fool's Medicine",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 74"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -513,9 +772,37 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Drunkard's Luck",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 74"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Family Tree",
               "cost": "3",
               "source": "Fianna"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Firewater Kiss",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 9"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Primal Song",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 74"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Sense Secrets",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 74"
             }
           ],
           "intermediate": [
@@ -566,9 +853,37 @@
               "power_name": "Cry of the Killer",
               "cost": "3",
               "source": "Get of Fenris"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fertile Lands",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 9"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Curse of the Berserker",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 75"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Heimdall's Blade",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 75"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Journey Home",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 75"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -578,6 +893,13 @@
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Honorable Death",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 156"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -595,6 +917,15 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Aura of Ferocity",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 76"
+            }
+          ],
           "intermediate": [
             {
               "level": null,
@@ -606,12 +937,26 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Dust Squall",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 157; Wild West Expansion Pack W20, pg. 33"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Monkey Songs",
               "cost": "6",
               "source": "Red Talons"
             }
           ],
           "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Natural Renewal",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 76"
+            },
             {
               "level": null,
               "tier": "advanced",
@@ -633,9 +978,32 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Aura of Nobility",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 76"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Band of Suspicion",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 10"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Mark of Suspicion",
               "cost": "3",
               "source": "Shadow Lords"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Unwitting Pawn",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 76"
             }
           ]
         }
@@ -654,6 +1022,27 @@
               "power_name": "Dust-Talking",
               "cost": "3",
               "source": "Silent Striders"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Faceless Stranger",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 10"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Smoke Signals",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 76"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trailblazer",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 76"
             }
           ],
           "intermediate": [
@@ -663,6 +1052,20 @@
               "power_name": "Gaia's Resilience",
               "cost": "6",
               "source": "Silent Striders"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gibberish",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Leap the Chasm",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 160"
             }
           ],
           "advanced": [
@@ -687,12 +1090,40 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Dramatic Entrance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 10"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Eminent Domain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 160"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fool's Silver",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Imposing Gaze",
               "cost": "3",
               "source": "Silver Fangs"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Command the Heart of Rage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -726,6 +1157,13 @@
             {
               "level": null,
               "tier": "advanced",
+              "power_name": "Whelp the Innocent",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Laws of the Wyld West, pg. 164"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
               "power_name": "Whelp the Insolent",
               "cost": "9",
               "source": "Silver Fangs"
@@ -744,9 +1182,37 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Disguise the True Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dreamchaser",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Measured Step",
               "cost": "3",
               "source": "Stargazers"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Singleness of Purpose",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 162"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Threads of the Weaver",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 161; Wild West Expansion Pack W20, pg. 33"
             }
           ],
           "intermediate": [
@@ -801,9 +1267,30 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Cloud of Night",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 163"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Feast Upon Snake's Wisdom",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 10"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Flick of the Fish's Tail",
               "cost": "3",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Flight of the Raven",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 163"
             },
             {
               "level": null,
@@ -822,12 +1309,26 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Sense Secrets",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sense the Tunneler's Passage",
               "cost": "3",
               "source": "Uktena"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bounty of the Corn Maiden",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 11"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -848,6 +1349,20 @@
               "power_name": "Sharing Raven's Support",
               "cost": "6",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Walk Unseen",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 164"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wyrm Whispers",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 77"
             }
           ],
           "advanced": [
@@ -857,6 +1372,13 @@
               "power_name": "Call on Ancient Medicine",
               "cost": "9",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Eyes of the Thunderbird",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 164; Wild West Expansion Pack W20, pg. 33"
             },
             {
               "level": null,
@@ -871,6 +1393,13 @@
               "power_name": "Kachina's Luck",
               "cost": "9",
               "source": "Uktena"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Manifest the Vision",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 164"
             }
           ]
         }
@@ -882,6 +1411,50 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bitter Wind",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 164"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Buffalo Hide",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 12"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dust Sorm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 164"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Dust Storm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Wild West Expansion Pack W20, pg. 34"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hawk's Guidance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 12"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Truth of the Hunted",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 78"
+            }
+          ],
           "intermediate": [
             {
               "level": null,
@@ -889,6 +1462,27 @@
               "power_name": "Bond with the Earth",
               "cost": "6",
               "source": "Wendigo"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Burning Tumbleweeds",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 12; Wild West Expansion Pack W20, pg. 34"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Great Bison",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 78"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Haunting Stare",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 78"
             },
             {
               "level": null,
@@ -912,6 +1506,123 @@
               "power_name": "Spirits of Decay",
               "cost": "9",
               "source": "Wendigo"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "The Freezing Night",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 165"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Tornado Rider",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 165; Wild West Expansion Pack W20, pg. 34"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Black Spiral Dancers",
+        "category_values": {
+          "tribe": "Black Spiral Dancers"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Bite of the Bat",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Cloud of Night",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Haunting Stare",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 78"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Wyrm Speech",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Coal Breath",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 78"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Eyes of the Wyrm",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Skinglide",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Wyrm Visions",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Heart of the Wyrm",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Kiss of Entropy",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Werewolf The Wild West, pg. 272"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Iron Riders",
+        "category_values": {
+          "tribe": "Iron Riders"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Reload",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 76"
             }
           ]
         }

@@ -88,6 +88,41 @@ describe( 'groupCatalogItems', () => {
 		expect( last.label ).not.toBe( '' );
 	} );
 
+	it( 'keeps the kind of an item that has no group under the ungrouped heading', () => {
+		// A general Sabbat rite names its kind (Auctoritas or Ignoblis) and no sect.
+		const ritae: GroupableItem[] = [
+			{ name: 'Pander One', group: 'Pander' },
+			{ name: 'Plain Rite' },
+			{ name: 'General Auctoritas', subgroup: 'Auctoritas' },
+			{ name: 'General Ignoblis', subgroup: 'Ignoblis' },
+			{ name: 'Second Auctoritas', subgroup: 'Auctoritas' },
+		];
+		expect( groupCatalogItems( ritae ) ).toEqual( [
+			{ label: 'Pander', options: [ 'Pander One' ] },
+			{ label: 'Ungrouped', options: [ 'Plain Rite' ] },
+			{
+				label: 'Ungrouped \u{203A} Auctoritas',
+				options: [ 'General Auctoritas', 'Second Auctoritas' ],
+			},
+			{
+				label: 'Ungrouped \u{203A} Ignoblis',
+				options: [ 'General Ignoblis' ],
+			},
+		] );
+	} );
+
+	it( 'sections a list whose only structure is a kind on ungrouped items', () => {
+		expect(
+			groupCatalogItems( [
+				{ name: 'One', subgroup: 'Kind A' },
+				{ name: 'Two' },
+			] )
+		).toEqual( [
+			{ label: 'Ungrouped', options: [ 'Two' ] },
+			{ label: 'Ungrouped \u{203A} Kind A', options: [ 'One' ] },
+		] );
+	} );
+
 	it( 'treats a blank group as ungrouped rather than as a section named ""', () => {
 		const sections = groupCatalogItems( [
 			{ name: 'Persuasion', group: 'Homid' },

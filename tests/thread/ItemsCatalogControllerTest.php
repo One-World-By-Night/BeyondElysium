@@ -31,7 +31,8 @@ class ItemsCatalogControllerTest extends WP_UnitTestCase {
 		$response = $this->request();
 		$this->assertSame( 200, $response->get_status() );
 		$data = $response->get_data();
-		$this->assertGreaterThanOrEqual( 43, count( $data['items'] ) );
+		$this->assertCount( 20, $data['items'], 'a page of twenty' );
+		$this->assertGreaterThanOrEqual( 43, $data['total'] );
 		$this->assertContains( 'Dark Epics', array_column( $data['books'], 'name' ) );
 	}
 
@@ -68,7 +69,8 @@ class ItemsCatalogControllerTest extends WP_UnitTestCase {
 		$subscriber = self::factory()->user->create( [ 'role' => 'subscriber' ] );
 		wp_set_current_user( $subscriber );
 
-		$data = $this->request( [ 'book' => 'dark-epics' ] )->get_data();
+		$data = $this->request( [ 'book' => 'dark-epics', 'per_page' => 100 ] )->get_data();
+		$this->assertSame( 43, $data['total'] );
 		$this->assertSame( 43, count( $data['items'] ) );
 		foreach ( $data['items'] as $item ) {
 			$this->assertSame( 'dark-epics', $item['book_slug'] );

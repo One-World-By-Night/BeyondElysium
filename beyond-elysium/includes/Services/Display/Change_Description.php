@@ -55,6 +55,20 @@ class Change_Description {
 				$previous = isset( $change_data['previous'] ) ? (array) $change_data['previous'] : null;
 				$name     = $trait['name'] ?? ( $previous['name'] ?? __( 'Unknown', 'beyond-elysium' ) );
 
+				$level_moved = isset( $trait['level'] ) && ( ! isset( $previous['level'] ) || (int) $previous['level'] !== (int) $trait['level'] );
+				$chosen      = $level_moved ? [] : self::changed_choices( $trait, $previous );
+				if ( $chosen !== [] ) {
+					if ( count( $chosen ) > 1 ) {
+						/* translators: %s: power name */
+						return sprintf( __( '%s: choices changed', 'beyond-elysium' ), $name );
+					}
+					$at = (string) array_key_first( $chosen );
+					return $chosen[ $at ] === null
+						/* translators: 1: power name, 2: ladder level */
+						? sprintf( __( '%1$s: level %2$s is back to its own power', 'beyond-elysium' ), $name, $at )
+						/* translators: 1: power name, 2: ladder level, 3: the power now held at that level */
+						: sprintf( __( '%1$s: level %2$s is now %3$s', 'beyond-elysium' ), $name, $at, $chosen[ $at ] );
+				}
 				if ( isset( $trait['level'] ) ) {
 					return isset( $previous['level'] )
 						/* translators: 1: power name, 2: level before, 3: level after */
@@ -356,5 +370,49 @@ class Change_Description {
 			return -(int) $xp_cost;
 		}
 		return 0;
+	}
+
+	/**
+	 * The ladder levels whose chosen alternate differs between a change's trait and the row it replaces, each with the
+	 * name now chosen there, or null where the level goes back to its own power.
+	 *
+	 * @param array<string,mixed>      $trait
+	 * @param array<string,mixed>|null $previous
+	 * @return array<int,string|null>
+	 */
+	private static function changed_choices( array $trait, ?array $previous ): array {
+		if ( ! array_key_exists( 'alternates', $trait ) ) {
+			return [];
+		}
+		$now    = self::choices_of( $trait );
+		$before = self::choices_of( $previous ?? [] );
+		$moved  = [];
+		foreach ( array_unique( array_merge( array_keys( $now ), array_keys( $before ) ) ) as $level ) {
+			if ( ( $now[ $level ] ?? null ) !== ( $before[ $level ] ?? null ) ) {
+				$moved[ (int) $level ] = $now[ $level ] ?? null;
+			}
+		}
+		ksort( $moved );
+		return $moved;
+	}
+
+	/**
+	 * The alternates a row records, by level.
+	 *
+	 * @param array<string,mixed> $row
+	 * @return array<int|string,string>
+	 */
+	private static function choices_of( array $row ): array {
+		$raw = $row['alternates'] ?? [];
+		if ( ! is_array( $raw ) && ! is_object( $raw ) ) {
+			return [];
+		}
+		$kept = [];
+		foreach ( (array) $raw as $level => $name ) {
+			if ( is_string( $name ) && $name !== '' ) {
+				$kept[ (int) $level ] = $name;
+			}
+		}
+		return $kept;
 	}
 }

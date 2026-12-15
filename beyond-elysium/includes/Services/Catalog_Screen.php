@@ -15,13 +15,20 @@ defined( 'ABSPATH' ) || exit;
 class Catalog_Screen {
 
 	/**
-	 * The sections that take entries, grouped by creature type.
+	 * The group key of the sections of the blocks creature types include.
+	 */
+	public const GENERAL = '_general';
+
+	/**
+	 * The sections that take entries: first the General group, one section for each block a shown section's block
+	 * includes, then one group for each creature type.
 	 *
 	 * @return array<int,array<string,mixed>>
 	 */
 	public static function sections( object $game ): array {
-		$slug   = (string) $game->slug;
-		$groups = [];
+		$slug     = (string) $game->slug;
+		$groups   = [];
+		$included = [];
 
 		foreach ( Creature_Stack::all_for_game( $slug, [], false, true ) as $stack ) {
 			if ( Creature_Stack::allows_any_block( $stack ) ) {
@@ -40,10 +47,24 @@ class Catalog_Screen {
 					continue;
 				}
 				$sections[] = self::section( $stack, $section, $block, $resolved['blocks'] );
+				foreach ( Block_Includes::slugs( $block->definition ) as $other ) {
+					$included[ $other ] = true;
+				}
 			}
 			if ( [] !== $sections ) {
-				$groups[] = [ 'stack' => (string) $stack->slug, 'name' => (string) $stack->name, 'sections' => $sections ];
+				$groups[] = [ 'stack' => (string) $stack->slug, 'name' => (string) $stack->name, 'general' => false, 'sections' => $sections ];
 			}
+		}
+
+		$general = [];
+		foreach ( array_keys( $included ) as $other ) {
+			$block = Schema_Block::find_own_for_game( (string) $other, $slug );
+			if ( $block && self::takes_entries( $block ) ) {
+				$general[] = self::section( null, (object) [], $block, [] );
+			}
+		}
+		if ( [] !== $general ) {
+			array_unshift( $groups, [ 'stack' => self::GENERAL, 'name' => __( 'General', 'beyond-elysium' ), 'general' => true, 'sections' => array_values( $general ) ] );
 		}
 
 		return $groups;
@@ -68,19 +89,20 @@ class Catalog_Screen {
 	}
 
 	/**
-	 * A section's entries, each as the screen reads it, or null when the chronicle has no such section.
+	 * A section's own entries, each as the screen reads it, or null when the chronicle has no such section. The entries
+	 * of a block it includes are listed in that block's section.
 	 *
 	 * @return array<string,mixed>|null
 	 */
 	public static function entries( object $game, string $block_slug, string $stack_slug ): ?array {
 		$slug  = (string) $game->slug;
-		$block = Schema_Block::find_for_game( $block_slug, $slug );
+		$block = Schema_Block::find_own_for_game( $block_slug, $slug );
 		$kind  = Catalog_Entry::section_kind( $block );
 		if ( null === $block || null === $kind || ! self::takes_entries( $block ) ) {
 			return null;
 		}
 
-		$book    = Schema_Block::under_for_game( $block_slug, $slug );
+		$book    = Schema_Block::beneath_for_game( $block_slug, $slug );
 		$book    = [] === $book ? null : json_decode( (string) wp_json_encode( $book ) );
 		$held    = Catalog_Holders::for_block( $slug, $block_slug );
 		$flags   = self::flags( $game, $block_slug );
@@ -110,12 +132,12 @@ class Catalog_Screen {
 	}
 
 	/**
-	 * One section as the screen's pickers need it.
+	 * One section as the screen's pickers need it; with no creature type, a section of the General group.
 	 *
 	 * @param array<string,object> $blocks The creature type's blocks by slug.
 	 * @return array<string,mixed>
 	 */
-	private static function section( object $stack, object $section, object $block, array $blocks ): array {
+	private static function section( ?object $stack, object $section, object $block, array $blocks ): array {
 		$definition = $block->definition;
 		$kind       = (string) Catalog_Entry::section_kind( $block );
 		$ranks      = Cost_Engine::meta_ranks( $definition ) ?? [];
@@ -127,12 +149,13 @@ class Catalog_Screen {
 
 		$row = [
 			'block_slug'  => (string) $block->slug,
-			'label'       => (string) ( $section->label ?? $block->name ),
+			'label'       => null === $stack ? Catalog_Labels::word( (string) $block->name ) : (string) ( $section->label ?? $block->name ),
 			'kind'        => $kind,
 			'priced_by'   => Catalog_Entry::ITEM === $kind ? ( Cost_Engine::rows_are_purchases( $definition ) ? 'pick' : 'dot' ) : 'rank',
 			'blood_magic' => ! empty( $definition->blood_magic ),
 			'traditions'  => array_values( array_map( 'strval', (array) ( $definition->traditions ?? [] ) ) ),
-			'in_type'     => self::in_type( $stack, (string) $block->slug, $blocks ),
+			'in_type'     => null === $stack ? [ 'maps' => [], 'facets' => [], 'chosen' => [] ] : self::in_type( $stack, (string) $block->slug, $blocks ),
+			'includes'    => Block_Includes::slugs( $definition ),
 		];
 
 		if ( Catalog_Entry::ITEM === $kind ) {

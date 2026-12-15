@@ -189,23 +189,23 @@ class CatalogScreenThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_a_book_item_changes_only_its_price_and_description_and_goes_back(): void {
-		$book = $this->entry( 'vampire-merits', 'Ability Aptitude' );
+		$book = $this->entry( 'general-merits', 'Ability Aptitude' );
 		$this->assertSame( 'book', $book['origin'] );
 		$this->assertSame( '1', $book['cost'] );
 
-		$renamed = $this->change( 'vampire-merits', $book, [ 'name' => 'Skill Aptitude' ] );
+		$renamed = $this->change( 'general-merits', $book, [ 'name' => 'Skill Aptitude' ] );
 		$this->assertSame( 400, $renamed->get_status() );
 		$this->assertSame( 'book_entry_field', $renamed->as_error()->get_error_code() );
 
-		$changed = $this->change( 'vampire-merits', $book, [ 'cost' => '3', 'description' => [ 'description' => '<p>Practised.</p>' ] ] );
+		$changed = $this->change( 'general-merits', $book, [ 'cost' => '3', 'description' => [ 'description' => '<p>Practised.</p>' ] ] );
 		$this->assertSame( 200, $changed->get_status(), wp_json_encode( $changed->get_data() ) );
 		$entry = $changed->get_data()['entry'];
 		$this->assertSame( 'changed', $entry['origin'] );
 		$this->assertSame( '3', $entry['cost'] );
 		$this->assertSame( 3, $this->price_for( 'vampire-merits', 'Ability Aptitude' ), 'a player is quoted the chronicle\'s price' );
-		$this->assertSame( '1', Schema_Block::find_by_slug( 'vampire-merits' )->definition->items[0]->cost ?? '1', 'the book keeps its price' );
+		$this->assertSame( '1', Schema_Block::find_by_slug( 'general-merits' )->definition->items[0]->cost ?? '1', 'the book keeps its price' );
 
-		$back = $this->call( 'POST', '/vampire-merits/entries/revert', [ 'name' => 'Ability Aptitude' ] );
+		$back = $this->call( 'POST', '/general-merits/entries/revert', [ 'name' => 'Ability Aptitude' ] );
 		$this->assertSame( 200, $back->get_status() );
 		$this->assertSame( 'book', $back->get_data()['entry']['origin'] );
 		$this->assertSame( '1', $back->get_data()['entry']['cost'] );
@@ -220,7 +220,7 @@ class CatalogScreenThreadTest extends WP_UnitTestCase {
 		global $wpdb;
 		$wpdb->update( $wpdb->prefix . 'be_characters', [ 'xp_unspent' => 9 ], [ 'id' => $character_id ] );
 
-		$this->change( 'vampire-merits', $this->entry( 'vampire-merits', 'Ability Aptitude' ), [ 'cost' => '5' ] );
+		$this->change( 'general-merits', $this->entry( 'general-merits', 'Ability Aptitude' ), [ 'cost' => '5' ] );
 
 		$character = Character::find( $character_id );
 		$this->assertEquals( 9, $character->xp_unspent, 'no XP moves' );
@@ -228,16 +228,16 @@ class CatalogScreenThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_a_book_change_under_a_chronicles_change_is_flagged_and_settled_through_the_correction_routes(): void {
-		$entry = $this->entry( 'vampire-merits', 'Ability Aptitude' );
-		$this->change( 'vampire-merits', $entry, [ 'cost' => '7' ] );
+		$entry = $this->entry( 'general-merits', 'Ability Aptitude' );
+		$this->change( 'general-merits', $entry, [ 'cost' => '7' ] );
 
-		$book = Schema_Block::find_by_slug( 'vampire-merits' );
+		$book = Schema_Block::find_by_slug( 'general-merits' );
 		$definition = json_decode( (string) wp_json_encode( $book->definition ), true );
 		$definition['items'][ array_search( 'Ability Aptitude', array_column( $definition['items'], 'name' ), true ) ]['cost'] = '2';
-		Schema_Block::update( 'vampire-merits', [ 'definition' => $definition ] );
-		Schema_Block::refresh_forks( 'vampire-merits' );
+		Schema_Block::update( 'general-merits', [ 'definition' => $definition ] );
+		Schema_Block::refresh_forks( 'general-merits' );
 
-		$flagged = $this->entry( 'vampire-merits', 'Ability Aptitude' );
+		$flagged = $this->entry( 'general-merits', 'Ability Aptitude' );
 		$this->assertTrue( $flagged['flagged'], 'the book changed under the chronicle\'s own change' );
 		$this->assertSame( '7', $flagged['cost'] );
 		$this->assertNotEmpty( $flagged['corrections'] );
@@ -245,11 +245,11 @@ class CatalogScreenThreadTest extends WP_UnitTestCase {
 		$path = $flagged['corrections'][0]['path'];
 		$take = new WP_REST_Request( 'POST', "/be/v1/{$this->slug}/catalog-corrections/take" );
 		$take->set_param( 'kind', 'block' );
-		$take->set_param( 'target', 'vampire-merits' );
+		$take->set_param( 'target', 'general-merits' );
 		$take->set_param( 'path', $path );
 		$this->assertSame( 200, rest_get_server()->dispatch( $take )->get_status() );
 
-		$settled = $this->entry( 'vampire-merits', 'Ability Aptitude' );
+		$settled = $this->entry( 'general-merits', 'Ability Aptitude' );
 		$this->assertFalse( $settled['flagged'] );
 		$this->assertSame( '2', $settled['cost'], 'the book\'s new price now stands' );
 	}
@@ -469,8 +469,8 @@ class CatalogScreenThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_a_book_entry_cannot_be_removed_here(): void {
-		$book    = $this->entry( 'vampire-merits', 'Ability Aptitude' );
-		$removed = $this->call( 'DELETE', '/vampire-merits/entries', [ 'name' => 'Ability Aptitude', 'etag' => $book['etag'] ] );
+		$book    = $this->entry( 'general-merits', 'Ability Aptitude' );
+		$removed = $this->call( 'DELETE', '/general-merits/entries', [ 'name' => 'Ability Aptitude', 'etag' => $book['etag'] ] );
 		$this->assertSame( 400, $removed->get_status() );
 		$this->assertSame( 'book_entry_field', $removed->as_error()->get_error_code() );
 	}
@@ -487,14 +487,14 @@ class CatalogScreenThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_two_people_changing_different_entries_of_one_block_keep_both_changes(): void {
-		$one = $this->entry( 'vampire-merits', 'Ability Aptitude' );
-		$two = $this->entry( 'vampire-merits', 'Abomination' );
+		$one = $this->entry( 'general-merits', 'Ability Aptitude' );
+		$two = $this->entry( 'general-merits', 'Blase' );
 
-		$this->assertSame( 200, $this->change( 'vampire-merits', $one, [ 'cost' => '3' ] )->get_status() );
-		$this->assertSame( 200, $this->change( 'vampire-merits', $two, [ 'cost' => '4' ] )->get_status() );
+		$this->assertSame( 200, $this->change( 'general-merits', $one, [ 'cost' => '3' ] )->get_status() );
+		$this->assertSame( 200, $this->change( 'general-merits', $two, [ 'cost' => '4' ] )->get_status() );
 
-		$this->assertSame( '3', $this->entry( 'vampire-merits', 'Ability Aptitude' )['cost'] );
-		$this->assertSame( '4', $this->entry( 'vampire-merits', 'Abomination' )['cost'] );
+		$this->assertSame( '3', $this->entry( 'general-merits', 'Ability Aptitude' )['cost'] );
+		$this->assertSame( '4', $this->entry( 'general-merits', 'Blase' )['cost'] );
 	}
 
 	public function test_a_save_on_a_portuguese_site_keeps_the_name_as_typed_and_no_translations_in_the_copy(): void {
@@ -551,8 +551,10 @@ class CatalogScreenThreadTest extends WP_UnitTestCase {
 	public function test_the_item_catalogs_own_route_is_not_taken_for_a_chronicles_catalog(): void {
 		$response = rest_get_server()->dispatch( new WP_REST_Request( 'GET', '/be/v1/items/catalog' ) );
 		$this->assertSame( 200, $response->get_status() );
-		$this->assertArrayHasKey( 'books', $response->get_data() );
-		$this->assertArrayNotHasKey( 'creature_types', $response->get_data() );
+		$data = $response->get_data();
+		$this->assertArrayHasKey( 'books', $data );
+		$this->assertArrayHasKey( 'kinds', $data );
+		$this->assertContainsOnly( 'string', $data['creature_types'], 'a list of creature type names, not a chronicle\'s catalog sections' );
 	}
 
 	public function test_a_block_that_is_not_a_catalog_section_is_not_found(): void {

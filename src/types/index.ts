@@ -852,6 +852,21 @@ export interface PowerLevel {
 	 * Citation naming the real-world approval authority, shown to the reviewing Storyteller.
 	 */
 	reason?: string;
+	/**
+	 * Other powers a character may hold at this ladder level instead of this one; each costs what the level costs.
+	 */
+	alternates?: PowerLevelAlternate[];
+}
+
+/**
+ * A power a character may hold at a ladder level in place of the rung's own: it has no level, tier or cost of its own.
+ */
+export interface PowerLevelAlternate {
+	power_name: string;
+	power_name_pt?: string;
+	aliases?: string[];
+	source?: string;
+	description?: CatalogDescription;
 }
 
 /**
@@ -1566,6 +1581,10 @@ export interface SchemaBlockCollectionParams extends CollectionParams {
 	 * Substitutes this chronicle's own fork of a block in place of the global one, where one exists.
 	 */
 	game_slug?: string;
+	/**
+	 * Each block's own entries alone, without the entries of the blocks it includes.
+	 */
+	own?: boolean;
 }
 
 /**

@@ -39,7 +39,7 @@ class ForkCatalogUpdateThreadTest extends WP_UnitTestCase {
 	 * @return array<string,mixed>
 	 */
 	private function definition( string $game_slug = '' ): array {
-		return json_decode( wp_json_encode( Schema_Block::find_for_game( 'vampire-merits', $game_slug )->definition ), true );
+		return json_decode( wp_json_encode( Schema_Block::find_own_for_game( 'vampire-merits', $game_slug )->definition ), true );
 	}
 
 	/**

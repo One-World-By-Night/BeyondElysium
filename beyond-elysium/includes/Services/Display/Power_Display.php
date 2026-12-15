@@ -223,7 +223,7 @@ class Power_Display {
 	 * level, each once, or nothing for an Elder-and-above pick or a family with no named levels.
 	 *
 	 * @param object                                                                       $definition
-	 * @param array{name:string,level?:int,power_name?:string,tier?:string,tradition?:string} $held
+	 * @param array{name:string,level?:int,power_name?:string,tier?:string,tradition?:string,alternates?:array<int|string,string>|object} $held
 	 * @return string[]
 	 */
 	public static function named_mode_rows( object $definition, array $held, bool $use_pt = false ): array {
@@ -235,10 +235,13 @@ class Power_Display {
 		$rows      = [];
 		$max_level = (int) ( $held['level'] ?? 0 );
 
+		$chosen = is_array( $held['alternates'] ?? null ) || is_object( $held['alternates'] ?? null ) ? (array) $held['alternates'] : [];
+
 		for ( $level = 1; $level <= $max_level; $level++ ) {
 			foreach ( self::find_levels_at_rank( $power, $level ) as $entry ) {
-				$name_pt = $use_pt ? ( $entry->power_name_pt ?? '' ) : '';
-				$label   = $name_pt !== '' ? $name_pt : (string) ( $entry->power_name ?? '' );
+				$shown   = self::chosen_alternate( $entry, $level, $chosen ) ?? $entry;
+				$name_pt = $use_pt ? ( $shown->power_name_pt ?? '' ) : '';
+				$label   = $name_pt !== '' ? $name_pt : (string) ( $shown->power_name ?? '' );
 				if ( $label === '' ) {
 					continue;
 				}
@@ -248,6 +251,24 @@ class Power_Display {
 		}
 
 		return array_values( array_unique( $rows ) );
+	}
+
+	/**
+	 * The alternate a held row chose at a ladder rung's level, or null when it holds the rung's own power there.
+	 *
+	 * @param array<int|string,mixed> $chosen A held row's `alternates`.
+	 */
+	private static function chosen_alternate( object $rung, int $level, array $chosen ): ?object {
+		$named = $chosen[ (string) $level ] ?? null;
+		if ( ! is_string( $named ) || (int) ( $rung->level ?? 0 ) !== $level ) {
+			return null;
+		}
+		foreach ( Power_Levels::alternates( $rung ) as $alternate ) {
+			if ( ( $alternate->power_name ?? null ) === $named ) {
+				return $alternate;
+			}
+		}
+		return null;
 	}
 
 	/**

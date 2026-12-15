@@ -7,6 +7,7 @@ import {
 	familyChanges,
 	familyDraft,
 	flagParts,
+	generalNote,
 	groupItems,
 	inClanBoxes,
 	itemChanges,
@@ -14,6 +15,7 @@ import {
 	priceLine,
 } from './catalogEntries';
 import type {
+	CatalogCreatureType,
 	CatalogFamilyEntry,
 	CatalogItemEntry,
 	CatalogSection,
@@ -392,5 +394,54 @@ describe( 'a flagged change', () => {
 		expect( parts.field ).toBe( 'Description' );
 		expect( parts.now ).toBe( 'a different description' );
 		expect( parts.yours ).toBe( 'nothing' );
+	} );
+} );
+
+describe( 'the General group', () => {
+	const generalMerits: CatalogSection = {
+		...listSection,
+		block_slug: 'general-merits',
+		label: 'General Merits',
+	};
+	const vampireMerits: CatalogSection = {
+		...listSection,
+		block_slug: 'vampire-merits',
+		label: 'Merits',
+		includes: [ 'general-merits' ],
+	};
+	const general: CatalogCreatureType = {
+		stack: '_general',
+		name: 'General',
+		general: true,
+		sections: [ generalMerits ],
+	};
+	const vampire: CatalogCreatureType = {
+		stack: 'vampire',
+		name: 'Vampire',
+		general: false,
+		sections: [ vampireMerits, listSection ],
+	};
+	const groups = [ general, vampire ];
+
+	it( 'says a General section reaches every creature type that includes it', () => {
+		expect( generalNote( generalMerits, general, groups ) ).toContain(
+			'A change here reaches all of them'
+		);
+	} );
+
+	it( 'names the General section a creature section also offers', () => {
+		expect( generalNote( vampireMerits, vampire, groups ) ).toBe(
+			'Also offers every entry of General Merits, which you change under General.'
+		);
+	} );
+
+	it( 'falls back to the slug when no General section carries it', () => {
+		expect( generalNote( vampireMerits, vampire, [ vampire ] ) ).toBe(
+			'Also offers every entry of general-merits, which you change under General.'
+		);
+	} );
+
+	it( 'says nothing for a section that includes none', () => {
+		expect( generalNote( listSection, vampire, groups ) ).toBeNull();
 	} );
 } );

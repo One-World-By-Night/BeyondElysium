@@ -18,6 +18,7 @@ import {
 	nextSelectableRow,
 	onScreenOptions,
 	resolveBlurCommit,
+	type OptionAliases,
 	type OptionGroup,
 } from '../../lib/searchableSelect';
 import './SearchableSelect.css';
@@ -48,6 +49,10 @@ interface SearchableSelectCommonProps {
 	 * Called with the options on screen once the list has settled, each time the open list scrolls or filters.
 	 */
 	onVisibleOptions?: ( values: string[] ) => void;
+	/**
+	 * Other text an option answers to when typed, by option: the English name of an option shown in Portuguese.
+	 */
+	aliases?: OptionAliases;
 }
 
 /**
@@ -88,6 +93,7 @@ export function SearchableSelect( {
 	id,
 	hint,
 	onVisibleOptions,
+	aliases,
 }: SearchableSelectProps ) {
 	const [ query, setQuery ] = useState( value );
 	const [ open, setOpen ] = useState( false );
@@ -153,12 +159,18 @@ export function SearchableSelect( {
 	);
 	const allOptions = useMemo( () => flattenGroups( sections ), [ sections ] );
 	const rows = useMemo(
-		() => buildOptionRows( sections, query ),
-		[ sections, query ]
+		() => buildOptionRows( sections, query, aliases ),
+		[ sections, query, aliases ]
 	);
 	const showCustomRow = useMemo(
-		() => canUseCustomEntry( query, allOptions, allowCustom ?? false ),
-		[ query, allOptions, allowCustom ]
+		() =>
+			canUseCustomEntry(
+				query,
+				allOptions,
+				allowCustom ?? false,
+				aliases
+			),
+		[ query, allOptions, allowCustom, aliases ]
 	);
 
 	// The custom row, when shown, is appended after every section as a navigable row.
@@ -399,7 +411,8 @@ export function SearchableSelect( {
 					const commit = resolveBlurCommit(
 						query,
 						allOptions,
-						allowCustom ?? false
+						allowCustom ?? false,
+						aliases
 					);
 					if ( commit ) {
 						onChange( commit.value, commit.isCustom );

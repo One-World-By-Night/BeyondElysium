@@ -58,12 +58,13 @@ Copiar leva todo campo e propriedade, e qualquer arquivo anexado à origem - com
 
 ### Adicionar do livro
 
-Só itens - começa um item novo a partir do catálogo declarado, somente leitura, do livro (equipamento dos livros de regras do Mind's Eye Theatre) em vez de um formulário em branco.
+Só itens - começa um item novo a partir do catálogo declarado, somente leitura, do livro em vez de um formulário em branco. O catálogo reúne o equipamento dos livros de regras do Mind's Eye Theatre e uma lista de Itens gerais: armas, armaduras, equipamento, Maravilhas, Relíquias, Talens, Tesouros, Fetiches e Charmes de Espírito, cada um listado uma só vez para todos os tipos de criatura.
 
 1. Clique em **Novo item do livro**.
-2. Busque pelo nome, ou restrinja por **Livro** ou **Tipo**.
-3. Clique em **Usar este** na entrada que você quer. O formulário de criação comum abre, preenchido com o nome, a descrição e todo atributo que o livro imprime dessa entrada.
-4. Mude o que precisar e clique em **Criar**.
+2. Busque pelo nome (o nome em português também o encontra), ou restrinja por **Tipo de item** (Weapon, Armor, Equipment, Wonder, Relic, Talen, Treasure, Fetish ou Spirit Charm, como o catálogo os escreve), **Tipo de criatura**, **Livro** ou **Tipo**. **Tipo de criatura** oferece **Não precisa de tipo de criatura** para os itens que qualquer tipo de criatura pode usar, e **Precisa de** um tipo de criatura para os que pertencem a um, como um Fetiche de Fera.
+3. A lista mostra cem entradas por vez. Clique em **Mostrar mais** para as cem seguintes; a linha sob a lista diz quantas das encontradas estão à vista.
+4. Clique em **Usar este** na entrada que você quer. O formulário de criação comum abre, preenchido com o nome e todo atributo que o livro imprime dessa entrada - mais o **Tipo de item**, o tipo de criatura de que precisa, a tribo ou facção a que pertence, a **Categoria**, os **Pré-requisitos**, o **Custo no livro** e **Também impresso em**, onde houver. Quando a entrada tem uma descrição, o campo **Descrição** a traz nas palavras da própria fonte, pronta para manter, resumir ou reescrever.
+5. Mude o que precisar e clique em **Criar**.
 
 O livro em si é somente leitura - o que você recebe é um item novo comum no catálogo da sua própria crônica, livre para editar ou excluir daí em diante, igual a um montado à mão. Ele não é conectado a nenhum personagem e não carrega nenhum link visível de volta à entrada do livro de que partiu.
 
@@ -114,7 +115,7 @@ Imprimir de novo o cartão do mesmo item reutiliza o mesmo código enquanto nada
 ### Adicionar um item do livro
 
 1. Clique em **Novo item do livro**.
-2. Busque ou filtre para achar a entrada e clique em **Usar este**.
+2. Busque ou filtre (por **Tipo de item**, **Tipo de criatura**, **Livro** ou **Tipo**) para achar a entrada e clique em **Usar este**.
 3. Mude o que precisar no formulário preenchido e clique em **Criar**.
 
 ### Editar uma entrada existente

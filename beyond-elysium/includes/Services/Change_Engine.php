@@ -371,8 +371,9 @@ class Change_Engine {
 				return false;
 			}
 
-			// A tiered_power pick or ladder rung: caught when the new level/pick is a lower rank than the held one.
-			if ( array_key_exists( 'level', $trait ) || array_key_exists( 'power_name', $trait ) ) {
+			// A tiered_power pick or ladder rung: caught when the new level/pick is a lower rank than the held one, or
+			// when it changes which alternate the character holds at a level (a swap).
+			if ( array_key_exists( 'level', $trait ) || array_key_exists( 'power_name', $trait ) || array_key_exists( 'alternates', $trait ) ) {
 				$held = null;
 				foreach ( ( $sheet[ $block_slug ] ?? [] ) as $row ) {
 					if ( ! is_array( $row ) || ( $row['name'] ?? null ) !== $trait['name'] ) {
@@ -391,7 +392,17 @@ class Change_Engine {
 				}
 				$old_level = (int) ( $held['level'] ?? 0 );
 				$new_level = array_key_exists( 'level', $trait ) ? (int) $trait['level'] : $old_level;
-				return $new_level < $old_level;
+				if ( $new_level < $old_level ) {
+					return true;
+				}
+				if ( array_key_exists( 'alternates', $trait ) && is_array( $trait['alternates'] ) ) {
+					$was = Power_Levels::prune_choices( is_array( $held['alternates'] ?? null ) ? $held['alternates'] : [], $new_level );
+					$now = Power_Levels::prune_choices( $trait['alternates'], $new_level );
+					ksort( $was );
+					ksort( $now );
+					return $was !== $now;
+				}
+				return false;
 			}
 
 			// A trait_list row: caught when the new count is lower, or - a modify alone - the name or label it
@@ -1265,7 +1276,14 @@ class Change_Engine {
 						$sheet[ $block_slug ] = array_values( $sheet[ $block_slug ] );
 						$addressed            = Trait_Identity::addressed_positions( $definition, $sheet[ $block_slug ], $identity, Trait_Identity::tradition_of_target( $change_data['trait'], $previous ) );
 						if ( $addressed !== [] ) {
-							$sheet[ $block_slug ][ $addressed[0] ] = array_merge( $sheet[ $block_slug ][ $addressed[0] ], $change_data['trait'] );
+							$row = array_merge( $sheet[ $block_slug ][ $addressed[0] ], $change_data['trait'] );
+							if ( isset( $row['alternates'] ) ) {
+								$row['alternates'] = Power_Levels::prune_choices( (array) $row['alternates'], (int) ( $row['level'] ?? 0 ) );
+								if ( $row['alternates'] === [] ) {
+									unset( $row['alternates'] );
+								}
+							}
+							$sheet[ $block_slug ][ $addressed[0] ] = $row;
 						}
 					}
 				}
@@ -1327,7 +1345,8 @@ class Change_Engine {
 
 	/**
 	 * The number of Virtue (or similar) dots a `spent_from` block's trait spends, when the trait names a real pick at
-	 * a real rank - `null` for anything else, so the caller knows there is nothing to spend or free.
+	 * a real rank - `null` for anything else, and for a family that declares `spends_virtue: false`, so the caller knows
+	 * there is nothing to spend or free.
 	 *
 	 * @param object|null          $definition
 	 * @param array<string,mixed>  $trait
@@ -1349,7 +1368,7 @@ class Change_Engine {
 				break;
 			}
 		}
-		if ( $family === null ) {
+		if ( $family === null || ( $family->spends_virtue ?? true ) === false ) {
 			return null;
 		}
 		foreach ( (array) ( $family->elder ?? [] ) as $rank_name => $picks ) {

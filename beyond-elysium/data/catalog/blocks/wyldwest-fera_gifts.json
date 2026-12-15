@@ -213,6 +213,140 @@
             }
           ]
         }
+      },
+      {
+        "name": "Ananasi",
+        "category_values": {
+          "species": "Ananasi"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Eyes of the Umbra",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 121"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Leap of the Hunter",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 121"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gaia's Hidden Ways",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 122"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Still as Stone",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 122"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Mold the Spirit",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 122"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Bastet",
+        "category_values": {
+          "species": "Bastet"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Coyote's Tongue",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 28"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Stone Belly",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 28"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Great Peace",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 29"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Sky Father's Anger",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 29"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Walk Unseen",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 29"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Bringer of Winds",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Frontier Secrets, pg. 29"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Gurahl",
+        "category_values": {
+          "species": "Gurahl"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ride the Storm",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 127"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Anchor the Umbral Den",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: The Wild West Companion, pg. 127"
+            }
+          ]
+        }
       }
     ]
   }

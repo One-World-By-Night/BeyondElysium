@@ -69,6 +69,14 @@
 	font-size: 0.85rem;
 }
 
+.be-trait-panel__alternates {
+	margin: 0;
+	padding: 0 0 0 16px;
+	list-style: none;
+	color: var(--be-gray-6);
+	font-size: 0.85rem;
+}
+
 .be-trait-panel .be-trait-panel__close.be-trait-panel__close,
 .be-trait-panel .be-trait-panel__link.be-trait-panel__link {
 	min-height: 44px;

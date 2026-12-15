@@ -6,7 +6,7 @@ use BeyondElysium\Services\Catalog_Labels;
 use PHPUnit\Framework\TestCase;
 
 /**
- * Every name the shipped catalog gives a section, a creation rule, a pool or a template has a line in the strings file,
+ * Every name the shipped catalog gives a section, a creation rule, a pool, a template or a General block has a line in the strings file,
  * and the file is exactly what its generator writes.
  */
 class CatalogLabelStringsTest extends TestCase {
@@ -60,6 +60,15 @@ class CatalogLabelStringsTest extends TestCase {
 				}
 				$this->assertArrayHasKey( $section['title'], self::$strings, "{$file} titles a section \"{$section['title']}\" with no line." );
 			}
+		}
+	}
+
+	public function test_every_general_block_name_has_a_line(): void {
+		$files = glob( BE_PLUGIN_DIR . 'data/catalog/blocks/general-*.json' ) ?: [];
+		$this->assertCount( 4, $files );
+		foreach ( $files as $file ) {
+			$name = json_decode( (string) file_get_contents( $file ), true )['name'] ?? '';
+			$this->assertArrayHasKey( $name, self::$strings, basename( $file ) . " names a block \"{$name}\" with no line." );
 		}
 	}
 

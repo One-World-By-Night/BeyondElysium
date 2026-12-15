@@ -23,8 +23,10 @@
     {
       "key": "wooden-stake",
       "name": "Wooden Stake",
+      "name_pt": "Estaca de Madeira",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Short" } ],
@@ -33,13 +35,16 @@
         "availability": [ { "name": "Any" } ],
         "powers": "Staking"
       },
+      "description": "<p>Though fairly humble in origin, these simple weapons have done in countless bloodsuckers and other monsters for centuries, and many imbued become quite familiar with them early on in their career.</p>",
       "source": { "book": "Laws of the Night Revised Edition", "code": "WW05013", "page": 206 }
     },
     {
       "key": "club",
       "name": "Club",
+      "name_pt": "Porrete",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Clumsy" } ],
@@ -47,6 +52,7 @@
         "damage_amount": 1,
         "availability": [ { "name": "Any" } ]
       },
+      "description": "<p>This can be anything from a chair leg to a length of pipe.</p>",
       "source": { "book": "Laws of the Night Revised Edition", "code": "WW05013", "page": 206 }
     },
     {
@@ -54,6 +60,7 @@
       "name": "Ax",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Clumsy" } ],
@@ -67,8 +74,10 @@
     {
       "key": "fencing-blades",
       "name": "Fencing Blades",
+      "name_pt": "Lâminas de Esgrima",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Fragile" } ],
@@ -82,8 +91,10 @@
     {
       "key": "longbow",
       "name": "Longbow",
+      "name_pt": "Arco Longo",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Ranged",
         "bonus": 6,
         "negatives": [ { "name": "Fragile" }, { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -98,8 +109,10 @@
     {
       "key": "rifle",
       "name": "Rifle",
+      "name_pt": "Fuzil",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -113,8 +126,10 @@
     {
       "key": "shotgun",
       "name": "Shotgun",
+      "name_pt": "Espingarda",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -128,8 +143,10 @@
     {
       "key": "ballistic-vest",
       "name": "Ballistic Vest",
+      "name_pt": "Colete balístico",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Modern",
         "level": 2,
@@ -142,15 +159,17 @@
     {
       "key": "reinforced-bulletproof-vest",
       "name": "Reinforced (Bulletproof) Vest",
+      "name_pt": "Colete reforçado (à prova de balas)",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Modern",
         "level": 3,
         "negatives": [ { "name": "Heavy" }, { "name": "Clumsy" } ],
         "availability": [ { "name": "Police 5, or Underworld 4" } ]
       },
-      "description": "Health Levels: 3.",
+      "description": "<p>Health Levels: 3.</p><p>The favored type of armor for military personnel and law enforcement officers expecting dangerous situations, these vests provide excellent protection, even stopping many types of small-arms fire.</p>",
       "source": { "book": "Laws of the Night Revised Edition", "code": "WW05013", "page": 208 }
     }
   ]

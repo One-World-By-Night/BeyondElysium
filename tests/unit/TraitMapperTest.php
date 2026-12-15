@@ -292,6 +292,21 @@ class TraitMapperTest extends TestCase {
 		$this->assertSame( 'elder', $result['tier'] );
 	}
 
+	public function test_a_named_alternate_resolves_like_a_named_rung_at_its_rungs_tier(): void {
+		$block = $this->tiered_power_block();
+		$block->definition->powers[0]->levels[1]->alternates = [ (object) [ 'power_name' => 'Hide of Stone', 'aliases' => [ 'Stone Hide' ] ] ];
+
+		$result = Trait_Mapper::resolve_tiered_power_trait( 'Fortitude: Hide of Stone (basic)', '1', $block );
+		$this->assertSame( 'exact', $result['outcome'] );
+		$this->assertSame( 'Fortitude', $result['family'] );
+		$this->assertSame( 'Hide of Stone', $result['power_name'] );
+		$this->assertSame( 'basic', $result['tier'] );
+
+		$aliased = Trait_Mapper::resolve_tiered_power_trait( 'Fortitude: Stone Hide', '1', $block );
+		$this->assertSame( 'exact', $aliased['outcome'] );
+		$this->assertSame( 'Hide of Stone', $aliased['power_name'] );
+	}
+
 	public function test_a_second_distinct_elder_pick_in_the_same_family_also_resolves(): void {
 		// A character can hold several Elder-and-above picks in the same family at once.
 		$result = Trait_Mapper::resolve_tiered_power_trait(

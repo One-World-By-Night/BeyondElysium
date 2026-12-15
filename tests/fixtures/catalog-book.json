@@ -2,6 +2,8 @@
 	{ "source": "GVM: Merits; met-mechanics.csv: OWbN Ventrue Packet", "book": "OWbN Ventrue Packet" },
 	{ "source": "met-mechanics.csv: Guide to the Low Clans", "book": "Guide to the Low Clans" },
 	{ "source": "GVM: Abilities; met-mechanics.csv: Laws of the Night Revised", "book": "Laws of the Night Revised" },
+	{ "source": "MET-Mechanics.xlsx, General row: Laws of the Wyld West", "book": "Laws of the Wyld West" },
+	{ "source": "MET-Mechanics.xlsx, General row: Laws of the Hunt; Laws of the Hunt Player's Guide", "book": "Laws of the Hunt" },
 	{ "source": "OWBN Fallen Genre Packet (2021)", "book": "OWBN Fallen Genre Packet (2021)" },
 	{ "source": "DA Core", "book": "DA Core" },
 	{ "source": "Clanbook: Nosferatu Revised", "book": "Clanbook: Nosferatu Revised" },
@@ -14,6 +16,8 @@
 	{ "source": "Mage", "book": null },
 	{ "source": "Fera, Werewolf", "book": null },
 	{ "source": "Mortal, Changeling, Demon, Fera, Kuei-Jin, Mage, Mummy, Vampire", "book": null },
+	{ "source": "MET-Mechanics.xlsx, Vampire row: Laws of the Night Revised", "book": "Laws of the Night Revised" },
+	{ "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East, pg. 112; Kindred of the East Players Guide", "book": "Laws of the East, pg. 112" },
 	{ "source": "", "book": null },
 	{ "source": null, "book": null }
 ]

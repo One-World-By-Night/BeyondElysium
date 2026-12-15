@@ -18,121 +18,1179 @@
     "allow_custom": true,
     "allow_multiples": false,
     "negative": true,
+    "includes": [
+      "general-flaws"
+    ],
     "items": [
-      { "name": "Bad Liar", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Bully", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Children", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Chronic Pessimist", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Chronically Late", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Chronically Shy", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Clannish Family", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Collaborator", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Crude", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Cultural Snob", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Defensive", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Eccentric Appearance", "cost": "1", "tier": null, "group": "Social", "subgroup": null, "note": "cannot be taken with the Everyman Background or the Forgettable Merit" },
-      { "name": "Gambling Addict", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Ghoulish Sense of Humor", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Icy Demeanor", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Impractical Dresser", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Insensitive", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Intolerant Neighbors", "cost": "1", "tier": null, "group": "Social", "subgroup": null, "note": "cannot be taken with the Vibrant Neighborhood Merit or the Roots Background" },
-      { "name": "Misinformed", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Mistaken Identity", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Needy Friends", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "No Internet Access", "cost": "0", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "No Phone", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Nonconfrontational", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Poor Online Demeanor", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Shadowy Past", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Socially Oblivious", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Speech Impediment", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Stubborn", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Superstitious", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Trusting", "cost": "1", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Abusive Partner", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Compulsive Liar", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Conspicuous Consumer", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Dogged by Fringe Media", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Foreigner", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Honest to a Fault", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Infamy", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Lustful", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Monstrous Connections", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Nosy Neighbors", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Poor Judge of Character", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Stalked", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Technophobe", "cost": "2", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Moneygrubbing", "cost": "3", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Wavering Faith", "cost": "3", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Criminal Entanglements", "cost": "4", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Unlucky", "cost": "4", "tier": null, "group": "Social", "subgroup": null, "note": "cannot be taken with the Lucky Merit or the Innocence edge Fool's Luck" },
-      { "name": "Pacifist", "cost": "5", "tier": null, "group": "Social", "subgroup": null },
-      { "name": "Allergies", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Arthritic", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Color Blind", "cost": "1-2", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Distinguishing Characteristic", "cost": "1-2", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Heavy Sleeper", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Lazy", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Low Alcohol Tolerance", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Motion Sickness", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "No Sense of Smell/Taste", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Nonswimmer", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Poor Eyesight", "cost": "1 or 3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Poor Hearing", "cost": "1 or 3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Sickly", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Vice", "cost": "1-3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Youthful Appearance", "cost": "1", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Disfigured", "cost": "2", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Insomniac", "cost": "2", "tier": null, "group": "Physical", "subgroup": null, "note": "cannot be taken with the Endurance Ability or the Vigilance edge" },
-      { "name": "Low Pain Tolerance", "cost": "2", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Old Injury", "cost": "2", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Poor Night Vision", "cost": "2", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Short", "cost": "2", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Crippled Limb", "cost": "3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Deformity", "cost": "3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Elderly", "cost": "3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Shaky Hands", "cost": "3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Missing Eye", "cost": "3", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Child", "cost": "4", "tier": null, "group": "Physical", "subgroup": null, "note": "must also take the Short Flaw" },
-      { "name": "Chronic Illness", "cost": "4", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Deaf", "cost": "4", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Mute", "cost": "4", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Blind", "cost": "6", "tier": null, "group": "Physical", "subgroup": null },
-      { "name": "Medicated", "cost": "1-5", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Nightmares", "cost": "1", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "No Sense of Direction", "cost": "1", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Poor Sense of Time", "cost": "1", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Short Temper", "cost": "1", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Terrible With Names", "cost": "1", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Absent-Minded", "cost": "2", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Attention-Deficit Disorder", "cost": "2", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Dyslexic", "cost": "2", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Eating Disorder", "cost": "2", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Language Barrier", "cost": "2-3", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Overconfident", "cost": "2", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Faint of Heart", "cost": "3", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Incompetent", "cost": "3", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Low Self-Esteem", "cost": "3", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Slow Learner", "cost": "3", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Weak-Willed", "cost": "3", "tier": null, "group": "Mental", "subgroup": null, "note": "requires a Willpower rating higher than six" },
-      { "name": "Amnesia", "cost": "4", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Depression", "cost": "4", "tier": null, "group": "Mental", "subgroup": null, "note": "cannot be taken with the derangement Manic-Depression" },
-      { "name": "Illiterate", "cost": "4", "tier": null, "group": "Mental", "subgroup": null },
-      { "name": "Immature/Old Before Your Time", "cost": "2 or 4", "tier": null, "group": "Aptitude", "subgroup": null },
-      { "name": "Political Extremist", "cost": "1", "tier": null, "group": "Legal", "subgroup": null },
-      { "name": "Revoked Driver's License", "cost": "1", "tier": null, "group": "Legal", "subgroup": null },
-      { "name": "Sunday Driver", "cost": "1", "tier": null, "group": "Legal", "subgroup": null },
-      { "name": "Criminal Record", "cost": "2", "tier": null, "group": "Legal", "subgroup": null },
-      { "name": "Probation", "cost": "2", "tier": null, "group": "Legal", "subgroup": null },
-      { "name": "Illegal Immigrant", "cost": "3", "tier": null, "group": "Legal", "subgroup": null },
-      { "name": "Wanted by Law Enforcement", "cost": "3", "tier": null, "group": "Legal", "subgroup": null },
-      { "name": "Audit", "cost": "1", "tier": null, "group": "Economic", "subgroup": null },
-      { "name": "Demanding Career", "cost": "2", "tier": null, "group": "Economic", "subgroup": null },
-      { "name": "Primary Breadwinner", "cost": "2", "tier": null, "group": "Economic", "subgroup": null },
-      { "name": "Uninsured", "cost": "2", "tier": null, "group": "Economic", "subgroup": null },
-      { "name": "Alimony Payments", "cost": "3", "tier": null, "group": "Economic", "subgroup": null },
-      { "name": "Homeless", "cost": "4", "tier": null, "group": "Economic", "subgroup": null }
+      {
+        "name": "Bad Liar",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Bully",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Children",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Chronic Pessimist",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Chronically Late",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Chronically Shy",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Clannish Family",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Collaborator",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Crude",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Cultural Snob",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Defensive",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Eccentric Appearance",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null,
+        "note": "cannot be taken with the Everyman Background or the Forgettable Merit"
+      },
+      {
+        "name": "Gambling Addict",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Ghoulish Sense of Humor",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Icy Demeanor",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Impractical Dresser",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Insensitive",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Intolerant Neighbors",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null,
+        "note": "cannot be taken with the Vibrant Neighborhood Merit or the Roots Background"
+      },
+      {
+        "name": "Misinformed",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Mistaken Identity",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Needy Friends",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "No Internet Access",
+        "cost": "0",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "No Phone",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Nonconfrontational",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Poor Online Demeanor",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Shadowy Past",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Socially Oblivious",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Speech Impediment",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Stubborn",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Superstitious",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Trusting",
+        "cost": "1",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Abusive Partner",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Compulsive Liar",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Conspicuous Consumer",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Dogged by Fringe Media",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Foreigner",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Honest to a Fault",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Infamy",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Lustful",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Monstrous Connections",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Nosy Neighbors",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Poor Judge of Character",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Stalked",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Technophobe",
+        "cost": "2",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Moneygrubbing",
+        "cost": "3",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Wavering Faith",
+        "cost": "3",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Criminal Entanglements",
+        "cost": "4",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Unlucky",
+        "cost": "4",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null,
+        "note": "cannot be taken with the Lucky Merit or the Innocence edge Fool's Luck"
+      },
+      {
+        "name": "Pacifist",
+        "cost": "5",
+        "tier": null,
+        "group": "Social",
+        "subgroup": null
+      },
+      {
+        "name": "Allergies",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Arthritic",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Color Blind",
+        "cost": "1-2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Distinguishing Characteristic",
+        "cost": "1-2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Heavy Sleeper",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Lazy",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Low Alcohol Tolerance",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Motion Sickness",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "No Sense of Smell/Taste",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Nonswimmer",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Poor Eyesight",
+        "cost": "1 or 3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Poor Hearing",
+        "cost": "1 or 3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Sickly",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Vice",
+        "cost": "1-3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Youthful Appearance",
+        "cost": "1",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Disfigured",
+        "cost": "2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Insomniac",
+        "cost": "2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null,
+        "note": "cannot be taken with the Endurance Ability or the Vigilance edge"
+      },
+      {
+        "name": "Low Pain Tolerance",
+        "cost": "2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Old Injury",
+        "cost": "2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Poor Night Vision",
+        "cost": "2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Short",
+        "cost": "2",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Crippled Limb",
+        "cost": "3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Deformity",
+        "cost": "3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Elderly",
+        "cost": "3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Shaky Hands",
+        "cost": "3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Missing Eye",
+        "cost": "3",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Child",
+        "cost": "4",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null,
+        "note": "must also take the Short Flaw"
+      },
+      {
+        "name": "Chronic Illness",
+        "cost": "4",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Deaf",
+        "cost": "4",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Mute",
+        "cost": "4",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Blind",
+        "cost": "6",
+        "tier": null,
+        "group": "Physical",
+        "subgroup": null
+      },
+      {
+        "name": "Medicated",
+        "cost": "1-5",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Nightmares",
+        "cost": "1",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "No Sense of Direction",
+        "cost": "1",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Poor Sense of Time",
+        "cost": "1",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Short Temper",
+        "cost": "1",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Terrible With Names",
+        "cost": "1",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Absent-Minded",
+        "cost": "2",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Attention-Deficit Disorder",
+        "cost": "2",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Dyslexic",
+        "cost": "2",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Eating Disorder",
+        "cost": "2",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Language Barrier",
+        "cost": "2-3",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Overconfident",
+        "cost": "2",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Faint of Heart",
+        "cost": "3",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Incompetent",
+        "cost": "3",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Low Self-Esteem",
+        "cost": "3",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Slow Learner",
+        "cost": "3",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Weak-Willed",
+        "cost": "3",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null,
+        "note": "requires a Willpower rating higher than six"
+      },
+      {
+        "name": "Amnesia",
+        "cost": "4",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Depression",
+        "cost": "4",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null,
+        "note": "cannot be taken with the derangement Manic-Depression"
+      },
+      {
+        "name": "Illiterate",
+        "cost": "4",
+        "tier": null,
+        "group": "Mental",
+        "subgroup": null
+      },
+      {
+        "name": "Immature/Old Before Your Time",
+        "cost": "2 or 4",
+        "tier": null,
+        "group": "Aptitude",
+        "subgroup": null
+      },
+      {
+        "name": "Political Extremist",
+        "cost": "1",
+        "tier": null,
+        "group": "Legal",
+        "subgroup": null
+      },
+      {
+        "name": "Revoked Driver's License",
+        "cost": "1",
+        "tier": null,
+        "group": "Legal",
+        "subgroup": null
+      },
+      {
+        "name": "Sunday Driver",
+        "cost": "1",
+        "tier": null,
+        "group": "Legal",
+        "subgroup": null
+      },
+      {
+        "name": "Criminal Record",
+        "cost": "2",
+        "tier": null,
+        "group": "Legal",
+        "subgroup": null
+      },
+      {
+        "name": "Probation",
+        "cost": "2",
+        "tier": null,
+        "group": "Legal",
+        "subgroup": null
+      },
+      {
+        "name": "Illegal Immigrant",
+        "cost": "3",
+        "tier": null,
+        "group": "Legal",
+        "subgroup": null
+      },
+      {
+        "name": "Wanted by Law Enforcement",
+        "cost": "3",
+        "tier": null,
+        "group": "Legal",
+        "subgroup": null
+      },
+      {
+        "name": "Audit",
+        "cost": "1",
+        "tier": null,
+        "group": "Economic",
+        "subgroup": null
+      },
+      {
+        "name": "Demanding Career",
+        "cost": "2",
+        "tier": null,
+        "group": "Economic",
+        "subgroup": null
+      },
+      {
+        "name": "Primary Breadwinner",
+        "cost": "2",
+        "tier": null,
+        "group": "Economic",
+        "subgroup": null
+      },
+      {
+        "name": "Uninsured",
+        "cost": "2",
+        "tier": null,
+        "group": "Economic",
+        "subgroup": null
+      },
+      {
+        "name": "Alimony Payments",
+        "cost": "3",
+        "tier": null,
+        "group": "Economic",
+        "subgroup": null
+      },
+      {
+        "name": "Homeless",
+        "cost": "4",
+        "tier": null,
+        "group": "Economic",
+        "subgroup": null
+      },
+      {
+        "name": "Nervous Condition",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Broken Health",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Nemesis",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Phobia, Mild",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Hunt; Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Phobia, Severe",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Hunt; Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Hemophilia",
+        "cost": "4",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Religious Hysteria",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: OWbN Hunter Inquisition Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Paradise Lost",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: OWbN Hunter Inquisition Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Mentor's Resistant",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Hunt Player's Guide, pg. 103",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "No Sense of Taste",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning, pg. 173",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Agency Outsider",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Project Twilight, pg. 21",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Blasphemous Tongue",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 169",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Bureaucratic Vendetta",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Project Twilight, pg. 21",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Dark Heritage",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: The Inquisition, pg. 60",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Disreputable Cenacle",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: The Inquisition, pg. 60",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Female",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Project Twilight, pg. 22",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "God's Judgment",
+        "cost": "2-5",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 169",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Minority",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Project Twilight, pg. 22",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Reformed Heretic",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 169",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Religious Heritage",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 167",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Sickened by the Flesh",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 167",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Siege Mentality",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Project Twilight, pg. 20",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Starving",
+        "cost": "4",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Charnel Houses of Europe The Shoah, pg. 119",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Tainted Humors",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Charnel Houses of Europe The Shoah, pg. 119",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Weak Lungs",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 167",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Worship Obsession",
+        "cost": "1-4",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 167",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
     ]
   }
 }

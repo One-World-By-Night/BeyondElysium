@@ -272,6 +272,9 @@ class Catalog_Controller extends Base_Controller {
 			case Catalog_Entry::STALE:
 				return $this->error( 'entry_changed', __( 'Someone changed this since you opened it.', 'beyond-elysium' ), 409 );
 			case Catalog_Entry::EXISTS:
+				if ( 'included' === $detail ) {
+					return $this->error( 'entry_exists', __( 'The General group already offers an entry with that name to this creature type. Change it there.', 'beyond-elysium' ), 409 );
+				}
 				return 'power_name' === $detail
 					? $this->error( 'entry_exists', __( 'Two powers in this family have the same name.', 'beyond-elysium' ), 409 )
 					: $this->error( 'entry_exists', __( 'An entry with that name is already there.', 'beyond-elysium' ), 409 );

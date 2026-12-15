@@ -227,8 +227,7 @@ import type {
 	BoonLedgerParams,
 	LocationLink,
 	LocationLinkLabel,
-	CatalogItemEntry,
-	CatalogBookRef,
+	CatalogItemPage,
 } from '../types/world';
 import type {
 	ImportPreview,
@@ -478,13 +477,18 @@ export const schemaBlocks = {
 		} ),
 
 	/**
-	 * Fetches a single schema block by slug.
+	 * Fetches a single schema block by slug; with `own`, its own entries alone, without those of the blocks it includes.
 	 */
-	get: ( slug: string, gameSlug?: string ): Promise< SchemaBlock > =>
+	get: (
+		slug: string,
+		gameSlug?: string,
+		own = false
+	): Promise< SchemaBlock > =>
 		apiFetch( {
-			path: `${ BASE }/schema-blocks/${ slug }${
-				gameSlug ? `?game_slug=${ encodeURIComponent( gameSlug ) }` : ''
-			}`,
+			path: `${ BASE }/schema-blocks/${ slug }${ toQuery( {
+				game_slug: gameSlug || undefined,
+				own: own || undefined,
+			} ) }`,
 		} ),
 
 	/**
@@ -502,15 +506,19 @@ export const schemaBlocks = {
 		} ),
 
 	/**
-	 * Updates a chronicle's schema block by slug: its own, or its copy of the book's.
+	 * Updates a chronicle's schema block by slug: its own, or its copy of the book's. With `own`, the block comes back
+	 * with its own entries alone.
 	 */
 	update: (
 		slug: string,
 		data: UpdateSchemaBlockRequest,
-		gameSlug: string
+		gameSlug: string,
+		own = false
 	): Promise< SchemaBlock > =>
 		apiFetch( {
-			path: `${ BASE }/${ gameSlug }/schema-blocks/${ slug }`,
+			path: `${ BASE }/${ gameSlug }/schema-blocks/${ slug }${ toQuery( {
+				own: own || undefined,
+			} ) }`,
 			method: 'PUT',
 			data,
 		} ),
@@ -1909,15 +1917,19 @@ export const dataManagement = {
 export const itemsCatalog = {
 	/**
 	 * Lists the declared, read-only item catalog - any signed-in account, book data only - filtered by a name search,
-	 * a book slug, and an item type.
+	 * a book slug, an item type, a kind and a creature type (`none` for the items that need none), one page at a time.
 	 */
 	list: (
 		options: {
 			search?: string;
 			book?: string;
 			itemType?: string;
+			itemKind?: string;
+			creatureType?: string;
+			page?: number;
+			perPage?: number;
 		} = {}
-	): Promise< { items: CatalogItemEntry[]; books: CatalogBookRef[] } > => {
+	): Promise< CatalogItemPage > => {
 		const params = new URLSearchParams();
 		if ( options.search ) {
 			params.set( 'search', options.search );
@@ -1927,6 +1939,18 @@ export const itemsCatalog = {
 		}
 		if ( options.itemType ) {
 			params.set( 'item_type', options.itemType );
+		}
+		if ( options.itemKind ) {
+			params.set( 'item_kind', options.itemKind );
+		}
+		if ( options.creatureType ) {
+			params.set( 'creature_type', options.creatureType );
+		}
+		if ( options.page ) {
+			params.set( 'page', String( options.page ) );
+		}
+		if ( options.perPage ) {
+			params.set( 'per_page', String( options.perPage ) );
 		}
 		const query = params.toString();
 		return apiFetch( {

@@ -9,6 +9,16 @@ return [
 	'item'     => [
 		'item_type'      => 'string',
 		'item_subtype'   => 'string',
+		// The kind an item is filed under (Item_Catalog::KINDS) and the creature type that needs it, when one does.
+		'item_kind'      => 'string',
+		'creature_type'  => 'string',
+		// The tribe, breed, House or faction an item belongs to, its book category, what it needs, the cost a book
+		// prints for it, and the other books that print it.
+		'affiliation'    => 'string',
+		'item_group'     => 'string',
+		'prerequisites'  => 'string',
+		'book_cost'      => 'string',
+		'printed_in'     => 'string',
 		'level'          => 'int',
 		'bonus'          => 'int',
 		'damage_type'    => 'string',

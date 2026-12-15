@@ -19,7 +19,12 @@
     "has_specializations": false,
     "negative": false,
     "flat_cost": false,
-    "categories": ["Chi Rites", "Individual Rites", "Social Rites", "Rites of Wind and Water"],
+    "categories": [
+      "Chi Rites",
+      "Individual Rites",
+      "Social Rites",
+      "Rites of Wind and Water"
+    ],
     "items": [
       {
         "name": "Trace the Dragon's Blood",
@@ -34,7 +39,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 1 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 1
+          }
         ]
       },
       {
@@ -50,7 +59,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 1 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 1
+          }
         ]
       },
       {
@@ -66,7 +79,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 2 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 2
+          }
         ]
       },
       {
@@ -82,7 +99,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 2 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 2
+          }
         ]
       },
       {
@@ -98,7 +119,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 3 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 3
+          }
         ]
       },
       {
@@ -114,7 +139,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 3 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 3
+          }
         ]
       },
       {
@@ -130,7 +159,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 1 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 1
+          }
         ]
       },
       {
@@ -146,7 +179,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 1 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 1
+          }
         ]
       },
       {
@@ -162,7 +199,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 2 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 2
+          }
         ]
       },
       {
@@ -178,7 +219,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 1 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 1
+          }
         ]
       },
       {
@@ -194,7 +239,11 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 1 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 1
+          }
         ]
       },
       {
@@ -210,8 +259,1230 @@
         "reason": null,
         "approval_by_value": [],
         "prerequisites": [
-          { "block_slug": "kueijin-backgrounds", "power": "Rites", "min_level": 2 }
+          {
+            "block_slug": "kueijin-backgrounds",
+            "power": "Rites",
+            "min_level": 2
+          }
         ]
+      },
+      {
+        "name": "Binding Goods",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 1",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Blood Preservation",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 1",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Facing the Dynastic Way",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 1",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Speak through the Tongue of the Dragon",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 1",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Asserting the Heavenly Privilege of Yang Demon Command",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Assume the Greater Mask",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Awakening the Greater Jade",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Awakening the Lesser Jade",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Beckoning the Unrighteous Spirit",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Bone Oil Kiss",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Branding the Criminal",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Center the Demon",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Centipede’s Lucrative Channels",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Commune with Itugen",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Commune with Tengri",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Digesting the Feast",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Donning the Flawless Mask",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Donning the Necklace of Skulls",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Dragon Scours the Shadows",
+        "cost": "6",
+        "tier": "advanced",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Dream of the Suffocating Cat",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Ebon Wardings",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Embracing the Little Death",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Fabrication of Elemental Instrument",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Gather the Broken Mask",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Gracious Acceptance of the Most Revered Lotus Blossom Gift",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Greeting the Sun",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Harmony with the Night",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Honor the Second Breath",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Prayer for Taking a Life",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Reflecting the Inner Face",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Rite of Giving Birth",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Rite of Greater Inauspicious Object",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Rite of Little Inauspicious Object",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Rite of the Gracious Courier",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Ritual of a Thousand Cuts",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Savage Joss",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Scarlet Dam",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Sense of the Ger",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Sense the Earth’s Sickness",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Strength of the Herd",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Ashes of the Phoenix",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Black Silken Pouch",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Deceptive Jade Chains of Yin Demon Command",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Earth’s Embrace",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Folding Lotus",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Gentle Repose",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Mark of Judgment",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Scarlet Silk Leash of Yang Spirit Binding",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Thousand Eyed Sorcerer",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Voice that Compels Truth",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Walk the Spirit Path",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Wear the Lesser Mask",
+        "cost": null,
+        "tier": null,
+        "group": "Category 2",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Bakemono Rite",
+        "cost": null,
+        "tier": null,
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Eating the Scorpion",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Inquisition of the Prying Magistrate",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Memories of Torments Unexperienced",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Mist of the Lotus",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Reading the Leaves of Wisdom",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Rite of Beseeching Remembrance",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Ritual of the Invisible Mask",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Shitting Down the Dragon’s Neck",
+        "cost": "6",
+        "tier": "advanced",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Shroud over Death",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Speak with Local Beasts",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Stoking the Demon’s Fury",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Ritual of Guarded Alliance",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Ritual of the Black Peony",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Tithing to the Ancestor",
+        "cost": "2",
+        "tier": "basic",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Wisdom of the Spirit Ways",
+        "cost": "6",
+        "tier": "advanced",
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Conciliatory Doorway Ritual",
+        "cost": "1",
+        "tier": null,
+        "group": "Category 3",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": "Level on the sheet: Level 0",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Crowning the Ancestor",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Embracing the True Death",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Memorial to the Merciless Ministers",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Purifications of Rice and Garlic",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Reeds in the Cycle of Seasons",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Inauspicious Gate",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Welcoming the Penangallan",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Breathing Mask",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": "Level on the sheet: Expert",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Righteous Hunt",
+        "cost": null,
+        "tier": null,
+        "group": "Category 4",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": "Level on the sheet: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Loose the Wandering Spirit",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": "Category 2 and 4",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Ritual of Heavenly Defilement",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": "Category 2 and 4",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Encircle",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Strengthening the Crab’s Shell",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Awakening the True Jade",
+        "cost": "6",
+        "tier": "advanced",
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: OWbN Kuei-jin Genre Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Growing the Ancestor",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Blood & Silk, pg. 97",
+        "note": "Level on the sheet: 7 (Master)",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Pact of Ebony and Scalet Jade",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: 1000 Hells, pg. 113",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Inauspicious Object",
+        "cost": "4",
+        "tier": "intermediate",
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Devil Tigers, pg. 59",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Ritual for Giving Birth",
+        "cost": "2",
+        "tier": "basic",
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: KoE Thrashing Dragons, pg. 64",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
       }
     ]
   }

@@ -246,6 +246,34 @@
         ]
       },
       {
+        "name": "Dawn’s Light",
+        "cost": "9",
+        "tier": null,
+        "group": "Devils",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": "Prerequisites: Primary Lore: Lore of the Celestials •••; Secondary Lore: Lore of Humanity ••, Lore of Light •",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Hope’s True Flame",
+        "cost": "16",
+        "tier": null,
+        "group": "Devils",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": "Prerequisites: Primary Lore: Lore of the Celestials ••; Secondary Lore: Lore of Flame ••, Lore of Longing ••, Lore of Radiance ••",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Micarael's Sight",
         "cost": "4",
         "tier": null,
@@ -700,6 +728,20 @@
         ]
       },
       {
+        "name": "Hunter’s Byway",
+        "cost": "9",
+        "tier": null,
+        "group": "Malefactors",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": "Prerequisites: Primary Lore: Lore of Paths ••; Secondary Lore: Lore of the Firmament ••, Lore of the Realms ••",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Hadrisel's Libration",
         "cost": "3",
         "tier": null,
@@ -992,6 +1034,20 @@
         ]
       },
       {
+        "name": "Storm’s Fury",
+        "cost": "22",
+        "tier": null,
+        "group": "Defilers",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": "Prerequisites: Primary Lore: Lore of Storms ••••; Secondary Lore: Lore of the Firmament •••; Lore of the Winds ••; Lore of Humanity ••",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Shooting Star",
         "cost": "7",
         "tier": null,
@@ -1179,6 +1235,20 @@
             "min_level": 5
           }
         ]
+      },
+      {
+        "name": "Centarnel’s Portal",
+        "cost": "6",
+        "tier": null,
+        "group": "Fiends",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": "Prerequisites: Primary Lore: Lore of Portals •••; Secondary Lore: Lore of the Forge •••",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
       },
       {
         "name": "Beast Tongue",
@@ -1694,6 +1764,20 @@
         ]
       },
       {
+        "name": "Haven’s Peace",
+        "cost": "17",
+        "tier": null,
+        "group": "Slayers",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": "Prerequisites: Primary Lore: Lore of Storms ••••; Secondary Lore: Lore of the Spirit •••, Lore of the Earth ••••",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Citadel",
         "cost": "11",
         "tier": null,
@@ -1773,6 +1857,34 @@
             "min_level": 2
           }
         ]
+      },
+      {
+        "name": "Profane Passing",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Infernalism Packet",
+        "note": "Level on the sheet: 5 (Advanced)",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Pyre of the Profane",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Infernalism Packet",
+        "note": "Level on the sheet: 5 (Advanced)",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
       }
     ]
   }

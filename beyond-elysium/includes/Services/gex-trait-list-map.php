@@ -108,7 +108,7 @@ return [
 		'Status'      => [ 'outcome' => 'sheet_block', 'block_slug' => 'kueijin-status', 'backfill' => true ],
 		'Guanxi'      => [ 'outcome' => 'sheet_block', 'block_slug' => 'kueijin-guanxi', 'backfill' => true ],
 		'Disciplines' => [ 'outcome' => 'sheet_block', 'block_slug' => 'kueijin-disciplines' ],
-		'Rites'       => [ 'outcome' => 'preserve_as_note' ],
+		'Rites'       => [ 'outcome' => 'sheet_block', 'block_slug' => 'kueijin-rites', 'backfill' => true ],
 	],
 
 	'various' => [

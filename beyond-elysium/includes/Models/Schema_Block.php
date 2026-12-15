@@ -4,6 +4,7 @@ namespace BeyondElysium\Models;
 
 use BeyondElysium\Database\Fork_Merge;
 use BeyondElysium\Database\Manager;
+use BeyondElysium\Services\Block_Includes;
 use BeyondElysium\Services\Catalog_Translator;
 
 defined( 'ABSPATH' ) || exit;
@@ -29,6 +30,16 @@ class Schema_Block {
 	 * @return object|null
 	 */
 	public static function find_by_slug( string $slug ) {
+		return self::with_includes( self::own_by_slug( $slug ), '' );
+	}
+
+	/**
+	 * find_by_slug() without the entries of the blocks it includes.
+	 *
+	 * @param string $slug
+	 * @return object|null
+	 */
+	private static function own_by_slug( string $slug ) {
 		$row = Manager::get_row(
 			'SELECT * FROM ' . Manager::table( 'schema_blocks' ) . " WHERE slug = %s AND game_slug = ''",
 			$slug
@@ -58,8 +69,20 @@ class Schema_Block {
 	 * @return object|null
 	 */
 	public static function find_for_game( string $slug, string $game_slug = '' ) {
+		return self::with_includes( self::find_own_for_game( $slug, $game_slug ), $game_slug );
+	}
+
+	/**
+	 * The chronicle's own copy of a block, else the book's, with its own entries alone: none of the blocks it includes
+	 * are merged in. What a writer reads before saving the block whole.
+	 *
+	 * @param string $slug
+	 * @param string $game_slug
+	 * @return object|null
+	 */
+	public static function find_own_for_game( string $slug, string $game_slug = '' ) {
 		if ( $game_slug === '' ) {
-			return self::find_by_slug( $slug );
+			return self::own_by_slug( $slug );
 		}
 
 		$table = Manager::table( 'schema_blocks' );
@@ -72,7 +95,7 @@ class Schema_Block {
 			return self::decode_definition( $row );
 		}
 
-		return self::find_by_slug( $slug );
+		return self::own_by_slug( $slug );
 	}
 
 	/**
@@ -97,7 +120,7 @@ class Schema_Block {
 			return self::decode_definition( $existing_fork );
 		}
 
-		$global = self::find_by_slug( $slug );
+		$global = self::own_by_slug( $slug );
 		if ( ! $global ) {
 			return null;
 		}
@@ -134,11 +157,11 @@ class Schema_Block {
 	 * @return object|null
 	 */
 	public static function find( int $id ) {
-		$row = Manager::get_row(
+		$row = self::decode_definition( Manager::get_row(
 			'SELECT * FROM ' . Manager::table( 'schema_blocks' ) . ' WHERE id = %d',
 			$id
-		);
-		return self::decode_definition( $row );
+		) );
+		return self::with_includes( $row, (string) ( $row->game_slug ?? '' ) );
 	}
 
 	/**
@@ -148,6 +171,16 @@ class Schema_Block {
 	 * @return array<int,object>
 	 */
 	public static function all( array $args = [] ): array {
+		return self::with_includes_all( self::all_own( $args ), '' );
+	}
+
+	/**
+	 * all() without the entries of the blocks each includes.
+	 *
+	 * @param array<string,mixed> $args
+	 * @return array<int,object>
+	 */
+	private static function all_own( array $args ): array {
 		global $wpdb;
 		$table = Manager::table( 'schema_blocks' );
 		// Global/system catalog only.
@@ -232,14 +265,24 @@ class Schema_Block {
 	 *
 	 * @param array<string,mixed> $args
 	 * @param string              $game_slug
+	 * @param bool                $own       Each block's own entries alone, none of the blocks it includes.
 	 * @return array<int,object>
 	 */
-	public static function all_for_game( array $args, string $game_slug ): array {
-		$blocks = self::all( $args );
-		if ( $game_slug === '' ) {
-			return $blocks;
+	public static function all_for_game( array $args, string $game_slug, bool $own = false ): array {
+		$blocks = self::all_own( $args );
+		if ( $game_slug !== '' ) {
+			$blocks = self::substitute_forks( $blocks, $game_slug );
 		}
+		return $own ? $blocks : self::with_includes_all( $blocks, $game_slug );
+	}
 
+	/**
+	 * The blocks with a chronicle's own copies in place of the book's of the same slug.
+	 *
+	 * @param array<int,object> $blocks
+	 * @return array<int,object>
+	 */
+	private static function substitute_forks( array $blocks, string $game_slug ): array {
 		global $wpdb;
 		$table = Manager::table( 'schema_blocks' );
 		$forks = $wpdb->get_results(
@@ -265,9 +308,10 @@ class Schema_Block {
 	 *
 	 * @param string[] $section_types
 	 * @param string   $game_slug
+	 * @param bool     $own           Each block's own entries alone, none of the blocks it includes.
 	 * @return array<int,object>
 	 */
-	public static function all_for_game_by_types( array $section_types, string $game_slug ): array {
+	public static function all_for_game_by_types( array $section_types, string $game_slug, bool $own = false ): array {
 		global $wpdb;
 		$table = Manager::table( 'schema_blocks' );
 
@@ -279,7 +323,7 @@ class Schema_Block {
 		$blocks = array_map( [ self::class, 'decode_row' ], $globals );
 
 		if ( $game_slug === '' ) {
-			return $blocks;
+			return $own ? $blocks : self::with_includes_all( $blocks, '' );
 		}
 
 		$forks = $wpdb->get_results( $wpdb->prepare(
@@ -297,7 +341,7 @@ class Schema_Block {
 			}
 		}
 
-		return $blocks;
+		return $own ? $blocks : self::with_includes_all( $blocks, $game_slug );
 	}
 
 	/**
@@ -305,9 +349,10 @@ class Schema_Block {
 	 *
 	 * @param string[] $section_types
 	 * @param string   $game_slug
+	 * @param bool     $own           Each block's own entries alone, none of the blocks it includes.
 	 * @return array<int,object>
 	 */
-	public static function forks_for_game_by_types( array $section_types, string $game_slug ): array {
+	public static function forks_for_game_by_types( array $section_types, string $game_slug, bool $own = false ): array {
 		if ( $game_slug === '' || $section_types === [] ) {
 			return [];
 		}
@@ -320,7 +365,8 @@ class Schema_Block {
 			array_merge( [ $game_slug ], $section_types )
 		) ) ?: [];
 
-		return array_map( [ self::class, 'decode_row' ], $rows );
+		$blocks = array_map( [ self::class, 'decode_row' ], $rows );
+		return $own ? $blocks : self::with_includes_all( $blocks, $game_slug );
 	}
 
 	/**
@@ -331,6 +377,16 @@ class Schema_Block {
 	 * @return array<string,object> Keyed by slug.
 	 */
 	public static function find_by_slugs( array $slugs ): array {
+		return self::with_includes_all( self::own_by_slugs( $slugs ), '' );
+	}
+
+	/**
+	 * find_by_slugs() without the entries of the blocks each includes.
+	 *
+	 * @param array<int,string> $slugs
+	 * @return array<string,object> Keyed by slug.
+	 */
+	private static function own_by_slugs( array $slugs ): array {
 		if ( empty( $slugs ) ) {
 			return [];
 		}
@@ -359,9 +415,9 @@ class Schema_Block {
 	 * @return array<string,object> Keyed by slug.
 	 */
 	public static function find_by_slugs_for_game( array $slugs, string $game_slug = '' ): array {
-		$base = self::find_by_slugs( $slugs );
+		$base = self::own_by_slugs( $slugs );
 		if ( $game_slug === '' || empty( $slugs ) ) {
-			return $base;
+			return self::with_includes_all( $base, '' );
 		}
 
 		global $wpdb;
@@ -376,7 +432,7 @@ class Schema_Block {
 			$row          = self::decode_row( $row );
 			$base[ $row->slug ] = $row;
 		}
-		return $base;
+		return self::with_includes_all( $base, $game_slug );
 	}
 
 	/**
@@ -392,7 +448,7 @@ class Schema_Block {
 
 		$definition = $data['definition'] ?? null;
 		if ( is_array( $definition ) || is_object( $definition ) ) {
-			$definition = Catalog_Translator::strip( $definition );
+			$definition = Block_Includes::strip( Catalog_Translator::strip( $definition ) );
 		}
 
 		$insert = [
@@ -439,7 +495,7 @@ class Schema_Block {
 		}
 
 		if ( isset( $update['definition'] ) && ( is_array( $update['definition'] ) || is_object( $update['definition'] ) ) ) {
-			$update['definition'] = Catalog_Translator::strip( $update['definition'] );
+			$update['definition'] = Block_Includes::strip( Catalog_Translator::strip( $update['definition'] ) );
 		}
 
 		if ( $game_slug !== '' && isset( $update['definition'] ) ) {
@@ -499,7 +555,7 @@ class Schema_Block {
 		if ( ! $row ) {
 			return null;
 		}
-		if ( ! self::find_by_slug( $slug ) ) {
+		if ( ! self::own_by_slug( $slug ) ) {
 			return null;
 		}
 
@@ -573,7 +629,7 @@ class Schema_Block {
 		$table = Manager::table( 'schema_blocks' );
 		return $wpdb->query( $wpdb->prepare(
 			"UPDATE {$table} SET definition = %s, fork_changes = %s, updated_at = %s, version = version + 1 WHERE id = %d AND game_slug <> ''",
-			wp_json_encode( $definition ),
+			wp_json_encode( Block_Includes::strip( $definition ) ),
 			wp_json_encode( $changes ),
 			current_time( 'mysql' ),
 			$id
@@ -820,6 +876,122 @@ class Schema_Block {
 		}
 
 		return array_map( 'strval', array_keys( array_filter( $own + $shared ) ) );
+	}
+
+	/**
+	 * A block with the entries of every block its definition includes beneath its own: the chronicle's copy of each
+	 * included block when it has one, else the book's. A name the chronicle's copy of this block records as removed is
+	 * not taken from an included block. An included block's own includes are not followed.
+	 *
+	 * @param object|null $block     A decoded row.
+	 * @param string      $game_slug The chronicle reading it; '' for the book.
+	 * @return object|null
+	 */
+	private static function with_includes( $block, string $game_slug ) {
+		if ( ! is_object( $block ) || ! isset( $block->definition ) || ! is_object( $block->definition ) ) {
+			return $block;
+		}
+		$slugs = Block_Includes::slugs( $block->definition );
+		if ( $slugs === [] ) {
+			return $block;
+		}
+
+		$own_slug = (string) ( $block->slug ?? '' );
+		$included = [];
+		foreach ( $slugs as $slug ) {
+			$other = $slug === $own_slug ? null : self::find_own_for_game( $slug, $game_slug );
+			if ( $other && isset( $other->definition ) && is_object( $other->definition ) ) {
+				$included[ $slug ] = $other->definition;
+			}
+		}
+
+		$left_out = [];
+		if ( (string) ( $block->game_slug ?? '' ) !== '' ) {
+			$copy     = self::as_array( $block->definition );
+			$changes  = self::recorded_changes( $block->fork_changes ?? null, self::under_for_game( $own_slug, (string) ( $block->game_slug ?? '' ) ), $copy );
+			$left_out = Fork_Merge::removed_names( $changes, $copy, Block_Includes::LIST );
+		}
+
+		$block->definition = Block_Includes::merge( $block->definition, $included, $left_out );
+		return $block;
+	}
+
+	/**
+	 * with_includes() over a list or map of blocks, keeping its keys.
+	 *
+	 * @param array<int|string,object> $blocks
+	 * @return array<int|string,object>
+	 */
+	private static function with_includes_all( array $blocks, string $game_slug ): array {
+		foreach ( $blocks as $key => $block ) {
+			$blocks[ $key ] = self::with_includes( $block, $game_slug ) ?? $block;
+		}
+		return $blocks;
+	}
+
+	/**
+	 * The definition beneath a chronicle's copy of a block, with the book's entries of every block it includes beneath
+	 * the book's own: what a change the chronicle made is compared with.
+	 *
+	 * @param string $slug
+	 * @param string $game_slug
+	 * @return array<string,mixed>
+	 */
+	public static function beneath_for_game( string $slug, string $game_slug ): array {
+		$under = self::under_for_game( $slug, $game_slug );
+		$slugs = Block_Includes::slugs( $under );
+		if ( $slugs === [] ) {
+			return $under;
+		}
+		$included = [];
+		foreach ( $slugs as $other ) {
+			$book = $other === $slug ? null : self::own_by_slug( $other );
+			if ( $book && isset( $book->definition ) && is_object( $book->definition ) ) {
+				$definition = $book->definition;
+				Catalog_Translator::strip( $definition );
+				$included[ $other ] = $definition;
+			}
+		}
+		$merged = Block_Includes::merge( (object) json_decode( (string) wp_json_encode( $under ) ), $included );
+		return self::as_array( Block_Includes::strip_marks( $merged ) );
+	}
+
+	/**
+	 * The slugs of the blocks a chronicle reads (its own copy of each, else the book's) that include a block, in slug
+	 * order.
+	 *
+	 * @param string $slug
+	 * @param string $game_slug The chronicle; '' for the book.
+	 * @return string[]
+	 */
+	public static function including( string $slug, string $game_slug ): array {
+		global $wpdb;
+		$table = Manager::table( 'schema_blocks' );
+		$rows  = $wpdb->get_results(
+			$wpdb->prepare(
+				"SELECT slug, game_slug, definition FROM {$table} WHERE ( game_slug = '' OR game_slug = %s ) AND definition LIKE %s",
+				$game_slug,
+				'%' . $wpdb->esc_like( '"includes"' ) . '%'
+			)
+		) ?: [];
+
+		$read = [];
+		foreach ( $rows as $row ) {
+			$key = (string) $row->slug;
+			if ( isset( $read[ $key ] ) && '' === (string) $row->game_slug ) {
+				continue;
+			}
+			$read[ $key ] = json_decode( (string) $row->definition );
+		}
+
+		$slugs = [];
+		foreach ( $read as $key => $definition ) {
+			if ( $key !== $slug && in_array( $slug, Block_Includes::slugs( $definition ), true ) ) {
+				$slugs[] = (string) $key;
+			}
+		}
+		sort( $slugs );
+		return $slugs;
 	}
 
 	/**

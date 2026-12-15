@@ -23,166 +23,218 @@
     {
       "key": "the-armoire-of-abiele",
       "name": "The Armoire of Abiele",
+      "name_pt": "O Armário de Abiele",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Weaver Spirits",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 2 } ],
         "powers": "Abiele Dumont, a 19th-century fashion designer, created this classic French armoire to ensure she was always appropriately dressed in the latest fashion and had everything she would ever need to wear. Whispering a simple request into the keyhole activates the Fylfot, and the owner may then open the armoire doors to find the perfect outfit. The clothing is always made of finely woven silk, fits perfectly, and is appropriate for male or female attire - exactly like having one's own private Hollywood dresser. The armoire itself is a massive piece of ornate furniture standing nearly seven feet tall, four feet wide and two and a half feet deep, constructed of the richest, deepest mahogany, and is cumbersome and quite heavy."
       },
+      "description": "<p>Abiele Dumont, a 19th-century fashion designer would never go out over- or underdressed. She created this classic French armoire to ensure she was always appropriately dressed in the latest fashion and had everything she would ever need to wear. Whispering a simple request into the keyhole of the armoire activates the Fylfot and then the owner may open the armoire doors to find the perfect outfit.</p><p>The clothing is always made of finely woven silk (lending credence to the theory that spider-spirits weave each outfit and fill the entire armoire), fits perfectly and is appropriate for male or female attire. It is exactly like having one’s own private Hollywood dresser.</p><p>The armoire itself is a massive piece of ornate furniture standing nearly seven feet tall, four feet wide and two and a half feet deep. It appears to constructed of the richest, deepest mahogany and is cumbersome and quite heavy.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 87 }
     },
     {
       "key": "arnochs-bait",
       "name": "Arnoch's Bait",
+      "name_pt": "Isca de Arnoch",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Hunting, Entrancement",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 3 } ],
         "powers": "Arnoch the spider was always hungry and too impatient to hunt, so he created the right bait to lure his food to him. This enchanted tin looks like an antique snuff tin and allows the user to withdraw a small piece of bait that looks and tastes like whatever the target enjoys. To activate, the Ananasi places the item on a solid surface in front of himself and asks for anything he can see to come and pick it up; the target loses all control of their actions and must come pick up the bait. The Ananasi must spend the required Gnosis to activate it; the target makes a Static Test against Willpower to resist, with a tie allowing a retest and a Willpower expenditure canceling it outright. Only one piece of bait can be drawn from the tin per day; a new piece takes a full 24 hours to create."
       },
+      "description": "<p>Arnoch the spider was always hungry and was too impatient to make the effort to hunt. Some of those who knew him claimed he was lazy. He wanted his food to come to him, so he created the right bait to lure his food to him. Arnoch’s Bait is actually an enchanted tin, and looks like an antique snuff tin. The tin allows the user to withdraw a small piece of bait that looks identical to a lemon-drop. The bait attracts any food in the area that the Ananasi can see. The bait is quite edible and tastes exactly like whatever the target enjoys, from the lemon-drop the bait resembles to excrement, depending on the target’s personal taste. To activate the Fylfot, the Ananasi places the item on a solid surface in front of himself and asks for anything that he can see (and eat) to come and pick it up. For that brief moment, the target loses all control of their actions and must come pick up the bait. What occurs after the bait is grabbed up and eaten is up to the Ananasi.</p><p>The Ananasi must activate the fetish by spending the required Gnosis. The target must do a Static Test against Willpower to resist. A tie allows the user to retest using an appropriate retest and the target may expend a Willpower to cancel it. Failure of the test means the bait lures them in and they pick it up. Only one piece of bait can be drawn from the tin a day; it takes a full 24 hours for the box to create a new piece of bait.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 88 }
     },
     {
       "key": "caens-lace-kerchief",
       "name": "Caen's Lace Kerchief",
+      "name_pt": "Lenço de Renda de Caen",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Healing, Camouflage",
         "level": 2,
         "tempers": [ { "name": "Gnosis", "count": 4 } ],
         "powers": "A Welsh dandy bound a spirit into an openwork lace handkerchief to hide his feeding, since Ananasi cannot heal the wounds they inflict by feeding on humans. Placed over the skin of a victim before biting through the lace's holes, it leaves the puncture wound healed almost instantly rather than marked; if placed on an already-opened wound, the handkerchief becomes bloodstained instead. The character must attack through the lace - if he breaks the lace or tears the fabric, the Fylfot loses its enchantment until repaired, and if the Ananasi fails a Simple Test to bite through the open spaces, the Fylfot does not work and the lace is damaged (half damage on a tie). Any attack made through the lace heals when the kerchief is removed, leaving no visible wound even though fangs still cause aggravated damage underneath."
       },
+      "description": "<p>This is what happens when a vain Ananasi feeds for pleasure more than for need. A Welsh dandy bound a spirit into an openwork lace handkerchief to hide his actions. Ananasi cannot heal the wounds inflicted on humans by feeding on them, so Caen had to create something to preserve the Laws of Ananasa. Necessity is the mother of invention, even for Ananasi.</p><p>When placed over the skin of a victim, if an Ananasi bites through the lace, it will not leave a mark and will apparently heal the puncture wound almost instantly. The owner need not do anything special to activate this Fylfot, but he must place the handkerchief over the skin before biting and must bite through the holes in the fabric. If the fetish is placed on an already opened wound, all that will happen is that the handkerchief will become bloodstained.</p><p>The character must attack through the lace; if he accidentally breaks the lace or tears the fabric then the Fylfot loses its enchantment until repaired. The holes in the lace are only small enough for small puncturing objects such as fangs, screwdrivers and awls. To use this item correctly, a simple test must be done to see if the Ananasi bites through the open spaces in the lace. If the Ananasi fails the test, the Fylfot does not work and the lace is damaged. In event of a tie, one pediapalp hit the lace and the damage incurred by the wound is halved. Any attack made through the lace heals when the kerchief is removed, however, any health levels of damage from the attack remain, even if there is no “wound” that can be seen. The surface of the bitten skin looks normal and is healed; however, looks are deceiving and fangs still cause aggravated damage.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 88 }
     },
     {
       "key": "the-ruby-eye-of-tomas",
       "name": "The Ruby Eye of Tomas",
+      "name_pt": "O Olho de Rubi de Tomas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Wisdom, Knowledge, Vision",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 4 } ],
         "powers": "This smooth-cut ruby, about half an inch in diameter and set into rings, necklaces, brooches, scepters or even reportedly a laser, grants limited clairvoyant vision - seeing through the gem is like viewing the world from inside a glass bubble in a 360-degree arc, tinted red, with no sound carried through it. The owner must stare into a mirror to activate the fetish, which then lets him link with the gem and look around any given area within a mile as if he were in the room himself. Many attempts to recreate this Fylfot have failed; only one genuine Ruby Eye is proven to have ever existed, though fakes circulate among collectors of enchanted items."
       },
+      "description": "<p>The creator of this Fylfot bragged, “The eyes of Tomas are everywhere.” It is quite possible he lied, as only known Ruby Eye is proven to have ever existed. However, there have been many attempts to recreate this Fylfot (all have failed). There are several fakes about to be eagerly snatched up by anything that collects enchanted items. This gem grants limited clairvoyant vision, permitting an Ananasi to see things from a distance. The gem itself appears to be a smooth-cut ruby about a half an inch in diameter. It has been set into rings, necklaces, brooches, scepters, and reportedly even a laser, but regardless of its setting, the Eye of Tomas has always worked flawlessly.</p><p>The owner of the Eye is capable of seeing through the gem as if they were looking through a glass bubble in a 360-degree arc. It is exactly like viewing the world from inside a red crystal ball. Since the Eye is a ruby, the vision is tinted red. No sound is carried through the gem. The owner must stare into a mirror and activate the fetish; this allows him to link with the gem and look around any given area within a mile as if he were in the room himself.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 89 }
     },
     {
       "key": "the-music-box-of-chien-tu",
       "name": "The Music Box of Chien-Tu",
+      "name_pt": "A Caixa de Música de Chien-Tu",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Calm, Peace, Beauty",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "powers": "Chien-Tu Phillips created this Fylfot as his way of ensuring his sanity after growing up in a home filled with constant arguing. This small magical music box produces a calming, soothing song that fascinates anyone who hears it; when opened, all characters within a 15-foot radius must make a Static Willpower test or fall into a state of calm and relaxation, ceasing all hostilities while under its spell. It is powerful enough to quell the Rage of another Ovid or even a crazed Garou - against a Raging creature the Ananasi performs a Social Challenge, and success forces a Willpower test to see if the target falls under the music's effect, with a tie letting the Ananasi spend an additional Gnosis Trait for a retest."
       },
+      "description": "<p>Chien-Tu Phillips grew up in a home filled with the constant arguing of his parents. There was never any escape from their incessant bickering. However, Chien-Tu liked nothing more than peace and quiet. Once he went out on his own and found a quiet place, his true heritage was revealed to him, so he began the creation of this Fylfot. This Fylfot was his way of ensuring his sanity.</p><p>This small magical music box creates a calm, soothing song that fascinates anyone who hears it. This musical trinket produces music that calms even the most raging beast. When the music box is opened, all characters within a 15- foot radius must make a Static Willpower test or fall into a state of calm and relaxation. Characters affected by the music cannot act out of anger and cease all hostilities while under its spell.</p><p>The music is powerful enough to quell the Rage of the other Ovid or even a crazed Garou. In the event that the targeted creatures have Rage, the Ananasi must perform a simple Social Challenge. With a success, the target loses a temporary Rage Trait and must do a simple Willpower test to see if he falls under the effects of the soothing music. Failure means that the creature remains unaffected by the softly tinkling sounds of the music box. In event of a tie, the Ananasi may spend an additional Gnosis Trait for a retest.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 89 }
     },
     {
       "key": "piccolas-picture-frame",
       "name": "Piccola's Picture Frame",
+      "name_pt": "Moldura de Piccola",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Mistrust, Wisdom, Love",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "Rena Piccola, an idealistic and insanely jealous Ananasi, created this large wall frame to keep track of her lover at all times. When a well-crafted and accurate image of a single person is placed in the frame and hung on a wall, the owner may stare at it while concentrating on the person pictured, triggering a Gnosis versus Willpower challenge (a Simple Test comparing total Traits) between the Ananasi and the target; the Ananasi winning means the target is observed, the target winning means the Ananasi fails and knows it, and a tie is resolved by comparing each party's Traits directly. On success the werespider gets a mental image of where the pictured character is and what they are doing, including a name if the location has one, though the frame carries no sound and only a vague impression of any conversation. If more than one person appears in the image, the Fylfot simply does not work."
       },
+      "description": "<p>By Ananasi standards, this Fylfot was developed for trivial reasons, but this item is quite powerful, nonetheless. An idealistic Ananasi named Rena Piccola was very much a romantic at heart, despite her nature, and was also insanely jealous. She created this item to keep track of her lover at all times, lest he betray her.</p><p>This Fylfot is a large wall frame and when a well-crafted and accurate image of a person is placed in the frame, the owner of this Fylfot is able to learn the exact location of that person at all times. The image must be a painting, charcoal drawing, photograph or other likeness of the individual the owner is inquiring after. If there is more than one person in the image in the frame, this Fylfot simply does not work at all.</p><p>To use this item, the Ananasi places the image in the frame and then hangs the frame on a wall. He must them stare at it while concentrating on the person pictured. Then a Gnosis versus Willpower challenge between the Ananasi and the target must take place. The Ananasi player counts their total Gnosis Traits and uses them in a Simple Test and the defender uses his total Willpower Traits. If the Ananasi wins the Simple Test, the target is observed. If the target wins, the Ananasi fails and knows it. In the event of a tie, the Traits of the two parties are compared and the party with the higher Traits succeeds in either locating the target or not being watched by the Ananasi.</p><p>If successful, the werespider gets a mental image of where the pictured character is and what they are doing. They werespider doesn’t receive directions and a map to where they are exactly. At most, all they will get is information about the location from the mental image and possibly a name (not all locations have names; Bubba’s Bar does have a name, Nancy’s kitchen doesn’t have a name, and while a Sleep Time Inn does have a name, the bed in Room 138 of the No-Tell Motel does not). The frame cannot relay dialogue; the image is without sound, though the character may get a vague impression of what the conversation is about if the target is very engrossed in a conversation. Body language is a reliable clue. Overall, the information is moderately vague but includes enough details to make things interesting.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 90 }
     },
     {
       "key": "skeleton-closet-key",
       "name": "Skeleton Closet Key",
+      "name_pt": "Chave do Armário de Esqueletos",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Wisdom, Secrets, Hatred",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "This ordinary-looking old key of cured bone, allegedly around since the dawn of man, is the key to discovering the skeletons hidden in everybody's closet. Once an Ananasi bonds with it after two weeks of handling, anyone who subsequently holds the key is compelled to reveal a secret - the one thing they hold most closely, if the owner doesn't ask something more specific. The holder resists across three Simple Tests at a difficulty equal to the Ananasi owner's Gnosis: losing all three bares their deepest, darkest secret (Chantry locations, Garou battle plans, caern weaknesses and the like); losing only two tells a lesser but still damaging secret; losing just one surfaces minor gossip; winning all three resists the key's magic entirely. Many Anansi know of this Fylfot and avoid touching it; spending a Willpower Trait (up to two per game) permits one retest per Trait spent against its effect."
       },
+      "description": "<p>This horrible Fylfot is the key to discovering the skeletons hidden in everybody’s closet. This key, when held by someone, unlocks the dark closet and reveals the deepest secret within to the Key’s owner, whether the target is willing or not. No one knows who created the Skeleton Closet Key and many feel this item is too dangerous and frightening to own, let alone go near. Others spend their entire lives tracking down rumors about the enigmatic owner of this Fylfot and trying to understand its puzzles.</p><p>The Key looks like an ordinary old-fashioned key about five inches long and made of cured bone. No one can say what type of bone is it or who or what is belonged to, but it has allegedly been around since the dawn of man. Once an Ananasi has bonded with the key after two weeks of handling it, anyone who subsequently holds the key will reveal one secret to its owner. If the Key’s owner doesn’t ask directly, it will automatically reveal the one thing the target holds most closely and secret.</p><p>When anyone other than the key’s owner holds the key, her or she is compelled to tell a secret. A series of three simple tests (difficulty equal to the Ananasi owner’s Gnosis) are then performed to see how well the key-holder resists the lure of the key’s magic. If the key-holder loses all three tests, he falls victim to the key and bares his deepest, darkest, most feared secret. This sort of secret reveals Chantry locations, Garou battle plans, caern weaknesses, and Pentex plans and locations, things that are best kept to oneself on penalty of death. If the target loses only two tests, he will tell a secret to the owner, but not the deepest secret they know. This is a minor intrigue on par with which Garou broke the litany and the like. It is damaging stuff but not earth-shaking in its impact. With one loss of the three, the key-holder only reveals minor juicy gossip that could very easily be learned or may already be known. If the key-holder wins all the challenges, he resists the key’s magical effect and shares nothing, except maybe a comment such as, “interesting key, what’s it open?” and keeps his secrets to themselves.</p><p>Many Ananasi know of the existence of this Fylfot and avoid touching it at any cost. Willpower Traits may be spent to fight the Fylfot’s effect and the expenditure (with a maximum of two per game) permits one retest per Willpower Trait spent.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 90 }
     },
     {
       "key": "the-watch-of-second-sight",
       "name": "The Watch of Second Sight",
+      "name_pt": "O Relógio da Segunda Visão",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "item_subtype": "Paradox, Vision",
         "level": 5,
         "tempers": [ { "name": "Gnosis", "count": 8 } ],
         "powers": "This old pocketwatch with an elaborate brass inlay resembles an ordinary timepiece but traps a Paradox-spirit inside, rumored to allow the walls of reality to break down. Activating its inner workings lets only the watch's owner view recent events in the area, granting five minutes of vision. It can be a mystery-busting tool of the first order, and Storytellers are cautioned about how it enters their chronicles; the watch also keeps perfect time."
       },
+      "description": "<p>This Fylfot resembles an old pocketwatch with an elaborate inlay crafted in brass. By activating the watch’s inner workings, the owner can view recent events in the area. Rumor claims that the creator of the watch trapped a Paradox-spirit inside, which allows for the walls of reality to break down. Only the watch’s owner can activate the Fylfot, which grants five minutes of vision. Obviously, this can be a mystery-buster of the first water, and Storytellers are hereby cautioned about how this thing enters their chronicles. Oh, and the watch also keeps perfect time.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 91 }
     },
     {
       "key": "pipes-of-the-swarm",
       "name": "Pipes of the Swarm",
+      "name_pt": "Flautas do Enxame",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 2,
         "tempers": [ { "name": "Gnosis", "count": 4 } ],
         "powers": "Activating this fetish requires the expenditure of a Gnosis Trait. Its effects are identical to the Rite of the Swarm, summoning a swarm of rats and rat-spirits, save that the Ratkin need not give the spirits any justification."
       },
+      "description": "<p>Activating this fetish requires the expenditure of a Gnosis. The effects are identical to Rite of the Swarm, save that the Ratkin need not give justification to the spirits.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 195 }
     },
     {
       "key": "circular-saw-launcher",
       "name": "Circular Saw Launcher",
+      "name_pt": "Lançador de Serra Circular",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 2,
         "tempers": [ { "name": "Gnosis", "count": 5 } ],
         "bonus": 2,
         "powers": "One of the more popular weapons originally designed by the Ratkin Engineers, this device consists of plywood, a gun stock (or reasonable facsimile), several industrial-strength rubber bands, and a circular saw blade. When activated, it fires circular saw blades, propelling them in a method similar to the Gift Shadow Throw, and any damage it deals is aggravated."
       },
+      "description": "<p>One of the more popular weapons originally designed by the Ratkin Engineers. This device, which consists of plywood, a gun stock (or reasonable fascimile), several industrial strength rubber bands, and a circular saw blade. When activated, this weapon fires circular saw blades, propelling them in a method similar to the Gift Shadow Throw.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 196 }
     },
     {
       "key": "rat-mask",
       "name": "Rat Mask",
+      "name_pt": "Máscara de Rato",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 3,
         "tempers": [ { "name": "Gnosis", "count": 6 } ],
         "powers": "These valuable fetishes can only be used by Ratkin. When created, each mask - designed as a parody of a human or other creature - is given an archetypal name and a two- or three-word description of the type of person it represents, such as the Slack-jawed Yokel, the Hateful Neo-Nazi, or the Naive Schoolteacher. When activated, a Ratkin wearing the mask can pass herself off as that archetype so long as she can manage at least a minimally sufficient impersonation, and none will question her identity - except anyone with supernatural insight (vampiric Auspex, Spirit Sight and the like), who may make a Mental Challenge to see past the illusion if actively looking for the wearer's true identity."
       },
+      "description": "<p>These valuable fetishes can only be used by Ratkin. When created, these masks (which are designed as a parody of a human or other creature) are given an archetypal name, a two- or three-word description of the type of person it represents. Examples include the Slack-jawed Yokel, the Hateful Neo-Nazi, or the Naive Schoolteacher. When activated, a Ratkin wearing a mask can pass himself off as the archetype so long as he can do at least a minimally sufficient impersonation, and none will question his identity. The exception to this is anyone with any powers of supernatural insight (vampiric Auspex, Spirit Sight, etc.) Possession of such a power allows a Mental Challenge to see past the fetish’s illusion, should the possessor be actively looking for the mask wearer’s true identity.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 196 }
     },
     {
       "key": "nezumi-kite",
       "name": "Nezumi Kite",
+      "name_pt": "Pipa Nezumi",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 4,
         "tempers": [ { "name": "Gnosis", "count": 7 } ],
         "powers": "Originally developed by Japanese Ratkin, this item is invaluable for secret reconnaissance and a favored piece of equipment for Ratkin assassins lucky enough to possess one. It looks like nothing more than a bulky one-man kite until it takes to the air at night, when night-spirits cloak it from sight with a variant of the Ratkin Gift Cloak of Shadows and air-spirits keep it aloft no matter how inexperienced its flier. The kite is totally silent, can land anywhere, and can carry one Homid or three Rodens-form Ratkin - but it travels only as fast as a gentle breeze and cannot be used during the day."
       },
+      "description": "<p>This item, originally developed by Japanese Ratkin, is invaluable for secret reconnaissance and is a favored piece of equipment for those Ratkin assassins lucky enough to possess one. It looks like nothing more than a bulky one-man kite, at least until it takes to the air during night. In such circumstances, night-spirits will cloak it from sight with a variant of the Ratkin Gift Cloak of Shadows, and Air-spirits will keep it from falling no matter how inexperienced the Ratkin is at flying such contraptions. The kite is totally silent, capable of landing anywhere, and can carry one Homid or three Rodens form Ratkin. Unfortunately, it can only travel as fast as a gentle breeze, and can’t be used during the day.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 196 }
     },
     {
       "key": "mystery-machine",
       "name": "Mystery Machine",
+      "name_pt": "Máquina do Mistério",
       "object_type": "item",
       "properties": {
+        "item_kind": "Fetish",
+        "creature_type": "Fera",
         "item_type": "Fetish",
         "level": 5,
         "tempers": [ { "name": "Gnosis", "count": 8 } ],
         "powers": "These extremely rare fetishes were said to have originally been created by a Ratkin Shadow Seer who took the vehicle from a group of meddling kids who fancied themselves detectives of the supernatural. These vehicles get horrible gas mileage, look run-down and battered, and aren't any faster than an ordinary van of their type, but they are nonetheless the most valuable fetish any Ratkin could ever own, and Ratkin have been known to kill for one. Essentially a transportable Crash Space, it can run off pure Gnosis if necessary (one Gnosis per day of travel), and when activated it can travel with the effects of the Gift Silent Running up to three times per day, making tracking difficult if not impossible. The van is fully visible in the Umbra and can even be taken into it should the driver flash the high-beams - doing so while already in the Umbra brings the van back into the physical world. Activating the fetish gives the driver the Charm Ant Sense while driving in the Umbra, preventing him from getting lost. Two or three humans can sleep comfortably in the back, and it can fit plenty of rat-form wererats."
       },
+      "description": "<p>These extremely rare fetishes were said to have been originally created by a Ratkin Shadow Seer who took the vehicle he used from a group of meddling kids who fancied themselves detectives of the supernatural. These vehicles get horrible gas mileage, look run-down and battered, and aren’t any faster than an ordinary van of their type, but they’re nevertheless the most valuable fetish any Ratkin could ever own, and Ratkin have been known to kill for one.</p><p>Essentially, one of these fetishes is transportable Crash Space. It can run off of pure Gnosis if necessary — one Gnosis per day of travel — and when activated it can travel with the effects of the Gift Silent Running up to three times per day, making tracking difficult if not impossible. As with any Crash Space, Ratkin inside can meditate for Gnosis.</p><p>The van is fully visible in the Umbra, and can even be taken into the Umbra should the driver flash the high-beams (doing so while already in the Umbra will bring the van back into the physical world once again). By successfully activating the fetish, the driver effectively has the Charm Airt Sense while driving in the Umbra, preventing him from getting lost.</p><p>Two or three humans can sleep comfortably in the back of the van. It can fit plenty of rat-form wererats.</p>",
       "source": { "book": "Mind's Eye Theatre: Changing Breeds III", "code": "WW05034", "page": 196 }
     }
   ]

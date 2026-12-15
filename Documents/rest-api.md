@@ -33,9 +33,9 @@ Every route below is gated by exactly one WordPress capability (or, where noted,
 
 | Method | Path | Capability | Notes |
 |---|---|---|---|
-| GET | `/schema-blocks` | `be_view_characters` | List blocks |
+| GET | `/schema-blocks` | `be_view_characters` | List blocks; `?own=true` gives each block's own entries without the entries of the blocks it includes |
 | POST | `/schema-blocks` | `be_manage_games` | Refused `403 book_read_only`: the book is read-only; a chronicle creates its own blocks on its route below |
-| GET | `/schema-blocks/{slug}` | `be_view_characters` | Get one block; `?game_slug=` substitutes a chronicle's own fork if it has one |
+| GET | `/schema-blocks/{slug}` | `be_view_characters` | Get one block; `?game_slug=` substitutes a chronicle's own fork if it has one; `?own=true` gives the block's own entries without the entries of the blocks it includes (each merged entry carries `included_from`) |
 | PUT | `/schema-blocks/{slug}` | `be_manage_games` | Refused `403 book_read_only`; a request naming `?game_slug=` is `400 use_chronicle_route` |
 | DELETE | `/schema-blocks/{slug}` | `be_manage_games` | Refused `403 book_read_only` |
 | POST | `/{game_slug}/schema-blocks` | `be_manage_schemas` | Create a block of this chronicle's own, with no book beneath it. Its slug must be one no block uses |
@@ -367,7 +367,7 @@ A chronicle-less, book-sourced item list - one JSON file per rulebook, shipped w
 
 | Method | Path | Capability | Notes |
 |---|---|---|---|
-| GET | `/items/catalog` | `be_view_characters` | Not game-scoped - any signed-in account reads it. `{ items, books }`: `items` filtered by `search` (name substring, case-insensitive), `book` (a book's own slug, exact), and `item_type` (case-insensitive exact match against `properties.item_type`); each carries `key`, `name`, `object_type`, `description`, `properties`, `source { book, code, page }`, `book`, `book_slug`, and `book_ref` (`{book_slug}:{key}`, what `properties.book_ref` is stamped with once copied into a chronicle). `books` lists every book with at least one item, each `{slug, name}` |
+| GET | `/items/catalog` | `be_view_characters` | Not game-scoped - any signed-in account reads it. `{ items, books, total, page, per_page, item_types, kinds, creature_types }`: `items` filtered by `search` (name or Portuguese name substring, case-insensitive), `book` (a book's own slug, exact), `item_type` (case-insensitive exact match against `properties.item_type`), `item_kind` (one of Weapon, Armor, Equipment, Wonder, Relic, Talen, Treasure, Fetish, Spirit Charm) and `creature_type` (a creature type an item needs, or `none` for items that need none), in list order - kind, then items that need no creature type, then name - a page at a time (`page`, `per_page`, default 20, at most 100; `X-WP-Total` and `X-WP-TotalPages` headers); each carries `key`, `name`, `name_pt` where there is one, `object_type`, `description`, `properties`, `source { book, code?, page? }`, `book`, `book_slug`, and `book_ref` (`{book_slug}:{key}`, what `properties.book_ref` is stamped with once copied into a chronicle). `books` lists every book with at least one item, each `{slug, name}`; `item_types`, `kinds` and `creature_types` list what the whole catalog holds, for the filters |
 
 ## Attachments
 

@@ -34,6 +34,15 @@ export interface CompendiumItem {
 	prerequisites: Prerequisite[];
 }
 
+/**
+ * Another power a character may hold at a ladder level in place of the level's own.
+ */
+export interface CompendiumAlternate {
+	power_name: string;
+	power_name_pt: string | null;
+	description: string | null;
+}
+
 export interface CompendiumLevel {
 	level: number | null;
 	tier: string | null;
@@ -41,6 +50,7 @@ export interface CompendiumLevel {
 	power_name_pt: string | null;
 	cost: string | null;
 	description: string | null;
+	alternates: CompendiumAlternate[];
 }
 
 export interface CompendiumFamily {

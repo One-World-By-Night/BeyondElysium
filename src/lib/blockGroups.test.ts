@@ -429,3 +429,63 @@ describe( 'blockChoices', () => {
 		);
 	} );
 } );
+
+describe( 'a block other blocks include', () => {
+	function including( slug: string, name: string, includes: string[] ) {
+		return {
+			slug,
+			name,
+			definition: { includes },
+		} as unknown as SchemaBlock;
+	}
+
+	it( 'belongs to every creature type behind the blocks that include it', () => {
+		const withGeneral = [
+			including( 'vampire-abilities', 'Abilities', [
+				'general-abilities',
+			] ),
+			including( 'werewolf-abilities', 'Abilities', [
+				'general-abilities',
+			] ),
+			block( 'general-abilities', 'General Abilities' ),
+		];
+		expect(
+			creatureTypesOfBlock( stacks, withGeneral ).get(
+				'general-abilities'
+			)
+		).toEqual( [ 'Vampire', 'Werewolf' ] );
+
+		const groups = groupBlocksByCreatureType(
+			withGeneral,
+			stacks,
+			new Set( [ 'vampire', 'werewolf' ] ),
+			LABELS
+		);
+		expect(
+			groups
+				.find( ( g ) => g.label === 'Shared' )
+				?.blocks.map( ( b ) => b.slug )
+		).toEqual( [ 'general-abilities' ] );
+	} );
+
+	it( 'joins the one creature type that includes it', () => {
+		const withGeneral = [
+			including( 'vampire-abilities', 'Abilities', [
+				'general-abilities',
+			] ),
+			block( 'general-abilities', 'General Abilities' ),
+		];
+		const groups = groupBlocksByCreatureType(
+			withGeneral,
+			stacks,
+			new Set( [ 'vampire', 'werewolf' ] ),
+			LABELS
+		);
+		expect(
+			groups
+				.find( ( g ) => g.label === 'Vampire' )
+				?.blocks.map( ( b ) => b.slug )
+		).toContain( 'general-abilities' );
+		expect( groups.find( ( g ) => g.label === 'Other' ) ).toBeUndefined();
+	} );
+} );

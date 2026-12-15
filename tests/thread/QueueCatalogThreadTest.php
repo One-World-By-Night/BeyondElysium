@@ -341,7 +341,7 @@ class QueueCatalogThreadTest extends WP_UnitTestCase {
 		$offer = $this->queue_item( $id )->catalog_offer;
 
 		$this->assertSame( 'pick', $offer['kind'] );
-		$this->assertSame( [ 'basic', 'intermediate', 'advanced', 'legend' ], $offer['ranks'] );
+		$this->assertSame( [ 'basic', 'intermediate', 'advanced', 'elder', 'legend' ], $offer['ranks'] );
 	}
 
 	public function test_the_hst_ticks_a_new_gift_under_an_existing_family(): void {
@@ -371,7 +371,7 @@ class QueueCatalogThreadTest extends WP_UnitTestCase {
 		$no_rank = $this->edit( $id, [ 'price' => 3, 'fields' => $fields, 'catalog' => [] ] );
 		$this->assertSame( 'invalid_rank', $no_rank->as_error()->get_error_code() );
 
-		$wrong_rank = $this->edit( $id, [ 'price' => 3, 'fields' => $fields, 'catalog' => [ 'rank' => 'elder' ] ] );
+		$wrong_rank = $this->edit( $id, [ 'price' => 3, 'fields' => $fields, 'catalog' => [ 'rank' => 'master' ] ] );
 		$this->assertSame( 'invalid_rank', $wrong_rank->as_error()->get_error_code() );
 	}
 

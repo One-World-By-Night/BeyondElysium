@@ -2,11 +2,13 @@
 
 namespace BeyondElysium\Tests\Unit;
 
+use BeyondElysium\Services\Block_Includes;
 use PHPUnit\Framework\TestCase;
 
 /**
  * The Various creature type lists every other creature type's base power family, and its merged Abilities,
- * Backgrounds, Merits, Flaws and Tempers hold every name their source blocks do.
+ * Backgrounds, Merits, Flaws and Tempers hold every name their source blocks do, each list read as the plugin reads it,
+ * with the entries of the General block it includes.
  */
 class VariousCatalogTest extends TestCase {
 
@@ -50,6 +52,20 @@ class VariousCatalogTest extends TestCase {
 			}
 		}
 		return $slugs;
+	}
+
+	/**
+	 * A trait list's entries as the plugin reads them: its own, then the entries of each block it includes.
+	 *
+	 * @return array<int,array<string,mixed>>
+	 */
+	private static function read_items( string $slug ): array {
+		$own      = json_decode( (string) json_encode( self::blocks()[ $slug ]['definition'] ) );
+		$included = [];
+		foreach ( Block_Includes::slugs( $own ) as $other ) {
+			$included[ $other ] = json_decode( (string) json_encode( self::blocks()[ $other ]['definition'] ) );
+		}
+		return json_decode( (string) json_encode( Block_Includes::merge( $own, $included ) ), true )['items'];
 	}
 
 	private static function normalise( string $name ): string {
@@ -110,7 +126,7 @@ class VariousCatalogTest extends TestCase {
 	public function test_a_merged_list_holds_every_name_its_source_blocks_hold( string $merged, array $suffixes, array $extra ): void {
 		$expected = [];
 		foreach ( self::blocks() as $slug => $block ) {
-			if ( str_starts_with( $slug, 'various-' ) || $block['section_type'] !== 'trait_list' ) {
+			if ( str_starts_with( $slug, 'various-' ) || str_starts_with( $slug, 'general-' ) || $block['section_type'] !== 'trait_list' ) {
 				continue;
 			}
 			$is_source = in_array( $slug, $extra, true );
@@ -120,19 +136,20 @@ class VariousCatalogTest extends TestCase {
 			if ( ! $is_source ) {
 				continue;
 			}
-			foreach ( $block['definition']['items'] as $item ) {
+			foreach ( self::read_items( $slug ) as $item ) {
 				$expected[ self::normalise( $item['name'] ) ] = $item['name'];
 			}
 		}
 
+		$read = self::read_items( $merged );
 		$held = [];
-		foreach ( self::blocks()[ $merged ]['definition']['items'] as $item ) {
+		foreach ( $read as $item ) {
 			$held[ self::normalise( $item['name'] ) ] = $item['name'];
 		}
 
 		$this->assertSame( [], array_values( array_diff_key( $expected, $held ) ), "{$merged} lacks a source name: run python3 tools/catalog/build_various.py" );
 		$this->assertSame( [], array_values( array_diff_key( $held, $expected ) ), "{$merged} holds a name no source block does: run python3 tools/catalog/build_various.py" );
-		$this->assertCount( count( $held ), self::blocks()[ $merged ]['definition']['items'], "{$merged} lists a name twice" );
+		$this->assertCount( count( $held ), $read, "{$merged} lists a name twice" );
 	}
 
 	public function test_the_merged_tempers_hold_every_resource_pool_name(): void {
@@ -167,7 +184,7 @@ class VariousCatalogTest extends TestCase {
 		$names = static function ( string $slug ): array {
 			return array_map(
 				static fn( $item ) => $item['name'],
-				self::blocks()[ $slug ]['definition']['items']
+				self::read_items( $slug )
 			);
 		};
 		$this->assertContains( 'Academics', $names( 'various-abilities' ) );

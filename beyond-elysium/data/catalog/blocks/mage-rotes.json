@@ -156,6 +156,9 @@
             "power": "Mind",
             "min_level": 1
           }
+        ],
+        "aliases": [
+          "Akashic Cliff Notes"
         ]
       },
       {
@@ -3916,6 +3919,9 @@
             "power": "Time",
             "min_level": 2
           }
+        ],
+        "aliases": [
+          "Spoliatio Posterus ad Pensio Nam Nunc"
         ]
       },
       {
@@ -6821,6 +6827,9 @@
             "power": "Mind",
             "min_level": 2
           }
+        ],
+        "aliases": [
+          "Cool Glamor"
         ]
       },
       {
@@ -7851,6 +7860,9 @@
             "power": "Life",
             "min_level": 4
           }
+        ],
+        "aliases": [
+          "Dionysius' Gift"
         ]
       },
       {
@@ -12281,6 +12293,9 @@
             "power": "Mind",
             "min_level": 2
           }
+        ],
+        "aliases": [
+          "Morpheus' Kiss"
         ]
       },
       {
@@ -13086,6 +13101,9 @@
             "power": "Correspondence",
             "min_level": 3
           }
+        ],
+        "aliases": [
+          "Penance for the Siccari"
         ]
       },
       {
@@ -19335,6 +19353,6318 @@
             "block_slug": "mage-spheres",
             "power": "Prime",
             "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Rip the Man-Body",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension",
+        "note": "Level 3 — Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Deflect Bullets",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension",
+        "note": "Level 2 — Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Turn Invisible",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension",
+        "note": "Level 3 — Mind: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "At Ease",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Guide to the Traditions, pg. 280",
+        "note": "Level 2 — Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Fate Mark",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Guide to the Traditions, pg. 280",
+        "note": "Level 4 — Entropy: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Node Raider",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Guide to the Traditions, pg. 280",
+        "note": "Level 3 — Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Programmed Effect",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension, pg. 169",
+        "note": "Level 4 — Time: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Gilgul Rite",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Book of Secrets M20, pg. 220",
+        "note": "Entropy: Master, Mind: Master, Prime: Master, Spirit: Master, Life: Master, Forces: Disciple, Correspondence: Master; Entropy: Master, Mind: Master, Prime: Master, Spirit: Master, Life: Disciple, Forces: Disciple, Correspondence: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Sensing Akashak Karma",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 49",
+        "note": "Level 2 — Mind: Initiate, Spirit: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Eight Drunken Hisen",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 50",
+        "note": "Level 3 — Mind: Disciple, Entropy: Initiate, Life: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Gatha",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 51",
+        "note": "Level 2 — Mind: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Tsuiho",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 60",
+        "note": "Level 4 — Correspondence: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Ebon Dragon's Tide",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 67",
+        "note": "Level 4 — Entropy: Adept, Life: Disciple, Prime: Initiate, Matter: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Hua To's Cure",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 67",
+        "note": "Level 4 — Spirit: Adept, Prime: Initiate, Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Na Kua's Gift",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 67",
+        "note": "Level 3 — Matter: Disciple, Forces: Disciple, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Bless the Heavenly Flower",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 68",
+        "note": "Level 5 — Entropy: Master, Life: Adept, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Go Ti Ta",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Dragons of the East, pg. 68",
+        "note": "Level 4 — Life: Adept, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Capiche?",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Fallen Tower Las Vegas, pg. 119",
+        "note": "Mind: Initiate; Entropy: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Luck Be a Lady",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Fallen Tower Las Vegas, pg. 120",
+        "note": "Level 2 — Entropy: Apprentice, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Will it is Vegas",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Fallen Tower Las Vegas, pg. 121",
+        "note": "Level 3 — Mind: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Holes in the Desert",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Fallen Tower Las Vegas, pg. 121",
+        "note": "Level 1 — Matter: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Shield of Soul",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Forged by Dragon Fire, pg. 79; The Infinite Tapestry, pg. 183",
+        "note": "Level 3 — Prime: Disciple, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Leying of the Land",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 150",
+        "note": "Level 3 — Prime: Disciple, Matter: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Create Virtual Object",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 281",
+        "note": "Level 3 — Forces: Disciple, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Joshua's Goodbye",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 281",
+        "note": "Level 3 — Forces: Disciple, Entropy: Disciple, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Virtual Talisman Transmogrifcation",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 281",
+        "note": "Level 3 — Matter: Disciple, Prime: Disciple, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Wetware Entry",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 281",
+        "note": "Level 1 — Correspondence: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Create Daemon",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 282",
+        "note": "Level 4 — Spirit: Adept, Prime: Disciple, Forces: Initiate, Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "High Memory",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 282",
+        "note": "Level 3 — Mind: Disciple, Entropy: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Restrict Sector",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 282",
+        "note": "Level 4 — Mind: Adept, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Tag",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 282",
+        "note": "Level 3 — Prime: Disciple, Correspondence: Disciple, Mind: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Virtual Lockpick",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Chronicles 1, pg. 282",
+        "note": "Level 3 — Time: Disciple, Correspondence: Apprentice, Forces: Initiate, Mind: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Daedalus' Wings",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Sorcerer's Crusade, pg. 270",
+        "note": "Level 3 — Forces: Initiate, Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "St. Vitus' Kiss",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Sorcerer's Crusade, pg. 272",
+        "note": "Level 3 — Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Witch's Vengeance",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Sorcerer's Crusade, pg. 273",
+        "note": "Level 4 — Entropy: Adept, Life: Disciple, Correspondence: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Sense Space",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 157",
+        "note": "Level 2 — Correspondence: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Co-Locality Perception",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 158",
+        "note": "Level 3 — Correspondence: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Co-Locate Self",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 158",
+        "note": "Level 4 — Correspondence: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Seal Gate",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 158",
+        "note": "Level 3 — Correspondence: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Alter Self",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 169",
+        "note": "Level 3 — Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Transform Self",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 170",
+        "note": "Level 4 — Life: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Empower Self",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 175; Technocracy Assembled v. 1, pg. 187",
+        "note": "Level 1 — Mind: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Read Surface Thoughts",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 175",
+        "note": "Level 2 — Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Control Subconscious",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 176",
+        "note": "Level 5 — Mind: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Untether",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 176",
+        "note": "Level 5 — Mind: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Effuse Personal Quintessence",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 179",
+        "note": "Level 1 — Prime: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Activate Life",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 180",
+        "note": "Level 3 — Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Enchant Patterns",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 180",
+        "note": "Level 2 — Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Fuel Pattern",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 180",
+        "note": "Level 2 — Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Sublimate Quintessential Matter & Forces",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 180",
+        "note": "Level 3 — Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Summon Prime Weapon",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 180",
+        "note": "Level 2 — Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Create Node",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Create Soul Gem",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 4 — Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Create Soulflower",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Expel Base Energy from Life",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Expel Basic Energy from Matter & Forces",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 4 — Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Nullify Paradox",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Permanently Enchanct Life",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Permanently Enchant Matter & Forces",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 4 — Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Sublimate Quintessential Life",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 4 — Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Suffuse Life",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Suffuse Matter & Forces",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 4 — Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Tap Wellspring",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 181",
+        "note": "Level 4 — Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Bind Spirit",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 186",
+        "note": "Level 4 — Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Outward Journeys",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 187",
+        "note": "Level 5 — Spirit: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Time Immunity",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension, pg. 191",
+        "note": "Level 5 — Time: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Black Card",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension M20, pg. 601",
+        "note": "Level 2 — Correspondence: Initiate, Forces: Initiate, Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Hands of Death",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension M20, pg. 601",
+        "note": "Level 3 — Life: Disciple, Forces: Initiate, Entropy: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Little Black Box",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension M20, pg. 601",
+        "note": "Level 3 — Correspondence: Disciple, Forces: Initiate, Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Sanitize Evidence",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage the Ascension M20, pg. 603",
+        "note": "Level 4 — Matter: Initiate, Forces: Initiate, Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Accidental Overdose",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Outcasts, pg. 90",
+        "note": "Level 4 — Life: Adept, Matter: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Brittle Bone",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Outcasts, pg. 90",
+        "note": "Level 4 — Entropy: Adept, Life: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Talisman Tattoo",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Outcasts, pg. 91",
+        "note": "Level 4 — Matter: Adept, Life: Disciple, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Statistical Mathematics",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 48",
+        "note": "Level 2 — Entropy: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Audio Tap",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 48",
+        "note": "Level 1 — Forces: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Antinose",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 49",
+        "note": "Level 4 — Forces: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Smelt Primium",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 49",
+        "note": "Level 5 — Matter: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Social Science",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 49",
+        "note": "Level 2 — Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Rigid Schedule",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 49",
+        "note": "Level 1 — Time: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Unleash Nanobot Destruction",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 50",
+        "note": "Level 3 — Correspondence: Disciple, Entropy: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Emit Beam-Ray",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 50",
+        "note": "Level 3 — Forces: Disciple, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Craft Biomechanicism",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 50",
+        "note": "Level 5 — Matter: Master, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Attach Biomechanicisms",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 51",
+        "note": "Level 5 — Matter: Master, Life: Disciple, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Check the Corners",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 116",
+        "note": "Level 2 — Correspondence: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Dragnet",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 117",
+        "note": "Level 3 — Correspondence: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Create Drone",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 117",
+        "note": "Level 5 — Entropy: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Detect Reality Deviant",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 121",
+        "note": "Level 1 — Spirit: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Phone Tap",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 122",
+        "note": "Level 3 — Correspondence: Disciple, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Strengthen Gauntlet",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 122",
+        "note": "Level 4 — Spirit: Adept, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Pirated Media Blitz",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 122",
+        "note": "Level 4 — Mind: Adept, Correspondence: Disciple, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Destructive Paranoia",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 123",
+        "note": "Level 4 — Mind: Adept, Entropy: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Alter Paradigm",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 124",
+        "note": "Level 5 — Mind: Master, Entropy: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Life Sence",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 185",
+        "note": "Level 1 — Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Limited Grafting and Recombination",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 185",
+        "note": "Level 3 — Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Cloning / Shapeshifting",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 185",
+        "note": "Level 5 — Life: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Pattern Store",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 186",
+        "note": "Level 1 — Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Graft Alien Bio-Matter with Humans",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 186",
+        "note": "Level 4 — Life: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Move to Clone",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 187",
+        "note": "Level 5 — Mind: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Gene Scan",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 187",
+        "note": "Level 1 — Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Delete / Inert / Alter Gene",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 188",
+        "note": "Level 3 — Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Metabolic Mastery",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 189",
+        "note": "Level 5 — Life: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Enhance Drugs",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 189",
+        "note": "Level 2 — Life: Initiate, Matter: Initiate, Prime: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Create Mage Drugs",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 189",
+        "note": "Level 4 — Life: Initiate, Matter: Adept, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Create Primessence Drugs",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 189",
+        "note": "Level 3 — Life: Disciple, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Control Nerves",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 189",
+        "note": "Level 3 — Life: Disciple, Forces: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Nanotech Life Support",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 190",
+        "note": "Level 5 — Matter: Master, Forces: Disciple, Mind: Disciple, Prime: Initiate, Life: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Quintessence Net",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Technocracy Assembled v. 1, pg. 191",
+        "note": "Level 5 — Life: Initiate, Matter: Initiate, Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Spot the Sucker",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 152",
+        "note": "Life: Apprentice; Mind: Apprentice; Life: Apprentice, Entropy: Apprentice; Mind: Apprentice, Entropy: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "The Art of Seduction",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 152",
+        "note": "Mind: Initiate; Mind: Initiate, Entropy: Master; Mind: Initiate, Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Between the Raindrops",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Infinite Tapestry, pg. 144",
+        "note": "Level 4 — Correspondence: Disciple, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Astral Sojourn",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Infinite Tapestry, pg. 180",
+        "note": "Level 5 — Mind: Master, Prime: Initiate, Spirit: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Circle of Binding",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Infinite Tapestry, pg. 182",
+        "note": "Level 4 — Correspondence: Disciple, Prime: Adept, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Internalize Ephemeral Object",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Infinite Tapestry, pg. 182",
+        "note": "Level 4 — Mind: Apprentice, Prime: Disciple, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Pathfinding",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Infinite Tapestry, pg. 182",
+        "note": "Level 1 — Entropy: Apprentice, Spirit: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Luster",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 92",
+        "note": "Matter: Initiate; Forces: Initiate; Matter: Initiate, Mind: Disciple; Forces: Initiate, Mind: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Monarch's Friend",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 92",
+        "note": "Matter: Initiate, Prime: Initiate; Matter: Initiate, Prime: Initiate, Forces: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Witch's Diplomacy",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 93",
+        "note": "Level 3 — Life: Disciple, Matter: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Silent Circle",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 93",
+        "note": "Level 2 — Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Piercing Thrust",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 95",
+        "note": "Entropy: Initiate, Life: Apprentice; Entropy: Initiate, Matter: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Beat of the Blade",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 95",
+        "note": "Level 3 — Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Nostalgia",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Cult of Ecstasy, pg. 71",
+        "note": "Mind: Disciple, Time: Disciple; Mind: Disciple, Time: Disciple, Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Grand Style",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Cult of Ecstasy, pg. 71",
+        "note": "Mind: Initiate, Matter: Apprentice; Mind: Initiate, Matter: Apprentice, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Moving the World Walls",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Dreamspeakers, pg. 66",
+        "note": "Level 2 — Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Lesser Binding of Spirits",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Dreamspeakers, pg. 66",
+        "note": "Level 2 — Prime: Initiate, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Shaman's Craft",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Dreamspeakers, pg. 68",
+        "note": "Level 3 — Matter: Disciple, Spirit: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Antiquing",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Hollow Ones, pg. 61",
+        "note": "Level 4 — Entropy: Disciple, Matter: Adept, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Crowd Surfing",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Hollow Ones, pg. 62",
+        "note": "Level 4 — Mind: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Summon Fog",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Hollow Ones, pg. 63",
+        "note": "Level 3 — Matter: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Traffic Pulse",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Hollow Ones, pg. 64",
+        "note": "Level 2 — Entropy: Initiate, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Blood from a Stone",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Hollow Ones, pg. 65",
+        "note": "Level 4 — Life: Disciple, Mind: Adept, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Shelter from the Storm",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Hollow Ones, pg. 66",
+        "note": "Level 4 — Entropy: Apprentice, Mind: Adept, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Occlude the Seal of Power",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Order of Hermes, pg. 67",
+        "note": "Level 4 — Matter: Initiate, Mind: Initiate, Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Etheric Shielding",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Son of Ether, pg. 61",
+        "note": "Matter: Initiate, Spirit: Initiate; Matter: Initiate, Spirit: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Antimatter",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Son of Ether, pg. 61",
+        "note": "Level 5 — Matter: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Primium",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Son of Ether, pg. 62",
+        "note": "Level 5 — Matter: Master, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Orgone Accumulator",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Son of Ether, pg. 62",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Tower of Babel",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 1, pg. 65",
+        "note": "Level 2 — Entropy: Initiate, Forces: Initiate, Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Compel the Unseen",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 1, pg. 66",
+        "note": "Level 3 — Prime: Disciple, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Holy Pentacles",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 1, pg. 67",
+        "note": "Level 4 — Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "General Anesthesia",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 1, pg. 136",
+        "note": "Level 1 — Mind: Apprentice, Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Degrade Order",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 1, pg. 202",
+        "note": "Level 3 — Entropy: Initiate, Correspondence: Initiate, Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Holographic Projector",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 1, pg. 203",
+        "note": "Level 3 — Correspondence: Initiate, Forces: Disciple, Mind: Disciple, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Call Forth Zeitgeist",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 65",
+        "note": "Level 2 — Mind: Initiate, Time: Initiate, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Dreamline",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 66",
+        "note": "Mind: Disciple, Correspondence: Initiate, Time: Disciple; Mind: Disciple, Correspondence: Disciple, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Prolong Pleasure",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 66",
+        "note": "Level 3 — Mind: Disciple, Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Prolong Pain",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 66",
+        "note": "Level 4 — Mind: Adept, Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Bombolai",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 66",
+        "note": "Spirit: Disciple, Prime: Initiate; Matter: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Dreamcry",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 139",
+        "note": "Level 3 — Correspondence: Disciple, Mind: Initiate, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Healing Slumber",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 139",
+        "note": "Level 4 — Life: Disciple, Mind: Adept, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Spear of my Fathers",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 139",
+        "note": "Level 3 — Matter: Disciple, Spirit: Disciple, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Banishing Blessings",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v. 2, pg. 204",
+        "note": "Level 2 — Entropy: Initiate, Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Flash-Bomb Stunt",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v.3, pg. 62",
+        "note": "Level 2 — Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Summon Weapon",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v.3, pg. 63",
+        "note": "Correspondence: Disciple, Mind: Apprentice; Matter: Initiate, Prime: Initiate, Mind: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Repeating Blow",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v.3, pg. 64",
+        "note": "Level 3 — Forces: Disciple, Correspondence: Disciple, Mind: Apprentice, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Let There be Light",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v.3, pg. 137",
+        "note": "Forces: Initiate; Forces: Initiate, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Eternal Flame",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v.3, pg. 138",
+        "note": "Level 3 — Prime: Disciple, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Wrath of Heaven",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v.3, pg. 138",
+        "note": "Level 3 — Forces: Disciple, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Agama Sojourn Te",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Traditions Gathered v.3, pg. 212",
+        "note": "Entropy: Adept, Life: Initiate, Spirit: Disciple; Entropy: Adept, Life: Initiate, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "A Gift Horse",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 34",
+        "note": "Level 1 — Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Hunter's Mark",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 34",
+        "note": "Level 1 — Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "The Hedges of Foxglove",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 34",
+        "note": "Level 2 — Life: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The White Deer of Tanith Bay",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 35",
+        "note": "Level 4 — Life: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "The Lorelei",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 36",
+        "note": "Level 5 — Life: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Sun or Storm",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 42",
+        "note": "Level 1 — Forces: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Hear the Whisperer",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 42",
+        "note": "Level 1 — Forces: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Hush",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 43",
+        "note": "Level 2 — Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Voice of the Goddess",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 43",
+        "note": "Level 2 — Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Witch Wind",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 44",
+        "note": "Level 3 — Forces: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "The Sunken Fortress",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 44",
+        "note": "Level 4 — Forces: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Call the Tempest, Disperse the Storm",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 44",
+        "note": "Level 5 — Forces: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Like Seeks Like",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 45",
+        "note": "Level 1 — Matter: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Find the Hidden",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 45",
+        "note": "Level 1 — Matter: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Wine to Blood",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 46",
+        "note": "Level 2 — Matter: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Croesus' Hoard",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 46",
+        "note": "Level 2 — Matter: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "To Turn a Sharp Blade",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 46",
+        "note": "Level 3 — Matter: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "The Shaper's Sweets",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 47",
+        "note": "Level 4 — Matter: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Deadly Fruit",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 47",
+        "note": "Level 5 — Matter: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Open the Inner Eye",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 48",
+        "note": "Level 1 — Mind: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Woven Shield",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 48",
+        "note": "Level 1 — Mind: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Ripples on the Pond",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 48",
+        "note": "Level 2 — Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Dream-Weaver",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 49",
+        "note": "Level 3 — Mind: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "The Living Haunt",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 50",
+        "note": "Level 4 — Mind: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "New Sheath",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 50",
+        "note": "Level 5 — Mind: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Goddess' Kiss",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 51",
+        "note": "Level 2 — Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Disrupt the Pattern",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 52",
+        "note": "Level 3 — Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "The Fiery Sword",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 52",
+        "note": "Level 4 — Prime: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Turn the Undead",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 53",
+        "note": "Level 5 — Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Spirit Glow",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 53",
+        "note": "Level 1 — Spirit: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Dead Man's Touch",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 54",
+        "note": "Level 1 — Spirit: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "The Specter of Ansley Hall",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 54",
+        "note": "Level 2 — Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Through the Looking Glass",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 55",
+        "note": "Level 3 — Spirit: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Devil's Dwelling",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 55",
+        "note": "Level 4 — Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "The Rainbow Path",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 56",
+        "note": "Level 5 — Spirit: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Measure for Measure",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 56",
+        "note": "Level 1 — Time: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Faerie Foil",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 57",
+        "note": "Level 1 — Time: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Visions of Once and Future Glory",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 57",
+        "note": "Level 2 — Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Steady the Wheel",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 57",
+        "note": "Level 2 — Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Cave of the Eternal",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 58",
+        "note": "Level 3 — Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "The Sleeping Maid",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 58",
+        "note": "Level 4 — Time: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Walking Future Fates",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 58",
+        "note": "Level 5 — Time: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Every Man Against his Brother",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 153",
+        "note": "Mind: Master; Mind: Master, Correspondence: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Look Away",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 154",
+        "note": "Forces: Initiate; Mind: Initiate; Mind: Disciple, Matter: Initiate; Life: Disciple; Life: Disciple, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Rile the Herd",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 155",
+        "note": "Correspondence: Disciple; Entropy: Disciple; Mind: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Deform",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 155",
+        "note": "Level 4 — Life: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Beautify",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 155",
+        "note": "Level 4 — Life: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Blur Truth",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 157",
+        "note": "Mind: Disciple; Mind: Disciple, Correspondence: Master, Entropy: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Fake News",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 157",
+        "note": "Mind: Disciple; Mind: Disciple, Correspondence: Master, Entropy: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Constant Cravings",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 158",
+        "note": "Level 4 — Life: Disciple, Mind: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Grasping Terrors",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 158",
+        "note": "Matter: Disciple; Matter: Disciple, Prime: Initiate; Matter: Disciple, Spirit: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Murphy's Mirror",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 159",
+        "note": "Mind: Disciple; Mind: Disciple, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Plague Mass",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 159",
+        "note": "Correspondence: Disciple, Life: Disciple, Spirit: Disciple; Correspondence: Disciple, Life: Disciple, Spirit: Disciple, Mind: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Shadow of the Black Wind",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 160",
+        "note": "Level 5 — Forces: Master, Spirit: Disciple, Mind: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Timeless Agony",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 161",
+        "note": "Life: Disciple, Mind: Disciple, Time: Adept; Life: Disciple, Time: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Untangle Tongues",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 161",
+        "note": "Mind: Disciple, Entropy: Initiate; Mind: Disciple, Entropy: Initiate, Forces: Initiate; Mind: Disciple, Entropy: Initiate, Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Lo, It is Written",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 161",
+        "note": "Mind: Disciple, Entropy: Initiate; Mind: Disciple, Entropy: Initiate, Forces: Initiate; Mind: Disciple, Entropy: Initiate, Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Jabberhash",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 161",
+        "note": "Mind: Disciple, Entropy: Initiate; Mind: Disciple, Entropy: Initiate, Forces: Initiate; Mind: Disciple, Entropy: Initiate, Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Abyssal Escape",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 163",
+        "note": "Level 5 — Correspondence: Master, Spirit: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Invoke the Caul",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 164",
+        "note": "Level 5 — Prime: Master, Spirit: Adept, Entropy: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Find the Lost",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradion Book Celestial Chorus, pg. 57",
+        "note": "Correspondence: Initiate, Entropy: Initiate; Correspondence: Initiate, Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Time's Tongue",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradion Book Celestial Chorus, pg. 59",
+        "note": "Level 3 — Mind: Disciple, Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Where are my Keys",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension Companion, pg. 156",
+        "note": "Correspondence: Initiate, Matter: Apprentice; Correspondence: Initiate, Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Righteous Fist",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Akashic Brotherhood, pg. 67",
+        "note": "Level 4 — Life: Disciple, Mind: Adept, Time: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "The Final Blow",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Akashic Brotherhood, pg. 68",
+        "note": "Level 5 — Entropy: Adept, Life: Disciple, Mind: Master, Prime: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 5
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Internal Obligation",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Akashic Brotherhood, pg. 68",
+        "note": "Mind: Adept, Prime: Disciple, Time: Adept; Life: Disciple, Prime: Disciple, Time: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Auspicious Dialogue",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Akashic Brotherhood, pg. 69",
+        "note": "Entropy: Initiate, Mind: Initiate; Mind: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Balancing the Furies",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Akashic Brotherhood, pg. 71",
+        "note": "Prime: Disciple; Prime: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Turning the Wheel of Ages",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Akashic Brotherhood, pg. 77",
+        "note": "Mind: Initiate, Spirit: Apprentice, Time: Initiate; Mind: Disciple, Spirit: Apprentice, Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Abundance of \"Loaves and Fishes\"",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradion Book Celestial Chorus, pg. 57",
+        "note": "Level 2 — Matter: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Magic Bullet",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 61",
+        "note": "Level 2 — Entropy: Initiate, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Rudra's Bow",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 61",
+        "note": "Level 3 — Forces: Initiate, Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Persephone's Nectar",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 62",
+        "note": "Level 3 — Correspondence: Disciple, Life: Disciple, Matter: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Song of Flies",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 65",
+        "note": "Mind: Initiate, Prime: Apprentice; Matter: Apprentice, Time: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Salt on the Earth",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 66",
+        "note": "Level 3 — Correspondence: Disciple, Entropy: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Dukhamarana Moksa (\"Release of Agonizing Death\")",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 67",
+        "note": "Level 4 — Entropy: Adept, Life: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Agama Resojourn",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 68",
+        "note": "Level 4 — Entropy: Adept, Life: Initiate, Spirit: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Agama Tesojourn",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Euthanatos, pg. 68",
+        "note": "Level 4 — Entropy: Adept, Life: Initiate, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Adder's Tongue",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Verbena, pg. 64",
+        "note": "Level 2 — Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Mind",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Magic Circle",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Verbena, pg. 67",
+        "note": "Level 2 — Prime: Initiate, Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "IFF",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Virtual Adepts, pg. 62",
+        "note": "Level 2 — Correspondence: Initiate, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Arc",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Tradition Book Virtual Adepts, pg. 65",
+        "note": "Level 2 — Correspondence: Initiate, Forces: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Jabarut (The Darwushim Battle Trance)",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Lost Paths, pg. 41",
+        "note": "Level 3 — Correspondence: Apprentice, Life: Disciple, Prime: Disciple, Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 1
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Map the True Way",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Lost Paths, pg. 43",
+        "note": "Correspondence: Initiate, Matter: Initiate; Correspondence: Initiate, Matter: Initiate, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Taking Poison for the Enemy",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Lost Paths, pg. 44",
+        "note": "Level 2 — Correspondence: Initiate, Life: Initiate, Matter: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Kohl Sight",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Lost Paths, pg. 87",
+        "note": "Correspondence: Initiate; Entropy: Initiate; Spirit: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Bottle of Djinn",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Lost Paths, pg. 88",
+        "note": "Level 4 — Matter: Disciple, Prime: Initiate, Spirit: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Spirit",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Multiple Action",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension",
+        "note": "Life: Initiate; Time: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Paralyze Opponent",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension",
+        "note": "Forces: Initiate; Life: Disciple; Matter: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Sanctum’s Sense (also known as “Where are my Keys”)",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Laws of Ascension Companion",
+        "note": "Correspondence: Initiate, Matter: Apprentice; Correspondence: Initiate, Life: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Matter",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "The Tune of Pan",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Mage Sorcerer's Crusade, pg. 270",
+        "note": "Level 1 — Any Sphere: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Courtier's Senses",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 90",
+        "note": "Level 2 — Any Sphere: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Merchant's Appraisal",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 90",
+        "note": "Level 2 — Any Sphere: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Courtesan's Drought",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 90",
+        "note": "Life: Disciple; Life: Disciple, Correspondence: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Blessed Heir",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 90",
+        "note": "Life: Disciple; Life: Disciple, Correspondence: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Life",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "The Geometry of Trade",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Swashbuckler's Handbook, pg. 91",
+        "note": "Time: Initiate; Time: Initiate, Correspondence: Initiate, Mind: Initiate; Time: Initiate, Entropy: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Time",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Winds of Fate",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 37",
+        "note": "Level 1 — Entropy: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Healer's Sight",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 37",
+        "note": "Level 1 — Entropy: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Weighted Dice",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 37",
+        "note": "Level 2 — Entropy: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Camel's Back",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 38",
+        "note": "Level 2 — Entropy: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "The Unbreakable Goblet",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 38",
+        "note": "Level 3 — Entropy: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "The Gypsy's Curse",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 39",
+        "note": "Level 4 — Entropy: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "Wyndegarde's Web",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 39",
+        "note": "Level 5 — Entropy: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Entropy",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Find the Secret Doors",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 40",
+        "note": "Level 1 — Correspondence: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Mother's Sense",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 40",
+        "note": "Level 1 — Correspondence: Apprentice",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Circle Guardians",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 41",
+        "note": "Level 2 — Correspondence: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "In My Pocket, In My Sack",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 41",
+        "note": "Level 2 — Correspondence: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "Pull the Cloak of Shadows",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 41",
+        "note": "Level 3 — Correspondence: Disciple",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          }
+        ]
+      },
+      {
+        "name": "Wayfarer's Boon",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 42",
+        "note": "Level 4 — Correspondence: Adept",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 4
+          }
+        ]
+      },
+      {
+        "name": "The Great Oak",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: Witches and Pagans, pg. 42",
+        "note": "Level 5 — Correspondence: Master",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 5
+          }
+        ]
+      },
+      {
+        "name": "Blindsided",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 156",
+        "note": "Correspondence: Disciple, Matter: Disciple; Correspondence: Disciple, Forces: Disciple; Correspondence: Disciple, Prime: Initiate; Correspondence: Disciple, Matter: Disciple, Prime: Initiate; Correspondence: Disciple, Forces: Disciple, Prime: Initiate; Correspondence: Disciple, Matter: Disciple, Forces: Disciple, Prime: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Prime",
+            "min_level": 2
+          }
+        ]
+      },
+      {
+        "name": "I Disappear",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Mage row: The Book of the Fallen M20, pg. 158",
+        "note": "Correspondence: Disciple, Forces: Initiate; Correspondence: Disciple, Forces: Initiate, Mind: Initiate",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mage-spheres",
+            "power": "Correspondence",
+            "min_level": 3
+          },
+          {
+            "block_slug": "mage-spheres",
+            "power": "Forces",
+            "min_level": 2
           }
         ]
       }

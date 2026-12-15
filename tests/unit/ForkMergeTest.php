@@ -218,6 +218,35 @@ class ForkMergeTest extends TestCase {
 		$this->assertArrayHasKey( 'Rapidity', $levels );
 	}
 
+	public function test_a_rungs_alternates_are_merged_by_their_own_name(): void {
+		$stored = $this->disciplines();
+		$stored['powers'][0]['levels'][1]['alternates'] = [ [ 'power_name' => 'Swift Again', 'source' => 'Packet' ] ];
+		$mine = $stored;
+		$mine['powers'][0]['levels'][1]['alternates'][0]['source'] = 'Our Packet';
+		$changes = Fork_Merge::stamp( $stored, $mine, Fork_Merge::NO_CHANGES, $stored );
+
+		$updated = $this->disciplines();
+		$updated['powers'][0]['levels'][1]['alternates'] = [
+			[ 'power_name' => 'Swift Again', 'source' => 'Book Packet' ],
+			[ 'power_name' => 'Swift Third', 'source' => 'Book Packet' ],
+		];
+
+		$merged = Fork_Merge::merge( $updated, $mine, $changes )['powers'][0]['levels'][1]['alternates'];
+		$by_name = array_column( $merged, null, 'power_name' );
+		$this->assertSame( 'Our Packet', $by_name['Swift Again']['source'], "the chronicle's own edit survives" );
+		$this->assertArrayHasKey( 'Swift Third', $by_name, "the book's new alternate reaches the copy" );
+		$this->assertCount( 2, $merged );
+	}
+
+	public function test_an_untouched_copy_takes_the_alternates_the_book_adds_to_a_rung(): void {
+		$stored = $this->disciplines();
+		$updated = $this->disciplines();
+		$updated['powers'][0]['levels'][1]['alternates'] = [ [ 'power_name' => 'Swift Again' ] ];
+
+		$merged = Fork_Merge::merge( $updated, $stored, Fork_Merge::NO_CHANGES );
+		$this->assertSame( [ 'Swift Again' ], array_column( $merged['powers'][0]['levels'][1]['alternates'], 'power_name' ) );
+	}
+
 	public function test_later_edits_add_to_what_was_recorded(): void {
 		$first  = $this->catalog();
 		$first['items'][0]['cost'] = '2';

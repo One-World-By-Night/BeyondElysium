@@ -67,6 +67,15 @@
               "cost": "6",
               "source": "Homid, Werewolf"
             }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "False Comfort",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 113"
+            }
           ]
         }
       },
@@ -94,6 +103,15 @@
               "cost": "6",
               "source": "Ragabash"
             }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Chimerical Form",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 119"
+            }
           ]
         }
       },
@@ -104,6 +122,22 @@
         },
         "levels": [],
         "elder": {
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Eye of the Asp",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 125"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Song of Mockery",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 125"
+            }
+          ],
           "advanced": [
             {
               "level": null,
@@ -111,6 +145,13 @@
               "power_name": "Call for Vengeance",
               "cost": "9",
               "source": "Galliard"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Dream Golem",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 125"
             }
           ]
         }
@@ -149,6 +190,15 @@
               "source": "Black Furies"
             }
           ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Bow of Pegasus",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 129"
+            }
+          ],
           "advanced": [
             {
               "level": null,
@@ -171,6 +221,20 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Cookery",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 129"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the Honeycomb",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 129"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Trail of the Larder",
               "cost": "3",
               "source": "Bone Gnawer"
@@ -187,9 +251,25 @@
             {
               "level": null,
               "tier": "intermediate",
+              "power_name": "Claws of the Glassblower",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 130"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
               "power_name": "Plague Visage",
               "cost": "6",
               "source": "Bone Gnawer"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Maw of the Whale",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 130"
             }
           ]
         }
@@ -228,13 +308,43 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Distract the Fool",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 134"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Warrior's Drought",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 134"
+            }
+          ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Faerie Aid",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 135"
+            },
             {
               "level": null,
               "tier": "intermediate",
               "power_name": "Lleu's Spear",
               "cost": "6",
               "source": "Fianna"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Semblance",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 135"
             },
             {
               "level": null,
@@ -253,6 +363,15 @@
         },
         "levels": [],
         "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Hunter's Harmony",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 132"
+            }
+          ],
           "intermediate": [
             {
               "level": null,
@@ -260,6 +379,22 @@
               "power_name": "Iron Can't Bite",
               "cost": "6",
               "source": "Get of Fenris"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Iron Cannot Pierce",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 134"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Blaze of Glory",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 134"
             }
           ]
         }
@@ -346,6 +481,158 @@
               "power_name": "Divine Regalia",
               "cost": "6",
               "source": "Silver Fangs"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Exceptional Swordplay",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 141"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Loudly Will",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 141"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Lupus",
+        "category_values": {
+          "breed": "Lupus"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Ley Lines",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 116"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Devil's Child",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 116"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Philodox",
+        "category_values": {
+          "auspice": "Philodox"
+        },
+        "levels": [],
+        "elder": {
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Spirit Witness",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 122"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Warrior's Eye",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 122"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Earthfriend's Pact",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 123"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Silent Striders",
+        "category_values": {
+          "tribe": "Silent Striders"
+        },
+        "levels": [],
+        "elder": {
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Fleet Footed",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 140"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Theurge",
+        "category_values": {
+          "auspice": "Theurge"
+        },
+        "levels": [],
+        "elder": {
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Expel Spirit",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 120"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Spirit Wassail",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 121"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Nightmare Possession",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 121"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Warders of Man",
+        "category_values": {
+          "tribe": "Warders of Man"
+        },
+        "levels": [],
+        "elder": {
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Command the Blaze",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 142"
+            },
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "False Comfort",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Dark Ages Werewolf, pg. 143"
             }
           ]
         }

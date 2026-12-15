@@ -392,7 +392,7 @@ class Trait_Mapper {
 			return [ 'outcome' => 'unresolved', 'suggestions' => [] ];
 		}
 
-		$levels = Power_Levels::all( $power );
+		$levels = Power_Levels::named( $power );
 
 		// Tries the name exactly as given first, then with a trailing parenthetical tier removed.
 		$candidates = [ $power_name ];
@@ -409,7 +409,7 @@ class Trait_Mapper {
 					'block_slug' => $block_slug,
 					'family'     => $power->name,
 					'power_name' => $exact->power_name,
-					'tier'       => $exact->tier ?? null,
+					'tier'       => self::tier_of_level( $power, $exact ),
 				];
 			}
 		}
@@ -423,7 +423,7 @@ class Trait_Mapper {
 						'block_slug' => $block_slug,
 						'family'     => $power->name,
 						'power_name' => $level->power_name,
-						'tier'       => $level->tier ?? null,
+						'tier'       => self::tier_of_level( $power, $level ),
 					];
 				}
 			}
@@ -436,6 +436,20 @@ class Trait_Mapper {
 		}
 
 		return [ 'outcome' => 'unresolved', 'suggestions' => [] ];
+	}
+
+	/**
+	 * The tier of a level or pick; an alternate takes the tier of the rung it sits at.
+	 *
+	 * @param object $power
+	 * @param object $level
+	 */
+	private static function tier_of_level( $power, $level ): ?string {
+		if ( isset( $level->tier ) ) {
+			return (string) $level->tier;
+		}
+		$alternate = Power_Levels::find_alternate( $power, (string) ( $level->power_name ?? '' ) );
+		return $alternate === null || $alternate['tier'] === '' ? null : $alternate['tier'];
 	}
 
 	/**

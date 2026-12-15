@@ -27,8 +27,22 @@
 }
 
 .be-book-item-picker__name {
+	display: flex;
+	flex-direction: column;
 	font-weight: 600;
 	flex: 1;
+}
+
+.be-book-item-picker__detail {
+	color: var(--be-gray-6);
+	font-size: 0.8rem;
+	font-weight: 400;
+}
+
+.be-book-item-picker__count {
+	color: var(--be-gray-6);
+	font-size: 0.85rem;
+	margin: 0;
 }
 
 .be-book-item-picker__book {

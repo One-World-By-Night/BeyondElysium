@@ -2,6 +2,7 @@ import {
 	asTrait,
 	costWords,
 	familyCost,
+	familyHasName,
 	groupEntries,
 	heldInSection,
 	heldWords,
@@ -41,6 +42,22 @@ const family: CompendiumFamily = {
 			power_name_pt: null,
 			cost: '3',
 			description: null,
+			alternates: [
+				{
+					power_name: 'Spirit Sight',
+					power_name_pt: null,
+					description: null,
+				},
+			],
+		},
+		{
+			level: null,
+			tier: 'elder',
+			power_name: 'Spirit Touch',
+			power_name_pt: null,
+			cost: '12',
+			description: null,
+			alternates: [],
 		},
 	],
 };
@@ -149,5 +166,18 @@ describe( 'what a character holds', () => {
 		} );
 		expect( isFamily( family ) ).toBe( true );
 		expect( isFamily( item() ) ).toBe( false );
+	} );
+} );
+
+describe( 'familyHasName', () => {
+	it( 'finds a level, an alternate and a pick by name', () => {
+		expect( familyHasName( family, 'Heightened Senses' ) ).toBe( true );
+		expect( familyHasName( family, 'Spirit Sight' ) ).toBe( true );
+		expect( familyHasName( family, 'Spirit Touch' ) ).toBe( true );
+	} );
+
+	it( 'does not find a name the family lacks, or a list item', () => {
+		expect( familyHasName( family, 'Nothing' ) ).toBe( false );
+		expect( familyHasName( item(), 'Occult' ) ).toBe( false );
 	} );
 } );

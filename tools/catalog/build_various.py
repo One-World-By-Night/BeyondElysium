@@ -8,6 +8,10 @@ A merged list holds each name once. The spelling, price, group and tier come fro
 (Mortal first, then the rest by slug); `source` names every creature type that carries it; specializations and aliases
 are the union across blocks. No item carries approval content.
 
+A source block is read as the plugin reads it: its own entries, then the entries of the General block it includes. Like
+every creature block, a merged list includes its family's General block and holds only the entries that differ from the
+General entry of the same name (`build_general.py`'s rule).
+
 usage: python3 tools/catalog/build_various.py [--check]
   --check   writes nothing and exits 1 when a file on disk differs from what this would write
 """
@@ -16,6 +20,7 @@ import json
 import sys
 from collections import OrderedDict
 
+import build_general as general_lists
 import catalog_io
 from catalog_io import CATALOG, norm, trait_item, write
 
@@ -70,42 +75,69 @@ def source_order(slugs):
     return sorted(slugs, key=lambda s: (not s.startswith(FIRST + '-'), s))
 
 
+def read_items(block, blocks):
+    """A block's entries as the plugin reads them: its own, then each included block's entries it does not hold."""
+    items = list(block['definition']['items'])
+    for other in block['definition'].get('includes') or []:
+        items = general_lists.expanded(items, blocks[other]['definition']['items'])
+    return items
+
+
+def without_general(family, items, blocks, current):
+    """The entries that differ from the General entry of the same name, or that the General block lacks. An entry the
+    merged list already holds as its own, where the entry built now is the General one, keeps the list's own copy:
+    a name a creature type gained from the General block does not take the list's price away."""
+    general = {
+        general_lists.key(i['name']): general_lists.mechanics(i)
+        for i in blocks[f'general-{family}']['definition']['items']
+    }
+    held = {general_lists.key(i['name']): i for i in (current or {}).get('definition', {}).get('items', [])}
+    kept = []
+    for item in items:
+        name = general_lists.key(item['name'])
+        if general.get(name) != general_lists.mechanics(item):
+            kept.append(item)
+        elif name in held and general_lists.mechanics(held[name]) != general.get(name):
+            own = OrderedDict(held[name])
+            own['source'] = item.get('source')
+            kept.append(own)
+    return kept
+
+
 def merge_list(family, blocks, names):
     slug, name, suffixes, extra = LISTS[family]
     wanted = [
         s for s, b in blocks.items()
-        if not s.startswith('various-') and b['section_type'] == 'trait_list'
+        if not s.startswith('various-') and not s.startswith('general-') and b['section_type'] == 'trait_list'
         and (any(s.endswith(x) for x in suffixes) or s in extra)
     ]
     wanted = source_order(wanted)
     total = len({type_of(s, names) for s in wanted})
 
     merged = OrderedDict()
-    for source_slug in wanted:
-        owner = type_of(source_slug, names)
-        for item in blocks[source_slug]['definition']['items']:
-            key = norm(item['name'])
-            if not key:
-                continue
-            entry = merged.get(key)
-            if entry is None:
-                entry = merged[key] = {
-                    'name': item['name'].strip(), 'cost': item.get('cost'), 'tier': item.get('tier'),
-                    'group': item.get('group'), 'subgroup': item.get('subgroup'), 'types': [],
-                    'allow_multiples': False, 'specializations': [], 'aliases': [], 'description': None,
-                }
-            for field in ('cost', 'tier', 'group', 'subgroup'):
-                if entry[field] is None and item.get(field) is not None:
-                    entry[field] = item[field]
-            if entry['description'] is None and item.get('description'):
-                entry['description'] = item['description']
-            if owner not in entry['types']:
-                entry['types'].append(owner)
-            entry['allow_multiples'] = entry['allow_multiples'] or bool(item.get('allow_multiples'))
-            for field in ('specializations', 'aliases'):
-                for value in item.get(field) or []:
-                    if value not in entry[field]:
-                        entry[field].append(value)
+    for owner, item in ((type_of(s, names), item) for s in wanted for item in read_items(blocks[s], blocks)):
+        key = norm(item['name'])
+        if not key:
+            continue
+        entry = merged.get(key)
+        if entry is None:
+            entry = merged[key] = {
+                'name': item['name'].strip(), 'cost': item.get('cost'), 'tier': item.get('tier'),
+                'group': item.get('group'), 'subgroup': item.get('subgroup'), 'types': [],
+                'allow_multiples': False, 'specializations': [], 'aliases': [], 'description': None,
+            }
+        for field in ('cost', 'tier', 'group', 'subgroup'):
+            if entry[field] is None and item.get(field) is not None:
+                entry[field] = item[field]
+        if entry['description'] is None and item.get('description'):
+            entry['description'] = item['description']
+        if owner not in entry['types']:
+            entry['types'].append(owner)
+        entry['allow_multiples'] = entry['allow_multiples'] or bool(item.get('allow_multiples'))
+        for field in ('specializations', 'aliases'):
+            for value in item.get(field) or []:
+                if value not in entry[field]:
+                    entry[field].append(value)
 
     items = []
     for entry in sorted(merged.values(), key=lambda e: e['name'].casefold()):
@@ -122,9 +154,10 @@ def merge_list(family, blocks, names):
         items.append(trait_item(item))
 
     base = blocks[FIRST + '-' + family]['definition']
-    definition = OrderedDict((k, v) for k, v in base.items() if k not in ('items', 'approval_rules', '_meta'))
+    definition = OrderedDict((k, v) for k, v in base.items() if k not in ('items', 'approval_rules', '_meta', 'includes'))
     definition['allow_custom'] = True
-    definition['items'] = items
+    definition['includes'] = [f'general-{family}']
+    definition['items'] = without_general(family, items, blocks, blocks.get(slug))
     return slug, name, wanted, definition
 
 

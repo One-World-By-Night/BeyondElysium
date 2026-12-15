@@ -134,12 +134,25 @@
             {
               "level": null,
               "tier": "basic",
+              "power_name": "Resist Temptation",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 284"
+            },
+            {
+              "level": null,
+              "tier": "basic",
               "power_name": "Sense Imbalance",
               "cost": "3",
               "source": "Hengeyokai"
             }
           ],
           "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Exorcism",
+              "cost": "6"
+            },
             {
               "level": null,
               "tier": "intermediate",
@@ -153,6 +166,543 @@
               "power_name": "Waking Dream of Unity",
               "cost": "6",
               "source": "Hengeyokai"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Walking the Bone Road",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 284"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Way of Ten Thousand Cities",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 284"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Lantern",
+        "category_values": {
+          "auspice": "Lantern"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Command the Gathering",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fangs of Judgment",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Scent of the True Form",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Take the True Form",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Strength of Will",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Fist",
+        "category_values": {
+          "auspice": "Fist"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pack Tactics",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shield of Rage",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Combat Healing",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Full Moon's Light",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Thunder of Susano’o",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 285"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Mirror",
+        "category_values": {
+          "auspice": "Mirror"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Battle Mandala",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Liar's Face",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Snare",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Umbral Tether",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Blurring the Mirror",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Liar's Craft",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Scent of Beyond",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Spirit Ward",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Camouflage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Web Walker",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "advanced": [
+            {
+              "level": null,
+              "tier": "advanced",
+              "power_name": "Ultimate Argument of Logic",
+              "cost": "9",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Leaf",
+        "category_values": {
+          "auspice": "Leaf"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Pulse of the Prey",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Changing Breeds W20, pg. 286"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spider's Song",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Monkey Tail",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Pathfinder",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Camouflage",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Umbral Dodge",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Pillar",
+        "category_values": {
+          "auspice": "Pillar"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Command the Gathering",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Heightened Senses",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Infectious Laughter",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Mother's Touch",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Perfect Recall",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Gift of Dreams",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Song of Heroes",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Song of the Siren",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Courtier",
+        "category_values": {
+          "auspice": "Courtier"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Flame Dance",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Lightning Reflexes",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Perfect Recall",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Attunement",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Scent of the Oathbreaker",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Song of the Siren",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Hengeyokai Auspices Packet"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Nezumi",
+        "category_values": {
+          "tribe": "Nezumi"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Brother’s Scent",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; School of Assassination"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Rat’s Judgement",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Knife Skulker"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spectral Step",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Yurei Asaka"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Spirit Snare",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Seer"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Tale Spinning",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Yurei Asaka"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Trail of Pain",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; School of Defilement"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Umbral Camouflage",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Yurei Asaka"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Blink",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Homid"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Catgut",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Plague Lord"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Familial Bonds",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; School of Chaos"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Feast of the Dead",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Seer"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Open Wounds",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; School of Shadows"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Rattler’s Bite",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: OWbN Nezumi Packet; Metis"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Yeren",
+        "category_values": {
+          "tribe": "Yeren"
+        },
+        "levels": [],
+        "elder": {
+          "basic": [
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Fistful of Filth",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Middleman",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "basic",
+              "power_name": "Shit Rolls Down Hill",
+              "cost": "3",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 175"
+            }
+          ],
+          "intermediate": [
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Artist's Lament",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 175"
+            },
+            {
+              "level": null,
+              "tier": "intermediate",
+              "power_name": "Dressing Down",
+              "cost": "6",
+              "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm W20, pg. 175"
             }
           ]
         }

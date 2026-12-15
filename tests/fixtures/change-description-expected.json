@@ -238,5 +238,25 @@
   {
     "name": "a night closed",
     "output": "Night closed: 2026-11-20"
+  },
+  {
+    "name": "a power chosen at a level the character already holds",
+    "output": "Auspex: level 2 is now Spirit Sight"
+  },
+  {
+    "name": "a choice put back to the level's own power",
+    "output": "Auspex: level 2 is back to its own power"
+  },
+  {
+    "name": "one alternate chosen in place of another",
+    "output": "Auspex: level 2 is now Spirit Touch"
+  },
+  {
+    "name": "a raise that also carries a choice reads as the raise",
+    "output": "Auspex 2 \u2192 3"
+  },
+  {
+    "name": "several levels changing their choice at once",
+    "output": "Auspex: choices changed"
   }
 ]

@@ -7,6 +7,7 @@ use BeyondElysium\Database\Schema;
 use BeyondElysium\Models\Schema_Block;
 use BeyondElysium\Models\Translation;
 use BeyondElysium\Models\Translation_String;
+use BeyondElysium\Services\Catalog_Translator;
 use WP_UnitTestCase;
 
 /**
@@ -203,30 +204,41 @@ class CatalogTranslationMigrationThreadTest extends WP_UnitTestCase {
 	public function test_coverage_floors_for_the_major_catalogs_match_the_table(): void {
 		Schema::migrate_catalog_translations_to_table();
 
+		// A creature block's terms are counted with the General block it includes: the entries every type shares live there.
 		$minimums = [
-			'vampire-merits'            => 418,
-			'vampire-flaws'             => 387,
-			'vampire-abilities'         => 44,
-			'vampire-combo-disciplines' => 359,
-			'vampire-disciplines'       => 146,
+			'vampire-merits'            => [ 418, 'general-merits' ],
+			'vampire-flaws'             => [ 387, 'general-flaws' ],
+			'vampire-abilities'         => [ 44, 'general-abilities' ],
+			'vampire-combo-disciplines' => [ 359, null ],
+			'vampire-disciplines'       => [ 146, null ],
 			// Same install-persistent-table contamination class as vampire-disciplines above.
-			'vampire-blood-magic'       => 513,
+			'vampire-blood-magic'       => [ 513, null ],
 		];
-		foreach ( $minimums as $slug => $minimum ) {
+		foreach ( $minimums as $slug => [ $minimum, $general ] ) {
 			$with_pt = Translation_String::count_for_review( 'pt_BR', [ 'block' => $slug, 'has_translation' => true ] );
+			if ( null !== $general ) {
+				$with_pt += Translation_String::count_for_review( 'pt_BR', [ 'block' => $general, 'has_translation' => true ] );
+			}
 			$this->assertGreaterThanOrEqual( $minimum, $with_pt, "{$slug}: expected at least {$minimum} terms with a pt_BR translation" );
 		}
 	}
 
 	/**
-	 * A known gap: vampire-rituals' items are tradition-prefixed ("Thaumaturgy: Ward Versus Ghouls (basic)",
-	 * build_met_rituals()'s own naming).
+	 * A known gap: vampire-rituals' items are tradition-prefixed ("Thaumaturgy: Ward Versus Ghouls (basic)"), so pass 2
+	 * bridges none of them; the only ones with a Portuguese translation are those whose full name the shipped names file
+	 * holds.
 	 */
-	public function test_vampire_rituals_has_zero_coverage_via_pass_2_alone(): void {
+	public function test_vampire_rituals_is_covered_only_by_the_names_the_shipped_file_holds(): void {
 		Schema::migrate_catalog_translations_to_table();
 
+		$shipped = array_column( Catalog_Translator::shipped_pt_pairs(), 1, 0 );
+		$block   = json_decode( (string) file_get_contents( BE_PLUGIN_PATH . '/data/catalog/blocks/vampire-rituals.json' ), true );
+		$names   = array_unique( array_column( $block['definition']['items'], 'name' ) );
+		$named   = count( array_filter( $names, static fn ( string $name ): bool => isset( $shipped[ $name ] ) ) );
+
 		$with_pt = Translation_String::count_for_review( 'pt_BR', [ 'block' => 'vampire-rituals', 'has_translation' => true ] );
-		$this->assertSame( 0, $with_pt, 'if this is no longer 0, pass 2 learned to bridge the tradition-prefix transform - update the coverage floors above to include it' );
+		$this->assertGreaterThan( 0, $named );
+		$this->assertSame( $named, $with_pt, 'if this differs, pass 2 learned to bridge the tradition-prefix transform - update the coverage floors above to include it' );
 	}
 
 	/**

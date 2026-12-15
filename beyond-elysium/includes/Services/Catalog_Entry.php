@@ -184,7 +184,7 @@ class Catalog_Entry {
 		if ( null === $view ) {
 			return self::FAILED;
 		}
-		if ( self::item_in( $view->definition, $name ) ) {
+		if ( self::item_in( $view->definition, $name ) || self::offered_by_include( $block_slug, $game_slug, $name ) ) {
 			return self::PRESENT;
 		}
 
@@ -479,6 +479,9 @@ class Catalog_Entry {
 			if ( null !== $other && $other !== $current ) {
 				return self::outcome( self::EXISTS );
 			}
+			if ( self::offered_by_include( $block_slug, $game_slug, $final ) ) {
+				return self::outcome( self::EXISTS, 'included' );
+			}
 		}
 		if ( null !== $current && $final !== (string) $current->name ) {
 			$held = Catalog_Holders::of( Catalog_Holders::for_block( $game_slug, $block_slug ), (string) $current->name );
@@ -691,7 +694,8 @@ class Catalog_Entry {
 	/**
 	 * Puts a book entry's price and description back as the book has them, dropping the chronicle's change at those
 	 * places. A family gets its own description, its levels' descriptions and its book picks' prices and descriptions
-	 * back; what the chronicle added stays.
+	 * back; what the chronicle added stays. An item the book offers only through a block it includes leaves the copy,
+	 * so the included block's entry is the one read.
 	 *
 	 * @return array{status:string,detail?:mixed,entry?:object}
 	 */
@@ -716,6 +720,18 @@ class Catalog_Entry {
 		$target     = $is_item ? self::item_named( $definition, $name ) : self::family_in( $definition, $name );
 		if ( null === $target ) {
 			return self::outcome( self::MISSING );
+		}
+
+		$own_book = Schema_Block::under_for_game( $block_slug, $game_slug );
+		$own_book = [] === $own_book ? null : json_decode( (string) wp_json_encode( $own_book ) );
+		if ( $is_item && ( ! is_object( $own_book ) || null === self::item_named( $own_book, $name ) ) ) {
+			$definition->items = array_values(
+				array_filter(
+					is_array( $definition->items ?? null ) ? $definition->items : [],
+					static fn( $item ): bool => 0 !== strcasecmp( (string) ( $item->name ?? '' ), $name )
+				)
+			);
+			return self::finish( $block_slug, $game_slug, $definition, $book_side, self::CHANGED );
 		}
 
 		self::copy_field( $book_side, $target, 'description' );
@@ -1071,11 +1087,11 @@ class Catalog_Entry {
 	}
 
 	/**
-	 * Whether no name in a family, a level's or a pick's, repeats in it, without regard to case.
+	 * Whether no name in a family, a level's, a pick's or an alternate's, repeats in it, without regard to case.
 	 */
 	private static function names_are_unique( object $family ): bool {
 		$seen = [];
-		foreach ( Power_Levels::all( $family ) as $level ) {
+		foreach ( Power_Levels::named( $family ) as $level ) {
 			$named = strtolower( trim( (string) ( $level->power_name ?? '' ) ) );
 			if ( '' === $named ) {
 				continue;
@@ -1162,11 +1178,11 @@ class Catalog_Entry {
 	}
 
 	/**
-	 * The book's definition of a block as the chronicle sees it beneath its own copy, or null when the block has no
-	 * book entry (a chronicle's own section).
+	 * The book's definition of a block as the chronicle sees it beneath its own copy, with the book's entries of every
+	 * block it includes beneath the book's own, or null when the block has no book entry (a chronicle's own section).
 	 */
 	private static function book_definition( string $block_slug, string $game_slug ): ?object {
-		$under = Schema_Block::under_for_game( $block_slug, $game_slug );
+		$under = Schema_Block::beneath_for_game( $block_slug, $game_slug );
 		if ( [] === $under ) {
 			return null;
 		}
@@ -1187,13 +1203,23 @@ class Catalog_Entry {
 	}
 
 	/**
-	 * The block as the chronicle sees it (its own copy, else the book's), when it is of the given section type.
+	 * Whether a block offers an entry by this name only through a block it includes.
+	 */
+	private static function offered_by_include( string $block_slug, string $game_slug, string $name ): bool {
+		$merged = Schema_Block::find_for_game( $block_slug, $game_slug );
+		$item   = $merged && is_object( $merged->definition ?? null ) ? self::item_named( $merged->definition, $name ) : null;
+		return null !== $item && Block_Includes::is_merged( $item );
+	}
+
+	/**
+	 * The block's own entries as the chronicle sees them (its own copy, else the book's), when it is of the given
+	 * section type.
 	 */
 	private static function view( string $block_slug, string $game_slug, string $section_type ): ?object {
 		if ( '' === $game_slug ) {
 			return null;
 		}
-		$block = Schema_Block::find_for_game( $block_slug, $game_slug );
+		$block = Schema_Block::find_own_for_game( $block_slug, $game_slug );
 		$fits  = $block && ( '' === $section_type ? in_array( $block->section_type, [ 'trait_list', 'tiered_power' ], true ) : $section_type === $block->section_type );
 		return $fits && is_object( $block->definition ?? null ) ? $block : null;
 	}

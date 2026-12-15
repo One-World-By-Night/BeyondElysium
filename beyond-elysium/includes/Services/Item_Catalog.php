@@ -11,6 +11,21 @@ defined( 'ABSPATH' ) || exit;
 class Item_Catalog {
 
 	/**
+	 * The kinds an item is filed under, in the order a list shows them.
+	 */
+	const KINDS = [ 'Weapon', 'Armor', 'Equipment', 'Wonder', 'Relic', 'Talen', 'Treasure', 'Fetish', 'Spirit Charm' ];
+
+	/**
+	 * The creature types an item can need.
+	 */
+	const CREATURE_TYPES = [ 'Vampire', 'Fera', 'Mage', 'Changeling', 'Wraith', 'Hunter', 'Mortal', 'Mummy', 'Demon', 'Kuei-jin' ];
+
+	/**
+	 * `creature_type` filter value for an item that needs no creature type.
+	 */
+	const NO_CREATURE_TYPE = 'none';
+
+	/**
 	 * Default catalog root, relative to this file.
 	 */
 	const DEFAULT_ROOT = __DIR__ . '/../../data/catalog/items';
@@ -101,16 +116,19 @@ class Item_Catalog {
 	}
 
 	/**
-	 * Searches the loaded catalog by name (substring, case-insensitive), book slug, and `properties.item_type`.
+	 * Searches the loaded catalog by name (substring, case-insensitive), book slug, `properties.item_type`,
+	 * `properties.item_kind` and `properties.creature_type`. A `$creature` of `none` keeps the items that need no
+	 * creature type.
 	 *
 	 * @return array<int,array<string,mixed>>
 	 */
-	public static function search( string $query = '', string $book = '', string $item_type = '', string $root = self::DEFAULT_ROOT ): array {
+	public static function search( string $query = '', string $book = '', string $item_type = '', string $root = self::DEFAULT_ROOT, string $kind = '', string $creature = '' ): array {
 		$items = self::load( $root )['items'];
 
 		if ( $query !== '' ) {
 			$items = array_values( array_filter( $items, static function ( array $item ) use ( $query ): bool {
-				return stripos( (string) ( $item['name'] ?? '' ), $query ) !== false;
+				return stripos( (string) ( $item['name'] ?? '' ), $query ) !== false
+					|| stripos( (string) ( $item['name_pt'] ?? '' ), $query ) !== false;
 			} ) );
 		}
 		if ( $book !== '' ) {
@@ -123,7 +141,43 @@ class Item_Catalog {
 				return strcasecmp( (string) ( $item['properties']['item_type'] ?? '' ), $item_type ) === 0;
 			} ) );
 		}
+		if ( $kind !== '' ) {
+			$items = array_values( array_filter( $items, static function ( array $item ) use ( $kind ): bool {
+				return strcasecmp( (string) ( $item['properties']['item_kind'] ?? '' ), $kind ) === 0;
+			} ) );
+		}
+		if ( $creature !== '' ) {
+			$items = array_values( array_filter( $items, static function ( array $item ) use ( $creature ): bool {
+				$needs = (string) ( $item['properties']['creature_type'] ?? '' );
+				return strcasecmp( $creature, self::NO_CREATURE_TYPE ) === 0 ? $needs === '' : strcasecmp( $needs, $creature ) === 0;
+			} ) );
+		}
 
+		return $items;
+	}
+
+	/**
+	 * The items in the order a list shows them: by kind, items for every creature type before those that need one,
+	 * then by name.
+	 *
+	 * @param array<int,array<string,mixed>> $items
+	 * @return array<int,array<string,mixed>>
+	 */
+	public static function in_list_order( array $items ): array {
+		$kind_rank = array_flip( self::KINDS );
+		usort( $items, static function ( array $a, array $b ) use ( $kind_rank ): int {
+			$ra = $kind_rank[ (string) ( $a['properties']['item_kind'] ?? '' ) ] ?? count( $kind_rank );
+			$rb = $kind_rank[ (string) ( $b['properties']['item_kind'] ?? '' ) ] ?? count( $kind_rank );
+			if ( $ra !== $rb ) {
+				return $ra <=> $rb;
+			}
+			$na = (string) ( $a['properties']['creature_type'] ?? '' ) !== '' ? 1 : 0;
+			$nb = (string) ( $b['properties']['creature_type'] ?? '' ) !== '' ? 1 : 0;
+			if ( $na !== $nb ) {
+				return $na <=> $nb;
+			}
+			return strcasecmp( (string) ( $a['name'] ?? '' ), (string) ( $b['name'] ?? '' ) );
+		} );
 		return $items;
 	}
 

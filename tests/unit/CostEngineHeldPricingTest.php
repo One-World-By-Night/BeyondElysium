@@ -3,6 +3,7 @@
 namespace BeyondElysium\Tests\Unit;
 
 use BeyondElysium\Database\Seeder;
+use BeyondElysium\Services\Block_Includes;
 use BeyondElysium\Services\Cost_Engine;
 use PHPUnit\Framework\TestCase;
 
@@ -12,12 +13,20 @@ use PHPUnit\Framework\TestCase;
  */
 class CostEngineHeldPricingTest extends TestCase {
 
-	/** @var array<string,object> Real seeded block definitions, decoded to objects like Schema_Block rows. */
+	/** @var array<string,object> Real seeded block definitions, decoded to objects and merged with the blocks they include, like Schema_Block reads. */
 	private static array $definitions = [];
 
 	public static function setUpBeforeClass(): void {
+		$own = [];
 		foreach ( Seeder::get_blocks_to_seed() as $block ) {
-			self::$definitions[ $block['slug'] ] = json_decode( json_encode( $block['definition'] ) );
+			$own[ $block['slug'] ] = json_decode( json_encode( $block['definition'] ) );
+		}
+		foreach ( $own as $slug => $definition ) {
+			$included = [];
+			foreach ( Block_Includes::slugs( $definition ) as $other ) {
+				$included[ $other ] = $own[ $other ];
+			}
+			self::$definitions[ $slug ] = $included === [] ? $definition : Block_Includes::merge( $definition, $included );
 		}
 	}
 

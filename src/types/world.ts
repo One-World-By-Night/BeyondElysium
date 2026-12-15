@@ -63,13 +63,29 @@ export interface LocationDisplay {
 export interface CatalogItemEntry {
 	key: string;
 	name: string;
+	name_pt?: string;
 	object_type: 'item';
 	description?: string;
 	properties: Record< string, unknown >;
-	source: { book: string; code: string; page: number };
+	source: { book: string; code?: string; page?: number };
 	book: string;
 	book_slug: string;
 	book_ref: string;
+}
+
+/**
+ * One page of the item catalog with the totals the filters need: how many items match, and the item types, kinds and
+ * creature types the whole catalog holds.
+ */
+export interface CatalogItemPage {
+	items: CatalogItemEntry[];
+	books: CatalogBookRef[];
+	total: number;
+	page: number;
+	per_page: number;
+	item_types: string[];
+	kinds: string[];
+	creature_types: string[];
 }
 
 /**
@@ -301,6 +317,13 @@ export const WORLD_OBJECT_SCHEMAS: Record<
 	item: {
 		item_type: 'string',
 		item_subtype: 'string',
+		item_kind: 'string',
+		creature_type: 'string',
+		affiliation: 'string',
+		item_group: 'string',
+		prerequisites: 'string',
+		book_cost: 'string',
+		printed_in: 'string',
 		level: 'int',
 		bonus: 'int',
 		damage_type: 'string',

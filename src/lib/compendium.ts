@@ -27,6 +27,22 @@ export function isFamily( entry: CompendiumEntry ): entry is CompendiumFamily {
 }
 
 /**
+ * Whether a power family has a level, a pick or an alternate of this name.
+ */
+export function familyHasName( entry: CompendiumEntry, name: string ): boolean {
+	return (
+		isFamily( entry ) &&
+		entry.levels.some(
+			( level ) =>
+				level.power_name === name ||
+				level.alternates.some(
+					( alternate ) => alternate.power_name === name
+				)
+		)
+	);
+}
+
+/**
  * Entries under their group and then their subgroup, each in the order first met; entries with no group come first.
  */
 export function groupEntries< T extends { group: string | null } >(

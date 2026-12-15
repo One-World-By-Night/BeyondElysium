@@ -943,7 +943,7 @@ class Creation_Tally {
 			$power_name = isset( $row['power_name'] ) && $row['power_name'] !== '' ? (string) $row['power_name'] : null;
 
 			if ( $power_name !== null ) {
-				$level = $power !== null ? Trait_Alias_Resolver::find_level_by_name( Power_Levels::all( $power ), $power_name ) : null;
+				$level = $power !== null ? Power_Levels::find_named( $power, $power_name ) : null;
 				$price = Cost_Engine::price_tiered_power_change( [], $definition, 'add_trait', [ 'block_slug' => $slug, 'trait' => [ 'name' => $name, 'power_name' => $power_name ] ], $in_type );
 				$units[] = (object) [
 					'section'  => $slug,

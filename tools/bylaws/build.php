@@ -10,10 +10,12 @@
 
 defined( 'ABSPATH' ) || define( 'ABSPATH', __DIR__ . '/' );
 
+require_once __DIR__ . '/../../beyond-elysium/includes/Services/Block_Includes.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Catalog_Validator.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Cost_Engine.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/In_Type.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Creation_Tally.php';
+require_once __DIR__ . '/../../beyond-elysium/includes/Services/Item_Catalog.php';
 require_once __DIR__ . '/../../beyond-elysium/includes/Services/Catalog_Reader.php';
 require_once __DIR__ . '/catalog-families.php';
 

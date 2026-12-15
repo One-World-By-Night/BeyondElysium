@@ -60,7 +60,9 @@
       "Thaumaturgy (Camarilla)",
       "Wanga"
     ],
-    "tradition_aliases": { "Sadhanna": "Sadhana" },
+    "tradition_aliases": {
+      "Sadhanna": "Sadhana"
+    },
     "powers": [
       {
         "name": "Movement of the Mind (2nd ed.)",
@@ -237,7 +239,10 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Disfigurement",
-            "cost": "3"
+            "cost": "3",
+            "aliases": [
+              "Disfiguration"
+            ]
           },
           {
             "level": 3,

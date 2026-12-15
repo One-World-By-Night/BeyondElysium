@@ -27,7 +27,7 @@ class Change_Validator {
 	/**
 	 * Keys a tiered_power entry may carry.
 	 */
-	const TIERED_POWER_KEYS = [ 'name', 'level', 'power_name', 'tradition', 'custom' ];
+	const TIERED_POWER_KEYS = [ 'name', 'level', 'power_name', 'tradition', 'custom', 'alternates' ];
 
 	/**
 	 * Upper bounds that keep a stored value sane.
@@ -645,6 +645,17 @@ class Change_Validator {
 			}
 			$trait['level'] = $level;
 		}
+		if ( array_key_exists( 'alternates', $trait ) ) {
+			$chosen = self::normalize_alternates( $trait, $type, $family, $family !== null ? $families[ $family ] : null, $power_name, $held_rows );
+			if ( ! $chosen['ok'] ) {
+				return $chosen;
+			}
+			if ( $chosen['alternates'] === null ) {
+				unset( $trait['alternates'] );
+			} else {
+				$trait['alternates'] = $chosen['alternates'];
+			}
+		}
 		if ( array_key_exists( 'tradition', $trait ) ) {
 			$trait['tradition'] = is_string( $trait['tradition'] ) ? self::text( $trait['tradition'], 200 ) : '';
 			// A removal names the row that is leaving as it is stored; any other change names what the row becomes.
@@ -672,6 +683,60 @@ class Change_Validator {
 		}
 
 		return [ 'ok' => true, 'change_data' => self::with_display_keys( $data, [ 'block_slug' => $block_slug, 'trait' => $trait ] ) ];
+	}
+
+	/**
+	 * The power a change chooses at each ladder level that has alternates, as `level => power name` in the catalog's own
+	 * spelling. A choice of the rung's own power is dropped (it is the default), and so is one above the level held after
+	 * the change. Null in `alternates` means the change carries none: a pick, a custom entry or a removal has no choices.
+	 *
+	 * @param array<string,mixed>      $trait
+	 * @param object|null              $power     The catalog family the change names.
+	 * @param array<int,array<string,mixed>> $held_rows
+	 * @return array{ok:true,alternates:?array<int|string,string>}|array{ok:false,code:string,message:string,args:array<int,mixed>}
+	 */
+	private static function normalize_alternates( array $trait, string $type, ?string $family, ?object $power, ?string $power_name, array $held_rows ): array {
+		if ( $power === null || $family === null || $power_name !== null || $type === 'remove_trait' ) {
+			return [ 'ok' => true, 'alternates' => null ];
+		}
+		$raw = $trait['alternates'];
+		if ( ! is_array( $raw ) || ( $raw !== [] && array_is_list( $raw ) ) ) {
+			return self::fail( 'invalid_param', 'alternates must name a power for each level.' );
+		}
+
+		if ( array_key_exists( 'level', $trait ) && $trait['level'] !== null ) {
+			$after = (int) $trait['level'];
+		} elseif ( $type === 'add_trait' ) {
+			$after = 1;
+		} else {
+			$after = 0;
+			foreach ( $held_rows as $row ) {
+				if ( ( $row['name'] ?? null ) === $family && ( $row['power_name'] ?? '' ) === '' ) {
+					$after = (int) ( $row['level'] ?? 0 );
+					break;
+				}
+			}
+		}
+
+		$chosen = [];
+		foreach ( $raw as $key => $name ) {
+			if ( ! is_numeric( $key ) || ! is_string( $name ) ) {
+				return self::fail( 'invalid_param', 'alternates must name a power for each level.' );
+			}
+			$at = (int) $key;
+			if ( $at < 1 || $at > $after ) {
+				continue;
+			}
+			$resolved = Power_Levels::resolve_choice( $power, $at, $name );
+			if ( $resolved === null ) {
+				return self::fail( 'unknown_alternate', '"%1$s" is not a power of %2$s at level %3$d.', [ self::text( $name, 200 ), $family, $at ] );
+			}
+			if ( $resolved !== ( Power_Levels::choices_at( $power, $at )[0] ?? '' ) ) {
+				$chosen[ (string) $at ] = $resolved;
+			}
+		}
+		ksort( $chosen, SORT_NUMERIC );
+		return [ 'ok' => true, 'alternates' => $chosen ];
 	}
 
 	/**
@@ -761,7 +826,9 @@ class Change_Validator {
 	}
 
 	/**
-	 * Refuses a `spent_from` block's purchase without enough unspent dots in its named Virtue (or similar) pool;
+	 * Refuses a `spent_from` block's purchase without enough unspent dots in its named Virtue (or similar) pool; a
+	 * family that declares `spends_virtue: false` takes nothing from any pool and is held to neither the rank order nor
+	 * the primary path, only to its creed restriction;
 	 * refuses a purchase of a creed-restricted family (`creed_restricted_to`) for a character of any other creed;
 	 * refuses a rank bought without already holding the same family's own next-lower rank (`rank_not_unlocked`,
 	 * skipped for a family's first rank); and, when `creed_check` is declared, refuses a non-primary family's
@@ -806,6 +873,10 @@ class Change_Validator {
 			if ( ! in_array( $current_creed, $family->creed_restricted_to, true ) ) {
 				return self::fail( 'creed_restricted', '%s is restricted to %s.', [ $family_name, implode( ' or ', $family->creed_restricted_to ) ] );
 			}
+		}
+
+		if ( ( $family->spends_virtue ?? true ) === false ) {
+			return [ 'ok' => true, 'change_data' => $data ];
 		}
 
 		$rank = null;

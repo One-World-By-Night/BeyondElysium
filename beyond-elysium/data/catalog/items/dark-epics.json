@@ -21,8 +21,10 @@
     {
       "key": "broken-bottle",
       "name": "Broken Bottle",
+      "name_pt": "Garrafa Quebrada",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 1,
         "negatives": [ { "name": "Fragile" }, { "name": "Short" } ],
@@ -35,8 +37,10 @@
     {
       "key": "knife-dagger",
       "name": "Knife/Dagger",
+      "name_pt": "Faca/Adaga",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Short" } ],
@@ -51,6 +55,7 @@
       "name": "Club/Stake",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Clumsy" } ],
@@ -66,6 +71,7 @@
       "name": "Mace/Small Axe",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Clumsy" } ],
@@ -79,8 +85,10 @@
     {
       "key": "shortsword",
       "name": "Shortsword",
+      "name_pt": "Espada Curta",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 2,
         "negatives": [ { "name": "Short" } ],
@@ -94,8 +102,10 @@
     {
       "key": "fencing-blades",
       "name": "Fencing Blades",
+      "name_pt": "Lâminas de Esgrima",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Fragile" } ],
@@ -104,6 +114,7 @@
         "availability": [ { "name": "Any" } ],
         "powers": "Speed"
       },
+      "description": "<p>Few hunters or other mortals rely on the fencing weapons of yesteryear, though exceptions exist. These thin blades rely on speed instead of strength, and they inflict most of their damage from piercing rather than slashing. Foils and rapiers just aren’t as popular as symbols of magic, and the practice foils lack much real effectiveness. Those melee artists who practice combat fencing are more likely to use a heavy French foil, a Spanish or Italian rapier, or a German schlager. These weapons are thicker and more deadly than the modern sport tools with which most people are familiar. Fencing blades also include the katana, simply because using a katana relies more on speed than on strength. Most katana are crafted by hand. While mass-produced versions exist, they are substantially inferior to their pure cousins.</p>",
       "source": { "book": "Dark Epics", "code": "WW05027", "page": 83 }
     },
     {
@@ -111,6 +122,7 @@
       "name": "Spear/Staff",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Heavy" } ],
@@ -124,8 +136,10 @@
     {
       "key": "broadsword",
       "name": "Broadsword",
+      "name_pt": "Espadão",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Heavy" } ],
@@ -140,6 +154,7 @@
       "name": "Large Axe",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 3,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -155,6 +170,7 @@
       "name": "Greatsword/Polearm/Scythe",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Melee",
         "bonus": 4,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -170,6 +186,7 @@
       "name": "Thrown Rock",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 0,
         "negatives": [ { "name": "Clumsy" } ],
@@ -184,6 +201,7 @@
       "name": "Thrown Dagger, Knife or Shuriken",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 1,
         "negatives": [ { "name": "Clumsy" } ],
@@ -196,8 +214,10 @@
     {
       "key": "molotov-cocktail",
       "name": "Molotov Cocktail",
+      "name_pt": "Coquetel Molotov",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 2,
         "negatives": [ { "name": "Fragile" } ],
@@ -213,6 +233,7 @@
       "name": "Grenade",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 2,
         "negatives": [ { "name": "Clumsy" } ],
@@ -228,6 +249,7 @@
       "name": "Thrown Small Axe",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 2,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -242,6 +264,7 @@
       "name": "Thrown Spear",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Throwing",
         "bonus": 3,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -255,8 +278,10 @@
     {
       "key": "crossbow",
       "name": "Crossbow",
+      "name_pt": "Besta",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Ranged",
         "bonus": 2,
         "negatives": [ { "name": "Heavy" }, { "name": "Slow" } ],
@@ -273,6 +298,7 @@
       "name": "Shortbow",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Ranged",
         "bonus": 2,
         "negatives": [ { "name": "Fragile" } ],
@@ -289,6 +315,7 @@
       "name": "Compound Bow/Longbow",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Ranged",
         "bonus": 3,
         "negatives": [ { "name": "Fragile" }, { "name": "Heavy" } ],
@@ -303,8 +330,10 @@
     {
       "key": "pistol",
       "name": "Pistol",
+      "name_pt": "Pistola",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 2,
         "negatives": [ { "name": "Loud" } ],
@@ -318,8 +347,10 @@
     {
       "key": "heavy-pistol",
       "name": "Heavy Pistol",
+      "name_pt": "Pistola Pesada",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 2,
         "negatives": [ { "name": "Loud" } ],
@@ -334,8 +365,10 @@
     {
       "key": "submachine-gun",
       "name": "Submachine Gun",
+      "name_pt": "Submetralhadora",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 2,
         "negatives": [ { "name": "Loud" } ],
@@ -350,8 +383,10 @@
     {
       "key": "rifle",
       "name": "Rifle",
+      "name_pt": "Fuzil",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -366,8 +401,10 @@
     {
       "key": "shotgun",
       "name": "Shotgun",
+      "name_pt": "Espingarda",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -384,6 +421,7 @@
       "name": "Sniper Rifle",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -398,8 +436,10 @@
     {
       "key": "assault-rifle",
       "name": "Assault Rifle",
+      "name_pt": "Fuzil de Assalto",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -416,6 +456,7 @@
       "name": "Combat Shotgun",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 3,
         "negatives": [ { "name": "Loud" } ],
@@ -432,6 +473,7 @@
       "name": "Flame Thrower",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 0,
         "negatives": [ { "name": "Clumsy" }, { "name": "Hot" }, { "name": "Heavy" } ],
@@ -448,6 +490,7 @@
       "name": "Stake Thrower",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm",
         "bonus": 2,
         "negatives": [ { "name": "Loud" } ],
@@ -464,6 +507,7 @@
       "name": "Armor-Piercing Ammunition",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm Add-on",
         "availability": [ { "name": "Police 4, Street 4 or Underworld 3" } ],
         "powers": "Armor-piercing"
@@ -476,6 +520,7 @@
       "name": "Incendiary Ammunition",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm Add-on",
         "availability": [ { "name": "Police 5, Underworld 4" } ],
         "powers": "Incendiary (limited as described below)"
@@ -488,6 +533,7 @@
       "name": "Scope",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm Add-on",
         "availability": [ { "name": "Any" } ]
       },
@@ -499,6 +545,7 @@
       "name": "Sound Suppression",
       "object_type": "item",
       "properties": {
+        "item_kind": "Weapon",
         "item_type": "Firearm Add-on",
         "availability": [ { "name": "Police 4, Street 4 or Underworld 3" } ]
       },
@@ -510,6 +557,7 @@
       "name": "Leather",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Antique",
         "level": 1,
@@ -522,8 +570,10 @@
     {
       "key": "chain-mail",
       "name": "Chain-mail",
+      "name_pt": "Cota de malha",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Antique",
         "level": 2,
@@ -531,14 +581,16 @@
         "concealability": "Trenchcoat",
         "availability": [ { "name": "Any. Chain-mail generally must be custom made, and it can cost upward of $500 or more." } ]
       },
-      "description": "Health Levels: 2. Antique armor does not provide protection from firearms. Chain-mail armor is bulky, and it extends below the waist.",
+      "description": "<p>Health Levels: 2. Antique armor does not provide protection from firearms. Chain-mail armor is bulky, and it extends below the waist.</p><p>This category covers most medium levels of armor, including scale and brigandine. True chain-mail is quite rare in the modern age, but many elders and some mortal hunters keep a suit on hand. This category also covers leather armor reinforced with plates (metal or ceramic) or rattan armor.</p>",
       "source": { "book": "Dark Epics", "code": "WW05027", "page": 89 }
     },
     {
       "key": "plate-mail",
       "name": "Plate mail",
+      "name_pt": "Cota de placas",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Antique",
         "level": 3,
@@ -546,14 +598,16 @@
         "concealability": "NA",
         "availability": [ { "name": "Any. Plate mail generally must be custom-ordered, and it can cost upward of $3,000 or more." } ]
       },
-      "description": "Health Levels: 3. Antique armor does not provide protection from firearms.",
+      "description": "<p>Health Levels: 3. Antique armor does not provide protection from firearms.</p><p>Extremely expensive and hard to come by, these ornate suits of interlocking metal plates provide excellent protection but sacrifice a great deal of mobility. This category also covers full samurai armor, which is most likely antique.</p>",
       "source": { "book": "Dark Epics", "code": "WW05027", "page": 89 }
     },
     {
       "key": "ballistic-vest",
       "name": "Ballistic Vest",
+      "name_pt": "Colete balístico",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Modern",
         "level": 2,
@@ -561,7 +615,7 @@
         "concealability": "Can be worn concealed under a normal shirt, or clothing can be disguised to mimic its effects",
         "availability": [ { "name": "Any, mail order" } ]
       },
-      "description": "Health Levels: 2. Most modern armor is made of materials designed to stop and reduce shock from bullets; a ballistic vest does not protect against melee weapons.",
+      "description": "<p>Health Levels: 2. Most modern armor is made of materials designed to stop and reduce shock from bullets; a ballistic vest does not protect against melee weapons.</p><p>Popular usage calls this sort of vest “bulletproof,” but that’s wishful thinking. It spreads around the damage from most bullets, and is relatively easy to conceal under an outer shirt or jacket. It also requires much less justification than archaic armor does when authorities notice it.</p>",
       "source": { "book": "Dark Epics", "code": "WW05027", "page": 89 }
     },
     {
@@ -569,6 +623,7 @@
       "name": "Reinforced Vest",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Modern",
         "level": 2,
@@ -584,6 +639,7 @@
       "name": "Riot Suit",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Armor",
         "item_subtype": "Modern",
         "level": 3,
@@ -597,29 +653,33 @@
     {
       "key": "small-shield",
       "name": "Small Shield",
+      "name_pt": "Escudo pequeno",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Shield",
         "bonus": 1,
         "negatives": [],
         "concealability": "Jacket",
         "availability": [ { "name": "Any" } ]
       },
-      "description": "Small shields (or bucklers) protect against melee and unarmed attacks.",
+      "description": "<p>Small shields (or bucklers) protect against melee and unarmed attacks.</p><p>A small shield has the Negative Trait: Heavy. Whenever anyone attacks the bearer of the shield successfully, the attacker must then succeed or tie on a Simple Test, or the shield absorbs the damage.</p>",
       "source": { "book": "Dark Epics", "code": "WW05027", "page": 89 }
     },
     {
       "key": "large-shield",
       "name": "Large Shield",
+      "name_pt": "Escudo grande",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Shield",
         "bonus": 2,
         "negatives": [ { "name": "Heavy" } ],
         "concealability": "NA",
         "availability": [ { "name": "Any" } ]
       },
-      "description": "Large shields protect against melee and unarmed attacks, as well as ranged and thrown weapons.",
+      "description": "<p>Large shields protect against melee and unarmed attacks, as well as ranged and thrown weapons.</p><p>A large shield has the Negative Traits: Heavy and Clumsy. Whenever anyone attacks the bearer of the shield successfully, the attacker must then succeed on a Simple Test, or the shield absorbs the damage.</p>",
       "source": { "book": "Dark Epics", "code": "WW05027", "page": 89 }
     },
     {
@@ -627,6 +687,7 @@
       "name": "Body Shield",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Shield",
         "bonus": 2,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
@@ -641,6 +702,7 @@
       "name": "Riot Shield",
       "object_type": "item",
       "properties": {
+        "item_kind": "Armor",
         "item_type": "Shield",
         "bonus": 2,
         "negatives": [ { "name": "Clumsy" }, { "name": "Heavy" } ],
