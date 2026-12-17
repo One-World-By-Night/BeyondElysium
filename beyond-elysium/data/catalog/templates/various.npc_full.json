@@ -48,7 +48,8 @@
       { "order": 33, "title": "Theurgy", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-theurgy" },
       { "order": 34, "title": "Fomori Powers", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-fomori" },
       { "order": 35, "title": "Bioenhancements", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-bioenhancements" },
-      { "order": 36, "title": "Roleplaying Notes", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "npc-roleplaying-notes" }
+      { "order": 36, "title": "Qiao (Kuei-Jin)", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "kueijin-qiao" },
+      { "order": 37, "title": "Roleplaying Notes", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "npc-roleplaying-notes" }
     ]
   }
 }

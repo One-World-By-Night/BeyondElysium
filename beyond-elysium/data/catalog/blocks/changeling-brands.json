@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "slug": "changeling-brands",
+  "name": "Brands",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Brand"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Brand of the Cadaver",
+        "cost": null,
+        "tier": null,
+        "group": "Dauntain",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 359",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Brand of the Forsaken",
+        "cost": null,
+        "tier": null,
+        "group": "Dauntain",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 359",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Brand of the Iconoclast",
+        "cost": null,
+        "tier": null,
+        "group": "Dauntain",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 359",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Brand of the Lich",
+        "cost": null,
+        "tier": null,
+        "group": "Dauntain",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 359",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Brand of the Quisling",
+        "cost": null,
+        "tier": null,
+        "group": "Dauntain",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 360",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Brand of the Unholy",
+        "cost": null,
+        "tier": null,
+        "group": "Dauntain",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 360",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ],
+    "count_is_cost": true
+  }
+}

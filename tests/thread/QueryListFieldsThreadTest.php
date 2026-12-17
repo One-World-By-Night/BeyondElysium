@@ -39,11 +39,15 @@ class QueryListFieldsThreadTest extends WP_UnitTestCase {
 			'wraith-passions' => [ [ 'name' => 'Tenderness', 'count' => 4 ] ],
 			'wraith-fetters'  => [ [ 'name' => 'The Old Clock', 'count' => 3 ] ],
 			'wraith-thorns'   => [ [ 'name' => 'Haunted by the Dead', 'count' => 1 ] ],
+			'wraith-identity' => [ 'Life' => 'Cop', 'Death' => 'Suicide', 'Regret' => 'Unfinished Business' ],
 		] );
 		// A Bête keeps Fera's Backgrounds and Werewolf's Health.
 		$this->character( 'Query Bete', 'bete', [
 			'fera-backgrounds' => [ [ 'name' => 'Allies', 'count' => 1 ], [ 'name' => 'Bureaucracy', 'count' => 2 ] ],
 			'werewolf-health'  => [ [ 'name' => 'Bruised', 'count' => 1 ] ],
+		] );
+		$this->character( 'Query Garou', 'werewolf', [
+			'werewolf-identity' => [ 'Tribe' => 'Uktena', 'Camp' => 'Ghost Dancers' ],
 		] );
 		$this->character( 'Query Mage', 'mage', [ 'mage-resources' => [] ] );
 	}
@@ -76,6 +80,18 @@ class QueryListFieldsThreadTest extends WP_UnitTestCase {
 		$this->assertSame( [ 'Query Wraith' ], $this->matching( 'thorns', 'Haunted by the Dead' ) );
 	}
 
+	public function test_a_wraiths_life_death_and_regret_are_searchable(): void {
+		$this->assertSame( [ 'Query Wraith' ], $this->matching( 'life', 'Cop' ) );
+		$this->assertSame( [ 'Query Wraith' ], $this->matching( 'death', 'Suicide' ) );
+		$this->assertSame( [ 'Query Wraith' ], $this->matching( 'regret', 'Unfinished Business' ) );
+		$this->assertSame( [], $this->matching( 'life', 'Suicide' ) );
+	}
+
+	public function test_a_garous_camp_is_searchable(): void {
+		$this->assertSame( [ 'Query Garou' ], $this->matching( 'camp', 'Ghost Dancers' ) );
+		$this->assertSame( [], $this->matching( 'camp', 'Uktena' ) );
+	}
+
 	public function test_a_name_nobody_holds_finds_no_one(): void {
 		$this->assertSame( [], $this->matching( 'bonds', 'Nobody Here' ) );
 	}
@@ -98,13 +114,13 @@ class QueryListFieldsThreadTest extends WP_UnitTestCase {
 	}
 
 	public function test_a_character_without_the_block_matches_nothing_for_any_of_them(): void {
-		foreach ( [ 'bonds', 'guanxi', 'passions', 'fetters', 'thorns', 'poarchetype', 'backgrounds', 'healthlevels' ] as $field ) {
+		foreach ( [ 'bonds', 'guanxi', 'passions', 'fetters', 'thorns', 'poarchetype', 'backgrounds', 'healthlevels', 'life', 'death', 'regret', 'camp' ] as $field ) {
 			$this->assertNotContains( 'Query Mage', $this->matching( $field, 'Bruised' ), $field );
 		}
 	}
 
 	public function test_every_one_of_them_is_offered_as_searchable(): void {
-		foreach ( [ 'bonds', 'guanxi', 'passions', 'fetters', 'thorns', 'poarchetype', 'backgrounds', 'healthlevels' ] as $field ) {
+		foreach ( [ 'bonds', 'guanxi', 'passions', 'fetters', 'thorns', 'poarchetype', 'backgrounds', 'healthlevels', 'life', 'death', 'regret', 'camp' ] as $field ) {
 			$this->assertTrue( Field_Registry::is_mapped( $field ), "{$field} is not mapped" );
 		}
 	}

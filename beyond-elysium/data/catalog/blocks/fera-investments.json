@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "slug": "fera-investments",
+  "name": "Investments",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Investment"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Devouring Touch",
+        "cost": "6",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm 2nd, pg. 142",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Hunter's Eye",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm 2nd, pg. 142",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Incredible Beauty",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm 2nd, pg. 142",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Inferno's Kiss",
+        "cost": "5",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm 2nd, pg. 142",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Poison Immunity",
+        "cost": "3",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Fera row: Book of the Wyrm 2nd, pg. 142",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ]
+  }
+}

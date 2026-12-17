@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "slug": "hunter-orisons",
+  "name": "Orisons",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Orison"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Blessing of Years",
+        "cost": null,
+        "tier": null,
+        "group": "Self-Control",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 175",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Eye of Vigilance",
+        "cost": null,
+        "tier": null,
+        "group": "Self-Control",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 175",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Moral Compass",
+        "cost": null,
+        "tier": null,
+        "group": "Conscience",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 174",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Noah's Favor",
+        "cost": null,
+        "tier": null,
+        "group": "Conscience",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 174",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Sanguine Hymn",
+        "cost": null,
+        "tier": null,
+        "group": "Courage",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 175",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Talespinner",
+        "cost": null,
+        "tier": null,
+        "group": "Courage",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 176",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Heirophant",
+        "cost": null,
+        "tier": null,
+        "group": "Courage",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 175",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Penitent Man",
+        "cost": null,
+        "tier": null,
+        "group": "Self-Control",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 175",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The True Innocent",
+        "cost": null,
+        "tier": null,
+        "group": "Conscience",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 174",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ],
+    "count_is_cost": true
+  }
+}

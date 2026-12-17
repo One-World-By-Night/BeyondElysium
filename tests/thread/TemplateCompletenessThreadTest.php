@@ -123,6 +123,41 @@ class TemplateCompletenessThreadTest extends WP_UnitTestCase {
 	}
 
 	/**
+	 * The Wraith combination Arcanoi and Shadecraft sections reach an existing site's system sheets through the repair, in
+	 * the order the stack declares them and after the Arcanoi.
+	 */
+	public function test_stripped_wraith_combination_and_shadecraft_sections_are_restored_after_the_arcanoi(): void {
+		foreach ( [ 'sheet_full', 'npc_full' ] as $type ) {
+			$template = Template::globals( [ 'stack_slug' => 'wraith', 'template_type' => $type ] )[0];
+			$layout   = $template->layout;
+
+			$layout['sections'] = array_values( array_filter(
+				$layout['sections'],
+				static fn( $section ) => ! in_array( $section['block_slug'], [ 'wraith-combo-arcanoi', 'wraith-shadecraft' ], true )
+			) );
+			Template::update( (int) $template->id, [ 'layout' => $layout ] );
+			$this->assertNotContains( 'wraith-combo-arcanoi', $this->shown_blocks( (int) $template->id ) );
+			$this->assertNotContains( 'wraith-shadecraft', $this->shown_blocks( (int) $template->id ) );
+
+			Schema::complete_full_sheet_templates();
+
+			$slugs = $this->shown_blocks( (int) $template->id );
+			$this->assertContains( 'wraith-combo-arcanoi', $slugs, $type );
+			$this->assertContains( 'wraith-shadecraft', $slugs, $type );
+			$this->assertGreaterThan(
+				array_search( 'wraith-arcanoi', $slugs, true ),
+				array_search( 'wraith-combo-arcanoi', $slugs, true ),
+				"{$type}: the combination Arcanoi were put ahead of the Arcanoi."
+			);
+			$this->assertSame(
+				array_search( 'wraith-combo-arcanoi', $slugs, true ) + 1,
+				array_search( 'wraith-shadecraft', $slugs, true ),
+				"{$type}: Shadecraft does not follow the combination Arcanoi."
+			);
+		}
+	}
+
+	/**
 	 * A health section is full width, so the trio of trait sections declared right after it never crowds into
 	 * whatever row space a half or third width would have left over.
 	 */

@@ -92,6 +92,12 @@
         "required": false
       },
       {
+        "block_slug": "mage-investments",
+        "label": "Investments",
+        "display_order": 62,
+        "required": false
+      },
+      {
         "block_slug": "mage-resources",
         "label": "Resources",
         "display_order": 80,

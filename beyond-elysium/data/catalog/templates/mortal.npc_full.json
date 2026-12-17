@@ -230,7 +230,25 @@
         "block_slug": "changeling-realms"
       },
       {
-        "order": 14,
+        "order": 25,
+        "title": "Blood Affinities",
+        "width": "full",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "mortal-blood-affinities"
+      },
+      {
+        "order": 26,
+        "title": "True Faith",
+        "width": "full",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "mortal-true-faith"
+      },
+      {
+        "order": 27,
         "title": "Merits",
         "width": "third",
         "column": 1,
@@ -239,7 +257,7 @@
         "block_slug": "mortal-merits"
       },
       {
-        "order": 15,
+        "order": 28,
         "title": "Flaws",
         "width": "third",
         "column": 1,
@@ -248,7 +266,7 @@
         "block_slug": "mortal-flaws"
       },
       {
-        "order": 16,
+        "order": 29,
         "title": "Derangements",
         "width": "third",
         "column": 1,
@@ -257,7 +275,7 @@
         "block_slug": "met-derangements"
       },
       {
-        "order": 17,
+        "order": 30,
         "title": "Roleplaying Notes",
         "width": "full",
         "column": 1,

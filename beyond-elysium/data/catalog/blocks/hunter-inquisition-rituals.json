@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "slug": "hunter-inquisition-rituals",
+  "name": "Inquisition Rituals",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Sorcery Ritual"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Blessed Vigilance",
+        "cost": null,
+        "tier": "basic",
+        "group": "Inquisition",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 194",
+        "note": "Level 1",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Fortunes of War",
+        "cost": null,
+        "tier": "intermediate",
+        "group": "Inquisition",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 196",
+        "note": "Level 4",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Hallow Ground",
+        "cost": null,
+        "tier": "basic",
+        "group": "Inquisition",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 194",
+        "note": "Level 1",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Holy Rite of Exorcism",
+        "cost": null,
+        "tier": "basic",
+        "group": "Inquisition",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 195",
+        "note": "Level 1",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Plage Ward",
+        "cost": null,
+        "tier": "basic",
+        "group": "Inquisition",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 195",
+        "note": "Level 2",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Sunstone",
+        "cost": null,
+        "tier": "basic",
+        "group": "Inquisition",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 195",
+        "note": "Level 2",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Forge of God",
+        "cost": null,
+        "tier": "advanced",
+        "group": "Inquisition",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Dark Ages Inquisitor, pg. 196",
+        "note": "Level 5",
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ],
+    "count_is_cost": true
+  }
+}

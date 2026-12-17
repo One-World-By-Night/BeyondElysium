@@ -123,6 +123,12 @@
         "required": false
       },
       {
+        "block_slug": "vampire-investments",
+        "label": "Investments",
+        "display_order": 66,
+        "required": false
+      },
+      {
         "block_slug": "vampire-statuses",
         "label": "Status",
         "display_order": 70,

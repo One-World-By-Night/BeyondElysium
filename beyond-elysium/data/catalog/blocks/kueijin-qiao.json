@@ -1,0 +1,525 @@
+{
+  "format": 1,
+  "slug": "kueijin-qiao",
+  "name": "Qiao",
+  "kind": "block",
+  "section_type": "tiered_power",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Qiao rows of the Kuei-jin line (Laws of the East; World of Darkness Time of Judgment)",
+      "Basic 3, Intermediate 5 and Advanced 8 as the sheet prices them; the Elder and Master powers carry no price because the sheet gives none",
+      "Qiao rows of MET-Mechanics.xlsx: a power the sheet names with another spelling is an alias of the held power"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "_meta": {
+      "ranks": [
+        "basic",
+        "intermediate",
+        "advanced",
+        "elder",
+        "master"
+      ],
+      "ladder": {
+        "basic": 2,
+        "intermediate": 2,
+        "advanced": 1
+      },
+      "costs": {
+        "basic": 3,
+        "intermediate": 5,
+        "advanced": 8
+      },
+      "out_of_type": null,
+      "levels": null,
+      "categories": null,
+      "untiered": null
+    },
+    "atomic": true,
+    "allow_custom": true,
+    "powers": [
+      {
+        "name": "Qiao of the Chien",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 164",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Frozen River",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Stolen Serpent",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Celestial Barrier",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Clutch of the Wan Kuei",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Bite of the Mu",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Righteous Hungry Spirit",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Demon Eating Technique",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the Feng",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 164",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Barrier of Pain",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "The Closing Wound",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Spiritual Healing",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Escape from Death",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Flames of the Phoenix",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "The Lizard's Tail",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the I Shen",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 163",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Celestial Punishment",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Divine Bindings",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Heavenly Flames",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Celestial Fires",
+            "aliases": [
+              "Celestial Flames"
+            ],
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Heaven’s Thunder",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Haven's Judgment",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Divine Prohibition",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the Long Ling",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 164",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Eyes of the Dragon",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Dark Reflection",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Haunted Eyes",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Voice of the Yama Kings",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Divine Ordinance",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Mantal of Heaven",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Divine Mandate",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the Meng",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 164",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Balance of the Spirit",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Focus of the Mind",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Nightmare Exorcism",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Self-Exorcism",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Mental Dominion",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Mountain of Meditation",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Walking in Balance",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the Mo Kung",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 163",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Steel Skin",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Dragon’s Speed",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Tiger’s Strength",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Celestial Eyes",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Body of the Dragon",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Ten-Ox Strength",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Diamond Body",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the Shi",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 164",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Thousand Fists",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Spear Hand",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Burning Ghosts",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Steel Body",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Thousand Swords",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Hundred Warriors Strike",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Heaven Thunder Strike",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the Yu An",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East; World of Darkness Time of Judgment, pg. 163; World of Darkness Time of Judgment, pg. 164",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Opened Eyes",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Divine Perceptions",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Wind Talk",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Celestial Window",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Celestial Doorway",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Sight Without Eyes",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "The Eye of Heaven",
+              "cost": null
+            }
+          ]
+        }
+      },
+      {
+        "name": "Qiao of the Zhu Mao",
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: World of Darkness Time of Judgment, pg. 164; Laws of the East; World of Darkness Time of Judgment, pg. 165",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Cloud Walking",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Water Treading",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Wind Strike",
+            "cost": "5"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Mountain Stance",
+            "cost": "5"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Celestial Wind",
+            "cost": "8"
+          }
+        ],
+        "elder": {
+          "elder": [
+            {
+              "level": null,
+              "tier": "elder",
+              "power_name": "Arrow-Cutting",
+              "cost": null
+            }
+          ],
+          "master": [
+            {
+              "level": null,
+              "tier": "master",
+              "power_name": "Wind Racing Prana",
+              "cost": null
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

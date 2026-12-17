@@ -149,6 +149,61 @@ class HunterSpentFromAndRaisedByThreadTest extends WP_UnitTestCase {
 		$this->assertSame( 'creed_restricted', $response->get_data()['code'] );
 	}
 
+	/** @return array<string,array{0:string,1:string,2:string,3:string}> */
+	public static function creeds_read_as_another(): array {
+		return [
+			'Wayward buys a Deviance edge' => [ 'Wayward', 'Vision', 'Deviance Path', 'Impart' ],
+			'Defender buys a Defense edge' => [ 'Defender', 'Zeal', 'Defense Path', 'Ward' ],
+			'Avenger buys a Vengeance edge' => [ 'Avenger', 'Zeal', 'Vengeance Path', 'Cleave' ],
+		];
+	}
+
+	/** @dataProvider creeds_read_as_another */
+	public function test_a_creed_the_catalog_reads_as_another_creed_buys_that_creeds_first_edge( string $creed, string $virtue, string $path, string $edge ): void {
+		$id = Character::create( [
+			'name'       => "{$creed} Test",
+			'stack_slug' => 'hunter',
+			'owner_type' => 'chronicle',
+			'owner_slug' => $this->slug,
+			'sheet_data' => [
+				'hunter-identity'  => [ 'Creed' => $creed ],
+				'hunter-virtues'   => [ $virtue => [ 'permanent' => 3, 'temporary' => 0, 'spent' => 0 ] ],
+				'hunter-resources' => [ 'Conviction' => [ 'permanent' => 3, 'temporary' => 0 ] ],
+			],
+		] );
+
+		$response = $this->send( 'POST', "/characters/{$id}/changes", [
+			'change_type' => 'add_trait',
+			'category'    => 'hunter-edges',
+			'change_data' => [ 'block_slug' => 'hunter-edges', 'trait' => [ 'name' => $path, 'power_name' => $edge ] ],
+		] );
+
+		$this->assertSame( 201, $response->get_status(), wp_json_encode( $response->get_data() ) );
+	}
+
+	public function test_a_creed_read_as_another_still_has_to_buy_its_own_path_before_another(): void {
+		$id = Character::create( [
+			'name'       => 'Defender Elsewhere',
+			'stack_slug' => 'hunter',
+			'owner_type' => 'chronicle',
+			'owner_slug' => $this->slug,
+			'sheet_data' => [
+				'hunter-identity'  => [ 'Creed' => 'Defender' ],
+				'hunter-virtues'   => [ 'Mercy' => [ 'permanent' => 3, 'temporary' => 0, 'spent' => 0 ] ],
+				'hunter-resources' => [ 'Conviction' => [ 'permanent' => 3, 'temporary' => 0 ] ],
+			],
+		] );
+
+		$response = $this->send( 'POST', "/characters/{$id}/changes", [
+			'change_type' => 'add_trait',
+			'category'    => 'hunter-edges',
+			'change_data' => [ 'block_slug' => 'hunter-edges', 'trait' => [ 'name' => 'Innocence Path', 'power_name' => 'Hide' ] ],
+		] );
+
+		$this->assertSame( 400, $response->get_status() );
+		$this->assertSame( 'outranks_primary_path', $response->get_data()['code'] );
+	}
+
 	public function test_raising_mercy_converts_ten_temporary_conviction_and_adds_one_permanent_dot(): void {
 		[ , $owned_id ] = $this->owned_hunter( 3, 10 );
 

@@ -150,6 +150,33 @@
       },
       {
         "order": 16,
+        "title": "Fomorian Rewards",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "changeling-fomorian-rewards"
+      },
+      {
+        "order": 17,
+        "title": "Redes",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "changeling-redes"
+      },
+      {
+        "order": 18,
+        "title": "Brands",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "changeling-brands"
+      },
+      {
+        "order": 19,
         "title": "Merits",
         "width": "half",
         "column": 1,
@@ -158,7 +185,7 @@
         "block_slug": "changeling-merits"
       },
       {
-        "order": 17,
+        "order": 20,
         "title": "Flaws",
         "width": "half",
         "column": 1,
@@ -167,7 +194,7 @@
         "block_slug": "changeling-flaws"
       },
       {
-        "order": 18,
+        "order": 21,
         "title": "Derangements",
         "width": "half",
         "column": 1,
@@ -176,7 +203,7 @@
         "block_slug": "met-derangements"
       },
       {
-        "order": 19,
+        "order": 22,
         "title": "Roleplaying Notes",
         "width": "full",
         "column": 1,

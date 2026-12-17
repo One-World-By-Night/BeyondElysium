@@ -9467,11 +9467,14 @@
         }
       },
       {
-        "name": "Nagah: Kamaakshi",
+        "name": "Nagah: Kamakshi",
         "category_values": {
           "species": "Nagah",
-          "subgroup": "Kamaakshi"
+          "subgroup": "Kamakshi"
         },
+        "aliases": [
+          "Nagah: Kamaakshi"
+        ],
         "levels": [],
         "elder": {
           "basic": [

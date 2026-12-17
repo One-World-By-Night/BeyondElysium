@@ -833,7 +833,8 @@ class Change_Validator {
 	 * refuses a rank bought without already holding the same family's own next-lower rank (`rank_not_unlocked`,
 	 * skipped for a family's first rank); and, when `creed_check` is declared, refuses a non-primary family's
 	 * purchase once it would hold more picks than the family named for the character's own creed holds
-	 * (`outranks_primary_path`, the creed name plus " Path").
+	 * (`outranks_primary_path`, the creed name plus " Path"). A creed that `creed_aliases` names is read as the creed it is
+	 * the same as for both of those checks.
 	 *
 	 * @param object              $definition
 	 * @param array<string,mixed> $sheet_data The character's whole sheet, to read the pool and the creed check from.
@@ -868,6 +869,10 @@ class Change_Validator {
 		if ( $creed_check !== '' ) {
 			[ $creed_block, $creed_field ] = array_pad( explode( '.', $creed_check, 2 ), 2, '' );
 			$current_creed = isset( $sheet_data[ $creed_block ][ $creed_field ] ) ? (string) $sheet_data[ $creed_block ][ $creed_field ] : null;
+			$creed_aliases = $spent_from->creed_aliases ?? null;
+			if ( $current_creed !== null && $current_creed !== '' && is_object( $creed_aliases ) && is_string( $creed_aliases->{$current_creed} ?? null ) ) {
+				$current_creed = $creed_aliases->{$current_creed};
+			}
 		}
 		if ( isset( $family->creed_restricted_to ) && is_array( $family->creed_restricted_to ) ) {
 			if ( ! in_array( $current_creed, $family->creed_restricted_to, true ) ) {

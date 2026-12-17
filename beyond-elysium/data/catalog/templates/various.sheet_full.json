@@ -47,7 +47,8 @@
       { "order": 32, "title": "Martial Arts", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-martial-arts" },
       { "order": 33, "title": "Theurgy", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-theurgy" },
       { "order": 34, "title": "Fomori Powers", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-fomori" },
-      { "order": 35, "title": "Bioenhancements", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-bioenhancements" }
+      { "order": 35, "title": "Bioenhancements", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "mortal-bioenhancements" },
+      { "order": 36, "title": "Qiao (Kuei-Jin)", "width": "full", "column": 1, "display": null, "collapsed": false, "block_slug": "kueijin-qiao" }
     ]
   }
 }

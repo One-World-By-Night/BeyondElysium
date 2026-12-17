@@ -9,7 +9,14 @@
       "Grapevine Menus XML.gvm and met-mechanics.csv (tools/catalog/source/) as seeded into wp_be_schema_blocks, dumped by tools/catalog/dump_live.sh",
       "Faction: GVM menu(s) \"Faction, Wraith\" (7 options)",
       "Legion: GVM menu(s) \"Legion\" (8 options)",
-      "Shadow: GVM menu(s) \"Shadow Archetypes\" (22 options)"
+      "Shadow: GVM menu(s) \"Shadow Archetypes\" (22 options)",
+      "Psyche: the Spectre Psyche archetypes of Dark Reflections: Spectres and Oblivion (Wraith 20th Anniversary p. 378), read from the sheet and the book.",
+      "Life: MET-Mechanics.xlsx Archetype rows with Subtype Life (Oblivion; Wraith 20th Anniversary pp. 107-110).",
+      "Death: MET-Mechanics.xlsx Archetype rows with Subtype Death (Oblivion; Wraith 20th Anniversary pp. 107-110).",
+      "Regret: MET-Mechanics.xlsx Archetype rows with Subtype Regret (Oblivion; Wraith 20th Anniversary pp. 107-110).",
+      "Shadow also: Shadow Archetypes the books print, read from their pages (Wraith 20th Anniversary pp. 227-230 and 485, The Book of Oblivion, Renegades, The Hierarchy, the Wraith Player's Guide, the Shadow Player's Guide).",
+      "Guild also: MET-Mechanics.xlsx Clan / Bloodline rows, Wraith.",
+      "Spectre Type: MET-Mechanics.xlsx Clan / Bloodline rows, Wraith with Group Spectre."
     ],
     "tool": "tools/catalog/emit_catalog.py",
     "notes": "Options from the Grapevine menus, with `allow_custom` on so held free-text values stay valid."
@@ -44,6 +51,7 @@
           "Proctor",
           "Puppeteer",
           "Sandman",
+          "Sandmen",
           "Solicitor",
           "Spectre",
           "Spook",
@@ -87,48 +95,199 @@
         "required": false,
         "options": [
           "Abuser",
+          "Alien",
           "Anarchist",
+          "Beast",
+          "Brave",
+          "Comedian",
+          "Compulsive",
+          "Conqueror",
+          "Delver",
           "Deserter",
+          "Destroyer",
+          "Dictator",
           "Director",
+          "Disincarnate",
+          "False Friend",
+          "Fearless",
           "Freak",
+          "Future Reincarnation",
+          "Hermit",
+          "Hypochondriac",
           "Id",
+          "Informer",
+          "Innocent",
+          "Inquisitor",
+          "Kahuna",
           "Leech",
+          "Lover",
           "Maggot",
           "Martyr",
           "Merchant",
           "Monster",
+          "Mr. Adventure",
+          "Narcissist",
           "Nurse",
+          "Obsessed",
           "Officer",
           "Opium-Eater",
+          "Outcast",
+          "Paranoid",
           "Parent",
           "Patriot",
           "Peasant",
           "Perfectionist",
+          "Plague Dog",
           "Pusher",
+          "Quiescent",
+          "Rager",
           "Rationalist",
+          "Reincarnation",
           "Revolutionary",
-          "Superego"
+          "Somnambulist",
+          "Sophomore",
+          "Sorcerer",
+          "Stormcrow",
+          "Superego",
+          "The Voice of Hope",
+          "Victim",
+          "Workaholic"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Psyche",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Agent",
+          "Comrade",
+          "Confessor",
+          "Counselor",
+          "Nurturer",
+          "Saint",
+          "Savior"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Life",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Artist",
+          "Blank Slate",
+          "Cop",
+          "Crook",
+          "Dabbler",
+          "Disestablishmentarian",
+          "Drifter",
+          "Politician",
+          "Punk",
+          "Slacker",
+          "True Believer",
+          "Victim",
+          "Workaholic"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Death",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Accident",
+          "Illness",
+          "Mystery",
+          "Old Age",
+          "Overdose",
+          "Something Strange…",
+          "Suicide",
+          "Violence"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Regret",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Failure",
+          "Guilt",
+          "Legacy",
+          "Love",
+          "Missed Chances",
+          "Mission Possible",
+          "Revenge",
+          "Unfinished Business",
+          "Unfulfilled Destiny"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Spectre Type",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Doppelgangers",
+          "Malfeans",
+          "Mortwights",
+          "Nephwracks",
+          "Shades",
+          "Striplings"
         ],
         "allow_custom": true
       }
     ],
     "guild_arcanoi": {
-      "Alchemist": [ "Flux" ],
-      "Artificer": [ "Inhabit" ],
-      "Chanteur": [ "Keening" ],
-      "Harbinger": [ "Argos" ],
-      "Haunter": [ "Pandemonium" ],
-      "Masquer": [ "Moliate" ],
-      "Mnemoi": [ "Mnemosynis" ],
-      "Monitor": [ "Lifeweb" ],
-      "Oracle": [ "Fatalism" ],
-      "Pardoner": [ "Castigate" ],
-      "Proctor": [ "Embody" ],
-      "Puppeteer": [ "Puppetry" ],
-      "Sandman": [ "Phantasm" ],
-      "Solicitor": [ "Intimation" ],
-      "Spook": [ "Outrage" ],
-      "Usurer": [ "Usury" ]
+      "Alchemist": [
+        "Flux"
+      ],
+      "Artificer": [
+        "Inhabit"
+      ],
+      "Chanteur": [
+        "Keening"
+      ],
+      "Harbinger": [
+        "Argos"
+      ],
+      "Haunter": [
+        "Pandemonium"
+      ],
+      "Masquer": [
+        "Moliate"
+      ],
+      "Mnemoi": [
+        "Mnemosynis"
+      ],
+      "Monitor": [
+        "Lifeweb"
+      ],
+      "Oracle": [
+        "Fatalism"
+      ],
+      "Pardoner": [
+        "Castigate"
+      ],
+      "Proctor": [
+        "Embody"
+      ],
+      "Puppeteer": [
+        "Puppetry"
+      ],
+      "Sandman": [
+        "Phantasm"
+      ],
+      "Solicitor": [
+        "Intimation"
+      ],
+      "Spook": [
+        "Outrage"
+      ],
+      "Usurer": [
+        "Usury"
+      ]
     }
   }
 }

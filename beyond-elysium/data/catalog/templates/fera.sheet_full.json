@@ -150,6 +150,24 @@
       },
       {
         "order": 16,
+        "title": "Archid Traits",
+        "width": "full",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "fera-archid-traits"
+      },
+      {
+        "order": 17,
+        "title": "Investments",
+        "width": "full",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "fera-investments"
+      },
+      {
+        "order": 18,
         "title": "Merits",
         "width": "half",
         "column": 1,
@@ -158,7 +176,7 @@
         "block_slug": "fera-merits"
       },
       {
-        "order": 17,
+        "order": 19,
         "title": "Flaws",
         "width": "half",
         "column": 1,
@@ -167,7 +185,7 @@
         "block_slug": "fera-flaws"
       },
       {
-        "order": 18,
+        "order": 20,
         "title": "Derangements",
         "width": "half",
         "column": 1,

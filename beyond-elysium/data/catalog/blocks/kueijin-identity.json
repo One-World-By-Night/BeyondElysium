@@ -9,7 +9,8 @@
       "Grapevine Menus XML.gvm and met-mechanics.csv (tools/catalog/source/) as seeded into wp_be_schema_blocks, dumped by tools/catalog/dump_live.sh",
       "Balance: GVM menu(s) \"Balance\" (3 options)",
       "Station: GVM menu(s) \"Station\" (7 options)",
-      "P'o Archetype: Mind's Eye Theatre: Laws of the East (WW05016), pp.113-115, read directly from the book's own page images, per reference-wod-scan-ocr-lessons: Bandit, Barbarian, Deceiver, Demon, Fool, Legalist, Monkey, Slave."
+      "P'o Archetype: Mind's Eye Theatre: Laws of the East (WW05016), pp.113-115, read directly from the book's own page images, per reference-wod-scan-ocr-lessons: Bandit, Barbarian, Deceiver, Demon, Fool, Legalist, Monkey, Slave.",
+      "P'o Archetype also: OWbN Kuei-jin Genre Packet, the sheet rows whose Description opens \"Your P'o\" (Actor, Hero, Hikikomori, Innocent, Lover, Salaryman, Senior Student)."
     ],
     "tool": "tools/catalog/emit_catalog.py; P'o Archetype added 2026-10-04, read directly",
     "notes": "Options from the Grapevine menus, with `allow_custom` on so held free-text values stay valid."
@@ -75,13 +76,20 @@
         "field_type": "select",
         "required": false,
         "options": [
+          "Actor",
           "Bandit",
           "Barbarian",
           "Deceiver",
           "Demon",
           "Fool",
+          "Hero",
+          "Hikikomori",
+          "Innocent",
           "Legalist",
+          "Lover",
           "Monkey",
+          "Salaryman",
+          "Senior Student",
           "Slave"
         ],
         "allow_custom": true,

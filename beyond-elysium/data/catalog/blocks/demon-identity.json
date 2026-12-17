@@ -6,7 +6,8 @@
   "section_type": "identity_field",
   "provenance": {
     "sources": [
-      "Grapevine Menus XML.gvm and met-mechanics.csv (tools/catalog/source/) as seeded into wp_be_schema_blocks, dumped by tools/catalog/dump_live.sh"
+      "Grapevine Menus XML.gvm and met-mechanics.csv (tools/catalog/source/) as seeded into wp_be_schema_blocks, dumped by tools/catalog/dump_live.sh",
+      "Faction also: MET-Mechanics.xlsx Clan / Bloodline rows, Demon (the OWbN minor factions)."
     ],
     "tool": "tools/catalog/emit_catalog.py"
   },
@@ -31,22 +32,53 @@
         "field_type": "select",
         "required": false,
         "options": [
+          "Charonists",
+          "Chasteners",
           "Cryptic",
           "Faustian",
           "Luciferian",
           "Ravener",
+          "Reclaimers",
           "Reconciler"
         ]
       }
     ],
     "house_lores": {
-      "Defiler": [ "Lore of Longing", "Lore of Storms", "Lore of Transfiguration" ],
-      "Devil": [ "Lore of the Celestials", "Lore of Flame", "Lore of Radiance" ],
-      "Devourer": [ "Lore of the Beast", "Lore of the Flesh", "Lore of the Wild" ],
-      "Fiend": [ "Lore of Light", "Lore of Patterns", "Lore of Portals" ],
-      "Malefactor": [ "Lore of the Earth", "Lore of Paths", "Lore of the Forge" ],
-      "Scourge": [ "Lore of Awakening", "Lore of the Firmament", "Lore of the Winds" ],
-      "Slayer": [ "Lore of Death", "Lore of the Realms", "Lore of the Spirit" ]
+      "Defiler": [
+        "Lore of Longing",
+        "Lore of Storms",
+        "Lore of Transfiguration"
+      ],
+      "Devil": [
+        "Lore of the Celestials",
+        "Lore of Flame",
+        "Lore of Radiance"
+      ],
+      "Devourer": [
+        "Lore of the Beast",
+        "Lore of the Flesh",
+        "Lore of the Wild"
+      ],
+      "Fiend": [
+        "Lore of Light",
+        "Lore of Patterns",
+        "Lore of Portals"
+      ],
+      "Malefactor": [
+        "Lore of the Earth",
+        "Lore of Paths",
+        "Lore of the Forge"
+      ],
+      "Scourge": [
+        "Lore of Awakening",
+        "Lore of the Firmament",
+        "Lore of the Winds"
+      ],
+      "Slayer": [
+        "Lore of Death",
+        "Lore of the Realms",
+        "Lore of the Spirit"
+      ]
     },
     "house_torment": {
       "Defiler": 3,

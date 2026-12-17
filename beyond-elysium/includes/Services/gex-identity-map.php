@@ -51,6 +51,7 @@ return [
 				'Rank'    => 'rank',
 				'Pack'    => 'pack',
 				'Totem'   => 'totem',
+				'Camp'    => 'camp',
 			],
 		],
 		'resources' => [
@@ -162,6 +163,9 @@ return [
 				'Guild'   => 'guild',
 				'Faction' => 'faction',
 				'Legion'  => 'legion',
+				'Life'    => 'life',
+				'Death'   => 'death',
+				'Regret'  => 'regret',
 				// shadow_player has no BE field to receive it; Shadow is the Shadow's own archetype text.
 				'Shadow'  => 'shadow_archetype',
 			],

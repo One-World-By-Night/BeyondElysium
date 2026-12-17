@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "slug": "kueijin-combat-techniques",
+  "name": "Combat Techniques",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Special Combat Technique"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Chi Breaker",
+        "cost": null,
+        "tier": null,
+        "group": "Mo Chi Kung Fu",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Fading Light Strike",
+        "cost": null,
+        "tier": null,
+        "group": "Mo Chi Kung Fu",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Jaw Hammer",
+        "cost": null,
+        "tier": null,
+        "group": "Mo Chi Kung Fu",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Snout Strike",
+        "cost": null,
+        "tier": null,
+        "group": "Mo Chi Kung Fu",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Stealing Eagle Wings",
+        "cost": null,
+        "tier": null,
+        "group": "Mo Chi Kung Fu",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ],
+    "count_is_cost": true
+  }
+}

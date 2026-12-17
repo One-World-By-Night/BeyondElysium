@@ -85,6 +85,42 @@
         "required": true
       },
       {
+        "block_slug": "kueijin-qiao",
+        "label": "Qiao",
+        "display_order": 64,
+        "required": false
+      },
+      {
+        "block_slug": "kueijin-investments",
+        "label": "Investments",
+        "display_order": 65,
+        "required": false
+      },
+      {
+        "block_slug": "kueijin-soul-treatments",
+        "label": "Soul Treatments",
+        "display_order": 66,
+        "required": false
+      },
+      {
+        "block_slug": "kueijin-dharmic-strengths",
+        "label": "Dharmic Strengths",
+        "display_order": 67,
+        "required": false
+      },
+      {
+        "block_slug": "kueijin-dharmic-weaknesses",
+        "label": "Dharmic Weaknesses",
+        "display_order": 68,
+        "required": false
+      },
+      {
+        "block_slug": "kueijin-combat-techniques",
+        "label": "Combat Techniques",
+        "display_order": 69,
+        "required": false
+      },
+      {
         "block_slug": "kueijin-resources",
         "label": "Resources",
         "display_order": 80,

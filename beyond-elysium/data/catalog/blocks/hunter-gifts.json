@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "slug": "hunter-gifts",
+  "name": "Gifts",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Gift"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Charms for the Defenseless",
+        "cost": null,
+        "tier": null,
+        "group": "Innocent",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Constant Contact",
+        "cost": null,
+        "tier": null,
+        "group": "Hermit",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Continual Sight",
+        "cost": null,
+        "tier": null,
+        "group": "Wayward",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Holding Out Hope",
+        "cost": null,
+        "tier": null,
+        "group": "Redeemer",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Signs of the Righteous",
+        "cost": null,
+        "tier": null,
+        "group": "Wayward",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Symbols of the Cause",
+        "cost": null,
+        "tier": null,
+        "group": "Visionary",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Take of Me and Live",
+        "cost": null,
+        "tier": null,
+        "group": "Martyr",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Terrible Swift Sword",
+        "cost": null,
+        "tier": null,
+        "group": "Avenger",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Verdict",
+        "cost": null,
+        "tier": null,
+        "group": "Judge",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Hunter row: Laws of the Reckoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ],
+    "count_is_cost": true
+  }
+}

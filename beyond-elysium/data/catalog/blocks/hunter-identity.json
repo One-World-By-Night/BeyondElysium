@@ -7,7 +7,8 @@
   "provenance": {
     "sources": [
       "Mind's Eye Theatre: Laws of the Reckoning (WW05037), Creeds table p.86 (the seven regular creeds) and The Lost Creeds p.87 (Deviance, Isolation); every entry read directly from the book's own page images, per reference-wod-scan-ocr-lessons.",
-      "The design's own citation of a \"Camp\" identity field was not found anywhere in this book on a fresh read - dropped rather than invented. \"Handle\" is real: the book's own opening fiction names a hunter-net alias (\"chemist105\", p.83), and the hunter-net FAQ (p.265-267) confirms hunters routinely use one to identify each other online."
+      "The design's own citation of a \"Camp\" identity field was not found anywhere in this book on a fresh read - dropped rather than invented. \"Handle\" is real: the book's own opening fiction names a hunter-net alias (\"chemist105\", p.83), and the hunter-net FAQ (p.265-267) confirms hunters routinely use one to identify each other online.",
+      "Creed also: Avenger, Defender, Judge, Redeemer and Wayward, MET-Mechanics.xlsx Clan / Bloodline rows for Hunter (Laws of the Reckoning); each starts with the Virtue ceiling and Conviction of the creed it is read as."
     ],
     "tool": "read directly, 2026-10-04"
   },
@@ -18,8 +19,20 @@
         "field_type": "select",
         "required": true,
         "options": [
-          "Defense", "Innocence", "Judgment", "Martyrdom", "Redemption", "Vengeance", "Visionary",
-          "Deviance", "Isolation"
+          "Avenger",
+          "Defender",
+          "Defense",
+          "Deviance",
+          "Innocence",
+          "Isolation",
+          "Judge",
+          "Judgment",
+          "Martyrdom",
+          "Redeemer",
+          "Redemption",
+          "Vengeance",
+          "Visionary",
+          "Wayward"
         ],
         "note": "Deviance and Isolation are the book's own \"lost creeds\" (p.87) - not available to a player without explicit Storyteller permission."
       },
@@ -39,7 +52,12 @@
       "Vengeance": 4,
       "Visionary": 3,
       "Deviance": 4,
-      "Isolation": 3
+      "Isolation": 3,
+      "Avenger": 4,
+      "Defender": 3,
+      "Judge": 3,
+      "Redeemer": 3,
+      "Wayward": 4
     },
     "creed_primary_virtue": {
       "Defense": "Zeal",
@@ -50,7 +68,12 @@
       "Vengeance": "Zeal",
       "Visionary": "Vision",
       "Deviance": "Vision",
-      "Isolation": "Vision"
+      "Isolation": "Vision",
+      "Avenger": "Zeal",
+      "Defender": "Zeal",
+      "Judge": "Zeal",
+      "Redeemer": "Mercy",
+      "Wayward": "Vision"
     }
   }
 }

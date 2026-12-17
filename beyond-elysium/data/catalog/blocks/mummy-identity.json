@@ -7,7 +7,8 @@
   "provenance": {
     "sources": [
       "Grapevine Menus XML.gvm and met-mechanics.csv (tools/catalog/source/) as seeded into wp_be_schema_blocks, dumped by tools/catalog/dump_live.sh",
-      "Amenti: GVM menu(s) \"Amenti\", \"Capachoca\" (18 options)"
+      "Amenti: GVM menu(s) \"Amenti\", \"Capachoca\" (18 options)",
+      "Amenti also: MET-Mechanics.xlsx Clan / Bloodline rows, Mummy."
     ],
     "tool": "tools/catalog/emit_catalog.py",
     "notes": "Options from the Grapevine menus, with `allow_custom` on so held free-text values stay valid.",
@@ -20,19 +21,110 @@
       "Mesektet": "Celestial",
       "Sakhmu": "Effigy",
       "Sefekhi": "Necromancy",
-      "Udja-Sen": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Apepnu": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Cabiri": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Imhku": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Ishmaelite": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Shemsu-Heru": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Wu T'ian": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Other": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Chaskimallki": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Intimallki": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Pachamallki": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Teomallki": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ],
-      "Uchumallki": [ "Alchemy", "Amulets", "Celestial", "Effigy", "Necromancy", "Nomenclature" ]
+      "Udja-Sen": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Apepnu": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Cabiri": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Imhku": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Ishmaelite": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Shemsu-Heru": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Wu T'ian": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Other": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Chaskimallki": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Intimallki": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Pachamallki": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Teomallki": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ],
+      "Uchumallki": [
+        "Alchemy",
+        "Amulets",
+        "Celestial",
+        "Effigy",
+        "Necromancy",
+        "Nomenclature"
+      ]
     },
     "fields": [
       {
@@ -40,24 +132,27 @@
         "field_type": "select",
         "required": false,
         "options": [
+          "Apepnu",
+          "Cabiri",
+          "Chaskimallki",
+          "Children of Apophis",
+          "Imhku",
+          "Intimallki",
+          "Ishmaelite",
           "Kher-Minu",
           "Khri-Habi",
           "Mesektet",
+          "Other",
+          "Pachamallki",
           "Sakhmu",
           "Sefekhi",
-          "Udja-Sen",
-          "Apepnu",
-          "Cabiri",
-          "Imhku",
-          "Ishmaelite",
           "Shemsu-Heru",
-          "Wu T'ian",
-          "Other",
-          "Chaskimallki",
-          "Intimallki",
-          "Pachamallki",
           "Teomallki",
-          "Uchumallki"
+          "Uchumallki",
+          "Udja-Sen",
+          "Wu Feng",
+          "Wu T'ian",
+          "Xian Lung"
         ],
         "allow_custom": true
       }

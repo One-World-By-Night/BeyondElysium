@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "slug": "demon-innate-powers",
+  "name": "Innate Powers",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Innate Power"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Apocalyptic Form",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Healing Physical Damage",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Immunity to Mind Control",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Immunity to Possession",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Invocations",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Resistance to Illusion",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Supernatural Awareness",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Demon row: OWbN Demon Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ],
+    "count_is_cost": true
+  }
+}

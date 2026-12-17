@@ -389,6 +389,55 @@ class ChangeValidatorTest extends TestCase {
 		$this->assertTrue( $result['ok'], (string) ( $result['message'] ?? '' ) );
 	}
 
+	/** The hunter blocks with `creed_aliases` naming two creeds that are the same as a creed the Edge families are named for. */
+	private function checkAliasedHunter( array $data, array $sheet ): array {
+		$blocks = $this->hunterBlocks();
+		$blocks['hunter-edges']->definition->_meta->spent_from->creed_aliases = (object) [ 'Wayward' => 'Deviance', 'Guardian' => 'Innocence' ];
+		return Change_Validator::validate( [ 'change_type' => 'add_trait', 'change_data' => $data ], $blocks, $sheet, false );
+	}
+
+	public function test_a_creed_that_is_an_alias_of_a_restricted_creed_may_buy_its_edge(): void {
+		$sheet  = [
+			'hunter-identity' => [ 'Creed' => 'Wayward' ],
+			'hunter-virtues'  => [ 'Vision' => [ 'permanent' => 5, 'spent' => 0 ] ],
+		];
+		$result = $this->checkAliasedHunter( [ 'block_slug' => 'hunter-edges', 'trait' => [ 'name' => 'Deviance Path', 'power_name' => 'Impart' ] ], $sheet );
+
+		$this->assertTrue( $result['ok'], (string) ( $result['message'] ?? '' ) );
+	}
+
+	public function test_a_creed_that_is_an_alias_has_the_aliased_creeds_path_as_its_primary_path(): void {
+		$sheet  = [
+			'hunter-identity' => [ 'Creed' => 'Guardian' ],
+			'hunter-virtues'  => [ 'Mercy' => [ 'permanent' => 3, 'spent' => 0 ] ],
+		];
+		$result = $this->checkAliasedHunter( [ 'block_slug' => 'hunter-edges', 'trait' => [ 'name' => 'Innocence Path', 'power_name' => 'Hide' ] ], $sheet );
+
+		$this->assertTrue( $result['ok'], (string) ( $result['message'] ?? '' ) );
+	}
+
+	public function test_a_creed_with_no_alias_still_has_its_own_name_for_a_path(): void {
+		$sheet  = [
+			'hunter-identity' => [ 'Creed' => 'Drifter' ],
+			'hunter-virtues'  => [ 'Mercy' => [ 'permanent' => 3, 'spent' => 0 ] ],
+		];
+		$result = $this->checkAliasedHunter( [ 'block_slug' => 'hunter-edges', 'trait' => [ 'name' => 'Innocence Path', 'power_name' => 'Hide' ] ], $sheet );
+
+		$this->assertFalse( $result['ok'] );
+		$this->assertSame( 'outranks_primary_path', $result['code'] );
+	}
+
+	public function test_an_aliased_creed_is_still_refused_another_creeds_restricted_edge(): void {
+		$sheet  = [
+			'hunter-identity' => [ 'Creed' => 'Guardian' ],
+			'hunter-virtues'  => [ 'Vision' => [ 'permanent' => 5, 'spent' => 0 ] ],
+		];
+		$result = $this->checkAliasedHunter( [ 'block_slug' => 'hunter-edges', 'trait' => [ 'name' => 'Deviance Path', 'power_name' => 'Impart' ] ], $sheet );
+
+		$this->assertFalse( $result['ok'] );
+		$this->assertSame( 'creed_restricted', $result['code'] );
+	}
+
 	public function test_raising_a_virtue_with_enough_temporary_conviction_succeeds(): void {
 		$sheet  = [
 			'hunter-virtues'   => [ 'Mercy' => [ 'permanent' => 2, 'temporary' => 2 ] ],

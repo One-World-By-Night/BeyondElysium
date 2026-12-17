@@ -30,7 +30,7 @@ class IdentityFieldOptionsTest extends TestCase {
 	}
 
 	/**
-	 * Vampire's Clan resolves to real options, alphabetized.
+	 * Vampire's Clan resolves to real options, alphabetized without regard to case (a family such as della Passaglia starts in lower case).
 	 */
 	public function test_vampire_clan_resolves_real_options_alphabetized(): void {
 		$options = $this->field( 'vampire-identity', 'Clan' )['options'];
@@ -39,7 +39,7 @@ class IdentityFieldOptionsTest extends TestCase {
 		$this->assertContains( 'Ventrue', $options );
 		$this->assertContains( 'Caitiff', $options );
 		$sorted = $options;
-		sort( $sorted );
+		usort( $sorted, static fn( string $a, string $b ): int => strcasecmp( $a, $b ) );
 		$this->assertSame( $sorted, $options );
 	}
 

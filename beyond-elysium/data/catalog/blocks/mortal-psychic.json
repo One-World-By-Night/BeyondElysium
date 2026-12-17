@@ -7,7 +7,8 @@
   "provenance": {
     "sources": [
       "Grapevine Menus XML.gvm: the \"Psychic Phenomena\" container",
-      "Rungs, costs and tiers from each item's own GVM cost and note (3/3/6/6/9); spells, rituals and formulae are separate purchases and go to mortal-hedge-magic-formulae"
+      "Rungs, costs and tiers from each item's own GVM cost and note (3/3/6/6/9); spells, rituals and formulae are separate purchases and go to mortal-hedge-magic-formulae",
+      "Power rows of MET-Mechanics.xlsx: alternates and families the block did not hold"
     ],
     "tool": "tools/catalog/emit_catalog.py"
   },
@@ -155,7 +156,13 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Self Control",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Select Control",
+                "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt, pg. 165"
+              }
+            ]
           },
           {
             "level": 2,
@@ -241,7 +248,13 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Sense of Beyond",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Sense of the Beyond",
+                "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt"
+              }
+            ]
           },
           {
             "level": 4,
@@ -377,7 +390,13 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Knock-Knock",
-            "cost": "3"
+            "cost": "3",
+            "alternates": [
+              {
+                "power_name": "Knick-Knacks",
+                "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt, pg. 174"
+              }
+            ]
           },
           {
             "level": 2,
@@ -777,6 +796,43 @@
             "level": 5,
             "tier": "advanced",
             "power_name": "Inferno",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Synergy",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Psychic Sense",
+            "cost": "3"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Share Will",
+            "cost": "3"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Group Effect",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Share Powers",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Power Gestalt",
             "cost": "9"
           }
         ],

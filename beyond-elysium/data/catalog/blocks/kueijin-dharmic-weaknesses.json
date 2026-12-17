@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "slug": "kueijin-dharmic-weaknesses",
+  "name": "Dharmic Weaknesses",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Dharmic Weakness"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Hell’s Freezing Talons",
+        "cost": null,
+        "tier": null,
+        "group": "The Song of the Shadow",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Honeyed Touch of Sinful Flesh",
+        "cost": null,
+        "tier": null,
+        "group": "The Dance of the Thrashing Dragon",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Life Among the Faceless",
+        "cost": null,
+        "tier": null,
+        "group": "The Path of a Thousand Whispers",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Sharpening the Soul-Knife",
+        "cost": null,
+        "tier": null,
+        "group": "The Howl of the Devil-Tiger",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Unbending Bonds of Law",
+        "cost": null,
+        "tier": null,
+        "group": "The Way of the Resplendent Crane",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ],
+    "count_is_cost": true
+  }
+}

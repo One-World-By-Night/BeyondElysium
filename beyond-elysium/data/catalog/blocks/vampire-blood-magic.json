@@ -3036,7 +3036,8 @@
         ],
         "elder": {},
         "traditions": {
-          "Dur An Ki": null
+          "Dur An Ki": null,
+          "Dark Thaumaturgy": null
         }
       },
       {
@@ -5942,7 +5943,8 @@
         ],
         "elder": {},
         "traditions": {
-          "Thaumaturgy (Camarilla)": null
+          "Thaumaturgy (Camarilla)": null,
+          "Dur An Ki": null
         },
         "pick_restrictions": {
           "Map of the Skys": "Assamite"

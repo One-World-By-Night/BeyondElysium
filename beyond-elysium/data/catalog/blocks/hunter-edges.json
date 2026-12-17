@@ -8,7 +8,8 @@
     "sources": [
       "Mind's Eye Theatre: Laws of the Reckoning (WW05037), Chapter Four \"Edges\", pp.187-231 - every path and every edge name read directly from the book's own page images, per reference-wod-scan-ocr-lessons. Edge Costs table p.188: Touched 1, Gifted 2, Devoted 3, Inspired 4, Exalted 5 Virtue Traits, cumulative 1/3/6/10/Special unspent Traits required.",
       "\"Initial Edges\" and \"Gaining New Edges\" (pp.187-188): a hunter may buy any edge path they hold Virtue Traits for, not only their own creed's, at no extra cost - but can never hold more edges in another path than in the one named for their own creed's primary Virtue (\"a Martyr must always have an equal or greater number of Martyrdom edges as he has in any other edge path\"); and must already hold at least one edge of a path's own next-lower rank before buying the rank above it in that same path.",
-      "The Lost Creeds (p.87): Deviance and Isolation are each their own creed (not \"Wayward\"/\"Hermit\", which the book uses only as an informal noun for a member of one)."
+      "The Lost Creeds (p.87): Deviance and Isolation are each their own creed (not \"Wayward\"/\"Hermit\", which the book uses only as an informal noun for a member of one).",
+      "creed_aliases: a creed named here is read as the creed it is the same as when a hunter buys an Edge (its restricted paths and its primary path)."
     ],
     "tool": "read directly, 2026-10-04"
   },
@@ -40,7 +41,14 @@
           "inspired": 4,
           "exalted": 5
         },
-        "creed_check": "hunter-identity.Creed"
+        "creed_check": "hunter-identity.Creed",
+        "creed_aliases": {
+          "Avenger": "Vengeance",
+          "Defender": "Defense",
+          "Judge": "Judgment",
+          "Redeemer": "Redemption",
+          "Wayward": "Deviance"
+        }
       }
     },
     "powers": [

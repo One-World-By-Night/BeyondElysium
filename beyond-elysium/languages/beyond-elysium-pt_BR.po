@@ -723,6 +723,10 @@ msgid "Archetypes"
 msgstr "Arquétipos"
 
 #: includes/Database/catalog-label-strings.php:19
+msgid "Archid Traits"
+msgstr "Traços Arquid"
+
+#: includes/Database/catalog-label-strings.php:19
 msgid "Arts"
 msgstr "Artes"
 
@@ -819,6 +823,10 @@ msgstr "Força de Vontade inicial (Wilder)"
 msgid "Bioenhancements"
 msgstr "Bioaprimoramentos"
 
+#: includes/Database/catalog-label-strings.php:44
+msgid "Blood Affinities"
+msgstr "Afinidades de Sangue"
+
 #: includes/Database/catalog-label-strings.php:43
 msgid "Blood Magic"
 msgstr "Magia de Sangue"
@@ -831,6 +839,10 @@ msgstr "Magia de Sangue (Vampiro)"
 #: includes/Database/report-strings.php:15 build/471.js:191
 msgid "Bonds"
 msgstr "Vínculos"
+
+#: includes/Database/catalog-label-strings.php:48
+msgid "Brands"
+msgstr "Marcas"
 
 #: includes/Database/catalog-label-strings.php:46
 msgid "Changeling Arts"
@@ -848,6 +860,14 @@ msgstr "Reinos de Changeling"
 msgid "Chi Virtues"
 msgstr "Virtudes do Chi"
 
+#: includes/Database/catalog-label-strings.php:53
+msgid "Combat Techniques"
+msgstr "Técnicas de Combate"
+
+#: includes/Database/catalog-label-strings.php:50
+msgid "Combination Arcanoi"
+msgstr "Arcanoi Combinados"
+
 #: includes/Database/catalog-label-strings.php:50
 msgid "Combo Disciplines"
 msgstr "Disciplinas Combinadas"
@@ -855,6 +875,10 @@ msgstr "Disciplinas Combinadas"
 #: includes/Database/catalog-label-strings.php:51
 msgid "Conviction"
 msgstr "Convicção"
+
+#: includes/Database/catalog-label-strings.php:57
+msgid "Curses"
+msgstr "Maldições"
 
 #: includes/Database/catalog-label-strings.php:52
 msgid "Demon Backgrounds"
@@ -867,6 +891,14 @@ msgstr "Saberes de Demônio"
 #: includes/Database/catalog-label-strings.php:54
 msgid "Derangements"
 msgstr "Desequilíbrios"
+
+#: includes/Database/catalog-label-strings.php:61
+msgid "Dharmic Strengths"
+msgstr "Forças Dármicas"
+
+#: includes/Database/catalog-label-strings.php:62
+msgid "Dharmic Weaknesses"
+msgstr "Fraquezas Dármicas"
 
 #: includes/Database/catalog-label-strings.php:55
 msgid "Disciplines"
@@ -896,6 +928,10 @@ msgstr "Vantagens"
 msgid "Edges (Hunter)"
 msgstr "Vantagens (Caçador)"
 
+#: includes/Database/catalog-label-strings.php:70
+msgid "Endowments"
+msgstr "Dotações"
+
 #: includes/Database/catalog-label-strings.php:62
 msgid "Fera Backgrounds"
 msgstr "Antecedentes de Fera"
@@ -916,6 +952,10 @@ msgstr "Defeitos"
 #: includes/Database/catalog-label-strings.php:66
 msgid "Fomori Powers"
 msgstr "Poderes Fomori"
+
+#: includes/Database/catalog-label-strings.php:76
+msgid "Fomorian Rewards"
+msgstr "Recompensas Fomorianas"
 
 #: includes/Database/catalog-label-strings.php:67
 msgid "Free Traits"
@@ -993,6 +1033,10 @@ msgstr "Hekau"
 msgid "Hekau (Mummy)"
 msgstr "Hekau (Múmia)"
 
+#: includes/Database/catalog-label-strings.php:96
+msgid "Holy Arts"
+msgstr "Artes Sagradas"
+
 #: includes/Database/catalog-label-strings.php:86
 msgid "Humanity"
 msgstr "Humanidade"
@@ -1000,6 +1044,22 @@ msgstr "Humanidade"
 #: includes/Database/catalog-label-strings.php:87
 msgid "Identity"
 msgstr "Identidade"
+
+#: includes/Database/catalog-label-strings.php:99
+msgid "Infernal Arcana"
+msgstr "Arcanos Infernais"
+
+#: includes/Database/catalog-label-strings.php:100
+msgid "Innate Powers"
+msgstr "Poderes Inatos"
+
+#: includes/Database/catalog-label-strings.php:101
+msgid "Inquisition Rituals"
+msgstr "Rituais da Inquisição"
+
+#: includes/Database/catalog-label-strings.php:102
+msgid "Investments"
+msgstr "Investimentos"
 
 #: includes/Database/catalog-label-strings.php:88
 msgid "Kuei-Jin Backgrounds"
@@ -1090,6 +1150,10 @@ msgstr "Uma Dádiva de raça"
 msgid "One tribe Gift"
 msgstr "Uma Dádiva de tribo"
 
+#: includes/Database/catalog-label-strings.php:125
+msgid "Orisons"
+msgstr "Orações"
+
 #: includes/Database/catalog-label-strings.php:110
 msgid "Other Powers"
 msgstr "Outros Poderes"
@@ -1113,6 +1177,14 @@ msgstr "Traços Físicos (Positivos)"
 #: includes/Database/catalog-label-strings.php:115
 msgid "Psychic Phenomena"
 msgstr "Fenômenos Psíquicos"
+
+#: includes/Database/catalog-label-strings.php:132
+msgid "Qiao"
+msgstr "Qiao"
+
+#: includes/Database/catalog-label-strings.php:133
+msgid "Qiao (Kuei-Jin)"
+msgstr "Qiao (Kuei-Jin)"
 
 #: includes/Database/catalog-label-strings.php:116
 msgid "Quick Stats"
@@ -1145,6 +1217,10 @@ msgstr "Reinos (kinain)"
 #: includes/Database/catalog-label-strings.php:123
 msgid "Rebirth Attributes"
 msgstr "Atributos de Renascimento"
+
+#: includes/Database/catalog-label-strings.php:142
+msgid "Redes"
+msgstr "Redes"
 
 #: includes/Database/catalog-label-strings.php:124
 msgid "Renown"
@@ -1183,6 +1259,10 @@ msgid "Shadow"
 msgstr "Sombra"
 
 #: includes/Database/catalog-label-strings.php:132
+msgid "Shadecraft"
+msgstr "Shadecraft"
+
+#: includes/Database/catalog-label-strings.php:132
 msgid "Shintai"
 msgstr "Shintai"
 
@@ -1201,6 +1281,10 @@ msgstr "Traços Sociais (Negativos)"
 #: includes/Database/catalog-label-strings.php:136
 msgid "Social Traits (Positive)"
 msgstr "Traços Sociais (Positivos)"
+
+#: includes/Database/catalog-label-strings.php:157
+msgid "Soul Treatments"
+msgstr "Tratamentos da Alma"
 
 #: includes/Database/catalog-label-strings.php:137
 msgid "Spells and Rituals"
@@ -1248,6 +1332,10 @@ msgstr "Espinhos"
 #: includes/Database/catalog-label-strings.php:146
 msgid "Torment"
 msgstr "Tormento"
+
+#: includes/Database/catalog-label-strings.php:168
+msgid "True Faith"
+msgstr "Fé Verdadeira"
 
 #: includes/Database/catalog-label-strings.php:147
 msgid "Vampire Backgrounds"

@@ -56,31 +56,93 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Enshroud",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Fix Bearings",
+                "source": "MET-Mechanics.xlsx, Wraith row: Blood-Dimmed Tides, pg. 55"
+              },
+              {
+                "power_name": "Weather Eye",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 151"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Phantom Wings",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Return",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Hierarchy, pg. 105"
+              },
+              {
+                "power_name": "Storm Robes",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 115"
+              },
+              {
+                "power_name": "Wayfarer’s Resolve",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 152"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Flicker",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Turn the Anemoi’s Wrath",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 152"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Jump",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Stormreader",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 152"
+              },
+              {
+                "power_name": "Tempest Run",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Sea of Shadows, pg. 89"
+              },
+              {
+                "power_name": "Tempest Slip",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 75"
+              },
+              {
+                "power_name": "Tempest-Rider’s Canceleer",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 152"
+              },
+              {
+                "power_name": "Travel",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 116"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Oubliette",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Maître après Dieu",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 153"
+              },
+              {
+                "power_name": "Moving Haunt",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Sea of Shadows, pg. 90"
+              }
+            ]
           }
         ],
         "elder": {
@@ -214,31 +276,109 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Coax",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Playing With Fire",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 155"
+              },
+              {
+                "power_name": "Wrestle the Devil",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 116"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Dark Secrets",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Bolster",
+                "source": "MET-Mechanics.xlsx, Wraith row: Renegades, pg. 91"
+              },
+              {
+                "power_name": "Catechize",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 156"
+              },
+              {
+                "power_name": "Faustian Rapport",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 117"
+              },
+              {
+                "power_name": "Mask Castigation",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 128"
+              },
+              {
+                "power_name": "Momentary Lucidity",
+                "source": "MET-Mechanics.xlsx, Wraith row: Doomslayers Into the Labyrinth, pg. 73"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Purify",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Storm Quell",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 130"
+              },
+              {
+                "power_name": "Trimming the Black Rose",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 156"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Housecleaning",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Cooling the Blood",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 156"
+              },
+              {
+                "power_name": "Get Thee Hense",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 156"
+              },
+              {
+                "power_name": "Mass Chastisement",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 128"
+              },
+              {
+                "power_name": "Purity Bulwark",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 117"
+              },
+              {
+                "power_name": "Shadow Screen",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 129"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Defiance",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Shadow Summons",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Sea of Shadows, pg. 90"
+              },
+              {
+                "power_name": "Purge",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 157"
+              },
+              {
+                "power_name": "Shadow Summon",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 129"
+              }
+            ]
           }
         ],
         "elder": {
@@ -370,6 +510,12 @@
                 "power_name": "Phantom Whispers",
                 "note": "the book-sourced seed prints it at this tier; the OWBN Arcanoi packet does not place it"
               }
+            ],
+            "alternates": [
+              {
+                "power_name": "Phantom Whispers",
+                "source": "MET-Mechanics.xlsx, Wraith row: Oblivion"
+              }
             ]
           },
           {
@@ -382,19 +528,49 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Statue",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Shadow Presence",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 118"
+              },
+              {
+                "power_name": "Skingrasp",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 160"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Life-in-Death",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Corpse",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 118"
+              },
+              {
+                "power_name": "Shroudguide",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 161"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Materialize",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Harrow the Mortal Flesh",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 161"
+              },
+              {
+                "power_name": "Slip the Lethan Bond",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 118"
+              }
+            ]
           }
         ],
         "elder": {
@@ -441,7 +617,13 @@
             "level": 4,
             "tier": "intermediate",
             "power_name": "Driving Urge",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Overriding Behavior",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 396"
+              }
+            ]
           },
           {
             "level": 5,
@@ -475,31 +657,105 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Fatal Vision",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Distant Visions",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 124"
+              },
+              {
+                "power_name": "Friendly Card",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 163"
+              },
+              {
+                "power_name": "Sensing the Strands",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 119"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Foreshadow",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "A Quick Read",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 124"
+              },
+              {
+                "power_name": "Malocchio",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 124"
+              },
+              {
+                "power_name": "Odds Are",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Legons, pg. 36"
+              },
+              {
+                "power_name": "Retrace",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 164"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Interpretation",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Fate's Hand Apparent",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Legons, pg. 92"
+              },
+              {
+                "power_name": "Pulling Strings",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 126"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Guesswork",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Entangle",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 165"
+              },
+              {
+                "power_name": "Fated Course",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Sea of Shadows, pg. 91"
+              },
+              {
+                "power_name": "Presage",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 119"
+              },
+              {
+                "power_name": "Sidestep",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 165"
+              },
+              {
+                "power_name": "Tangles",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 126"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Luck",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Breathing the Mists",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 166"
+              },
+              {
+                "power_name": "Eldritch Awareness",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Legons, pg. 92"
+              }
+            ]
           }
         ],
         "elder": {
@@ -527,31 +783,88 @@
                 "power_name": "Altered States",
                 "note": "the book-sourced seed prints it at this tier; the OWBN Arcanoi packet does not place it"
               }
+            ],
+            "alternates": [
+              {
+                "power_name": "Altered States",
+                "source": "MET-Mechanics.xlsx, Wraith row: Oblivion"
+              }
             ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Strengthen",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Non-Euclidean Mechanics",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 169"
+              },
+              {
+                "power_name": "Reinforce",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 169"
+              },
+              {
+                "power_name": "White Stone",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 132"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Decay",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Black Stone",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 132"
+              },
+              {
+                "power_name": "Relic Dowsing",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 169"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Puppet Theater",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Racing Corruption",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 132"
+              },
+              {
+                "power_name": "Render Relic",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 169"
+              },
+              {
+                "power_name": "Sculpt Matter's Memory",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 170"
+              }
+            ],
+            "aliases": [
+              "Puppet Theatre"
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Automaton",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "A Memory of Fire",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 170"
+              },
+              {
+                "power_name": "Reintegrate Relic",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 171"
+              }
+            ]
           }
         ],
         "elder": {
@@ -586,31 +899,125 @@
                 "power_name": "Lightning's Bite",
                 "note": "the book-sourced seed prints it at this tier; the OWBN Arcanoi packet does not place it"
               }
+            ],
+            "alternates": [
+              {
+                "power_name": "Lightning’s Bite",
+                "source": "MET-Mechanics.xlsx, Wraith row: Oblivion"
+              },
+              {
+                "power_name": "Assume the Shell",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 173"
+              },
+              {
+                "power_name": "Command Line",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 48"
+              },
+              {
+                "power_name": "Reveal Rider",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 173"
+              }
             ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Ride the Electron Highway",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Flawsight",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 46"
+              },
+              {
+                "power_name": "Forge Affinity",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 174"
+              },
+              {
+                "power_name": "Misfire",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 173"
+              },
+              {
+                "power_name": "Reconstruction",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 48"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Gremlinize",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Claim the Shell",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 174"
+              },
+              {
+                "power_name": "Smith's Tenacity",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 174"
+              },
+              {
+                "power_name": "Sympathy",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 46"
+              },
+              {
+                "power_name": "Wipe Me",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 49"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Claim",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Creeping Rot",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 47"
+              },
+              {
+                "power_name": "Hi, Mom",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 49"
+              },
+              {
+                "power_name": "Shadow Weapon",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Hierarchy, pg. 106"
+              },
+              {
+                "power_name": "The Tool Knows it's Master",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 174"
+              },
+              {
+                "power_name": "Wire Rider",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 174"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Empower",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Compel the Soulsteel",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 174"
+              },
+              {
+                "power_name": "Horizontal and Vertical Control",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 49"
+              },
+              {
+                "power_name": "Impress",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Hierarchy, pg. 106"
+              },
+              {
+                "power_name": "Kinesis",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Artificers, pg. 47"
+              }
+            ]
           }
         ],
         "elder": {
@@ -638,31 +1045,85 @@
             "level": 1,
             "tier": "basic",
             "power_name": "The Gleaming",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Impulse",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 178"
+              },
+              {
+                "power_name": "Know Thyself",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 178"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Quash",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Excise",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 178"
+              },
+              {
+                "power_name": "Launch a Thousand Ships",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 178"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Deep Desiring",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Apple of Discord",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 179"
+              },
+              {
+                "power_name": "Deep Desires",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith Players Guide, pg. 154"
+              },
+              {
+                "power_name": "Deepest Desires",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 133"
+              },
+              {
+                "power_name": "Unfold the Animal Heart",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 178"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "The Craving",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Two Fires",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 180"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Cupitatis",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "A Single Thread",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 180"
+              },
+              {
+                "power_name": "Adrestia’s Communion",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 180"
+              }
+            ]
           }
         ],
         "elder": {
@@ -690,31 +1151,77 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Dirge",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Hearing Voices",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 182"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Ballad",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Cacophony",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 183"
+              },
+              {
+                "power_name": "Mood Music",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 183"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Muse",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Satire",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 183"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Crescendo",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Banshee",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 184"
+              },
+              {
+                "power_name": "Brendan's Lay",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 120"
+              },
+              {
+                "power_name": "Specter Song",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Sea of Shadows, pg. 91"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Requiem",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Out of Tune",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 184"
+              },
+              {
+                "power_name": "Songs of the Living",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 120"
+              }
+            ]
           }
         ],
         "elder": {
@@ -798,25 +1305,81 @@
                 "power_name": "Fetter Sentry",
                 "note": "Wraith: The Great War printing; the OWBN Arcanoi packet does not place it"
               }
+            ],
+            "alternates": [
+              {
+                "power_name": "Lifeline",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 122"
+              },
+              {
+                "power_name": "Vibrations in the Web",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 186"
+              }
             ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Web Presence",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Fetter Sentry",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 123"
+              },
+              {
+                "power_name": "Movement in the Web",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 187"
+              },
+              {
+                "power_name": "Strand Channel",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 186"
+              },
+              {
+                "power_name": "Triangulation",
+                "source": "MET-Mechanics.xlsx, Wraith row: Blood-Dimmed Tides, pg. 55"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Splice Strand",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Comrades in Arms",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 90; Blood-Dimmed Tides, pg. 55"
+              },
+              {
+                "power_name": "Early Warning",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Hierarchy, pg. 106"
+              },
+              {
+                "power_name": "Following the Web",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Legons, pg. 93"
+              },
+              {
+                "power_name": "Web Parasite",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 187"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Sever Strand",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Shadow Fetter",
+                "source": "MET-Mechanics.xlsx, Wraith row: Ends of Empire, pg. 103"
+              },
+              {
+                "power_name": "Walk the Web",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 187"
+              }
+            ]
           },
           {
             "level": 5,
@@ -827,6 +1390,20 @@
               {
                 "power_name": "Torsion",
                 "note": "Wraith: The Great War printing; the OWBN Arcanoi packet does not place it"
+              }
+            ],
+            "alternates": [
+              {
+                "power_name": "Master in the Web",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 188"
+              },
+              {
+                "power_name": "Moving Haunt",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 74"
+              },
+              {
+                "power_name": "Souls Interwoven",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 188"
               }
             ]
           }
@@ -851,31 +1428,85 @@
             "tier": "basic",
             "power_name": "In Memoriam",
             "cost": "4",
-            "source": "the book-sourced seed files this as an Innate Ability; the OWBN Arcanoi packet makes it a rung"
+            "source": "the book-sourced seed files this as an Innate Ability; the OWBN Arcanoi packet makes it a rung",
+            "alternates": [
+              {
+                "power_name": "Keys to the Memory Palace",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 190"
+              },
+              {
+                "power_name": "Memory Vault",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 190"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Mnemotechnics",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Further Reflection",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 191"
+              },
+              {
+                "power_name": "Washed in the Lithe",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 191"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Mindspeak",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Open Book",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 191"
+              },
+              {
+                "power_name": "Soulkeeper",
+                "source": "MET-Mechanics.xlsx, Wraith row: Ends of Empire, pg. 136"
+              },
+              {
+                "power_name": "Tabula Rasa",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 192"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Casting the Scene",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Phantom Pain",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 193"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Onslaught",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Grey Man",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 193"
+              },
+              {
+                "power_name": "Memorycrafting",
+                "source": "MET-Mechanics.xlsx, Wraith row: Ends of Empire, pg. 137"
+              },
+              {
+                "power_name": "Muse of Lies",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 193"
+              }
+            ]
           }
         ],
         "elder": {
@@ -903,31 +1534,93 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Imitate",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Lizard Tail",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 47"
+              },
+              {
+                "power_name": "Skinmold",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 47"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Sculpt",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Desperation's Lash",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 48"
+              },
+              {
+                "power_name": "Unmarked",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 197"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Martialry",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Chorus of Throats",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 48"
+              },
+              {
+                "power_name": "Embed",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Sea of Shadows, pg. 92"
+              },
+              {
+                "power_name": "Panoply of Eyes",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 197"
+              },
+              {
+                "power_name": "Volly",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 48"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Rend",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Chrysalis",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 49"
+              },
+              {
+                "power_name": "Girding",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 198; Guidebook Masquers, pg. 49"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Bodyshape",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Cripple",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 49"
+              },
+              {
+                "power_name": "Kiln",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Masquers, pg. 49"
+              },
+              {
+                "power_name": "Maelstrom Visage",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 125"
+              }
+            ]
           }
         ],
         "elder": {
@@ -942,7 +1635,10 @@
               "level": null,
               "tier": "innate",
               "power_name": "Shapesense",
-              "cost": "2"
+              "cost": "2",
+              "aliases": [
+                "Sharp Sense"
+              ]
             },
             {
               "level": null,
@@ -962,31 +1658,121 @@
             "tier": "basic",
             "power_name": "Ping",
             "cost": "4",
-            "source": "the book-sourced seed files this as an Innate Ability; the OWBN Arcanoi packet makes it a rung"
+            "source": "the book-sourced seed files this as an Innate Ability; the OWBN Arcanoi packet makes it a rung",
+            "alternates": [
+              {
+                "power_name": "Affect Speed of Object",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 47"
+              },
+              {
+                "power_name": "After image",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 47"
+              },
+              {
+                "power_name": "Breath of the Grave",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 125"
+              },
+              {
+                "power_name": "Tap tap",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 200"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Wraithgrasp",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Rap",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 125"
+              },
+              {
+                "power_name": "Recoil / Follow-through",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 47"
+              },
+              {
+                "power_name": "Wrench in the Gears",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 48"
+              },
+              {
+                "power_name": "Stonehand Parry",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 200"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Stonehand Punch",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Adament Strike",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 125"
+              },
+              {
+                "power_name": "Irresistible Force / Immovable Object",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 48"
+              },
+              {
+                "power_name": "Relic Wrap",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 48"
+              },
+              {
+                "power_name": "Tantrum",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 201"
+              },
+              {
+                "power_name": "Wings of Rage",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 201"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Death's Touch",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Bilocation",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 50"
+              },
+              {
+                "power_name": "Shroudshield",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 49"
+              },
+              {
+                "power_name": "Wyldfire",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 202"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Obliviate",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Anger Enough for Two Worlds",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 202"
+              },
+              {
+                "power_name": "Center of Gravity",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 50"
+              },
+              {
+                "power_name": "Corsian Syndrome",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Spooks and Oracles, pg. 50"
+              },
+              {
+                "power_name": "Furious Spiral",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 126"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1008,31 +1794,101 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Weirdness",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Bewilderment",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 126"
+              },
+              {
+                "power_name": "Scripture",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Haunters, pg. 42"
+              },
+              {
+                "power_name": "Taste Chaos",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 205"
+              },
+              {
+                "power_name": "Wild Bloom",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Haunters, pg. 43"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Befuddlement",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Bite Me",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Haunters, pg. 43"
+              },
+              {
+                "power_name": "Fooled You",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Haunters, pg. 44"
+              },
+              {
+                "power_name": "Postmortemscript",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 205"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Dark Ether",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Escher’s Stair",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 206"
+              },
+              {
+                "power_name": "Strange Ether",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 205"
+              },
+              {
+                "power_name": "Stretching Reality",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Haunters, pg. 44"
+              },
+              {
+                "power_name": "Wyldfire",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 126"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Foul Humour",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Form of Chaos",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guidebook Haunters, pg. 46"
+              },
+              {
+                "power_name": "Grotesque Apparition",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 207"
+              },
+              {
+                "power_name": "Tumorus Growth",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Legons, pg. 53"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Tempus Fugit",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Tesseract Bomb",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 207"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1054,31 +1910,93 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Elysia",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Cognizance",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Sandman, pg. 48"
+              },
+              {
+                "power_name": "Conclave",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Sandman, pg. 48"
+              },
+              {
+                "power_name": "Dreamreading",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 209"
+              },
+              {
+                "power_name": "Lingua",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Sandman, pg. 49"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Lucidity",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Dream Sequence",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 210"
+              },
+              {
+                "power_name": "Dreamweaver",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 210"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Dreams of Sleep",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Deep Slumber",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 210"
+              },
+              {
+                "power_name": "Minding",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Sandman, pg. 50"
+              },
+              {
+                "power_name": "Morphean Embrace",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 210"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Phantasmagoria",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Dream Canvas",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 128"
+              },
+              {
+                "power_name": "Incubus",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook Sandman, pg. 50"
+              },
+              {
+                "power_name": "Tableau Of Terror",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 211"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Agon",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Dream Cloak",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 128"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1106,31 +2024,93 @@
                 "power_name": "Master's Control",
                 "note": "the book-sourced seed prints it at this tier; the OWBN Arcanoi packet does not place it"
               }
+            ],
+            "alternates": [
+              {
+                "power_name": "Menagerie Mask",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 214"
+              },
+              {
+                "power_name": "Skinride Animal",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 44"
+              }
             ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Sudden Movement",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Master’s Control",
+                "source": "MET-Mechanics.xlsx, Wraith row: Oblivion"
+              },
+              {
+                "power_name": "Admix Humors",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 214"
+              },
+              {
+                "power_name": "Control Creature",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 44"
+              },
+              {
+                "power_name": "Spasam",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 129"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Master's Voice",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Obliterate Animal",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 44"
+              },
+              {
+                "power_name": "Shared Blood, Shared Breath",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 214"
+              },
+              {
+                "power_name": "Ventriloquy",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 130"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Rein in the Mind",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Anesthesia",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 130"
+              },
+              {
+                "power_name": "Manipulate Herd",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 44"
+              },
+              {
+                "power_name": "Revivify",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 214"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Obliterate the Soul",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Shadow Possess",
+                "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 44"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1152,31 +2132,101 @@
             "level": 1,
             "tier": "basic",
             "power_name": "Transfer",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Appraisal",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 217"
+              },
+              {
+                "power_name": "Grey Ledger",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 217"
+              }
+            ]
           },
           {
             "level": 2,
             "tier": "basic",
             "power_name": "Charitable Trust",
-            "cost": "4"
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Charity",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 131"
+              },
+              {
+                "power_name": "Pathos Conduit",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 217"
+              },
+              {
+                "power_name": "Plasm Exchange",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 217"
+              }
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Early Withdrawal",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Corpus Conduit",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 217"
+              },
+              {
+                "power_name": "Withdrawal",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 131"
+              }
+            ]
           },
           {
             "level": 4,
             "tier": "intermediate",
             "power_name": "Exchange Rate",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Danegeld",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 131"
+              },
+              {
+                "power_name": "Facilitate",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 218"
+              },
+              {
+                "power_name": "Oblivion's Seal",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 218"
+              }
+            ]
           },
           {
             "level": 5,
             "tier": "advanced",
             "power_name": "Investment",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Arcanos Conduit",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 219"
+              },
+              {
+                "power_name": "Invest",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 219"
+              },
+              {
+                "power_name": "Lein",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 131"
+              },
+              {
+                "power_name": "Sustenance",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Hierarchy, pg. 106"
+              },
+              {
+                "power_name": "Composure Wellspring",
+                "source": "MET-Mechanics.xlsx, Wraith row: Doomslayers Into the Labyrinth, pg. 73"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1250,7 +2300,10 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Cowing the Bestial Spirit",
-            "cost": "4"
+            "cost": "4",
+            "aliases": [
+              "Cowing the Beastial Spirit"
+            ]
           },
           {
             "level": 3,
@@ -1302,7 +2355,16 @@
             "level": 3,
             "tier": "intermediate",
             "power_name": "Withdraw Essense",
-            "cost": "6"
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Withdrawal Essence",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 174; Wraith 20, pg. 461"
+              }
+            ],
+            "aliases": [
+              "Withdraw Essence"
+            ]
           },
           {
             "level": 4,
@@ -1360,7 +2422,13 @@
             "level": 5,
             "tier": "advanced",
             "power_name": "The Emperor's Servant",
-            "cost": "9"
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Subsume the Way",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 172"
+              }
+            ]
           }
         ],
         "elder": {
@@ -1388,13 +2456,19 @@
             "level": 2,
             "tier": "basic",
             "power_name": "Nullify Thorns",
-            "cost": "4"
+            "cost": "4",
+            "aliases": [
+              "Nullify Thorn"
+            ]
           },
           {
             "level": 3,
             "tier": "intermediate",
             "power_name": "Give Higher Passions",
-            "cost": "6"
+            "cost": "6",
+            "aliases": [
+              "Give Higer Passions"
+            ]
           },
           {
             "level": 4,
@@ -1419,6 +2493,953 @@
             }
           ]
         }
+      },
+      {
+        "name": "Shroud Rending (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: Oblivion; OWbN Wraith Arcanoi Packet; Wraith 20, pg. 356",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Echoes",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Fleeting Glimpses",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Virtuality",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Shroud Revenant",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Transparent Memories",
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Lurking Presence",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Hold Back the Curtain",
+              "cost": "2"
+            },
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Threshold",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Shroud Rending"
+        ]
+      },
+      {
+        "name": "Contaminate (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: Oblivion; OWbN Wraith Arcanoi Packet; Dark Reflections Spectres, pg. 40; Wraith 20, pg. 351; Doomslayers Into the Labyrinth, pg. 61",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Shadowspeech",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Dissect",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Transfer Angst",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Sense Nature",
+                "source": "MET-Mechanics.xlsx, Wraith row: Dark Reflections Spectres, pg. 40"
+              },
+              {
+                "power_name": "Contamination of the Tongue",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Awaken Latent Thorns",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Contamination of the Soul",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Awaken Thorns",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Contamination of the Mind",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Call the Shadow",
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Power Transformation",
+                "source": "MET-Mechanics.xlsx, Wraith row: Doomslayers Into the Labyrinth, pg. 61"
+              },
+              {
+                "power_name": "Contaminate the Will",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Perceive Contamination",
+              "cost": "2"
+            },
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Sense the Shadow",
+              "cost": "2"
+            },
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Contaminate",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Contaminate"
+        ]
+      },
+      {
+        "name": "Corruption (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet; Wraith 20, pg. 351",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Lucid Visions",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Idle Hands",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Unbidden Hands",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Mass Hallucination",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Urges",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Fetter Rape",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Blissful Unity",
+            "cost": "9"
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Sense Likeness",
+              "cost": "2"
+            },
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Soul Leech",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Corruption"
+        ]
+      },
+      {
+        "name": "Hive Mind (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet; Doomslayers Into the Labyrinth, pg. 128; Doomslayers Into the Labyrinth, pg. 129; Doomslayers Into the Labyrinth, pg. 130",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Silent Whispers",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Tribal Commune",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Distant Whispers",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Broadcast",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Recall the Known",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Bid",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Collective Oracle",
+                "source": "MET-Mechanics.xlsx, Wraith row: Doomslayers Into the Labyrinth, pg. 129"
+              },
+              {
+                "power_name": "Hive Awareness",
+                "source": "MET-Mechanics.xlsx, Wraith row: Doomslayers Into the Labyrinth, pg. 128"
+              },
+              {
+                "power_name": "Pack Wisdom",
+                "source": "MET-Mechanics.xlsx, Wraith row: Doomslayers Into the Labyrinth, pg. 129"
+              },
+              {
+                "power_name": "Recall the Unknown",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Compel",
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Racial Memory",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Distress Signal",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Hive Mind"
+        ]
+      },
+      {
+        "name": "Tempest Weaving (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet; Dark Reflections Spectres, pg. 35; Dark Reflections Spectres, pg. 36; Dark Reflections Spectres, pg. 37; Wraith 20, pg. 357; Wraith 20, pg. 358",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Wormhole",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Storm-Lash",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Ride the Soul-Storm",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Tempest Riding",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 357"
+              },
+              {
+                "power_name": "Thread of Corruption",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Grasping the Passing",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Tempest Grasp",
+                "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 358"
+              },
+              {
+                "power_name": "Unweave the Self",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Favored Flotsam",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Reweaving",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Carving the Chaos",
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Carve the Chaos",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Storm-Horn",
+              "cost": "2"
+            },
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Hole in the World",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Tempest Weaving"
+        ]
+      },
+      {
+        "name": "Maleficence (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet; Doomslayers Into the Labyrinth, pg. 126",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Black Whispers",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Benedict",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Benefice",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Investiture",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Discipline",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Conversion",
+            "cost": "9"
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Sense Prayer",
+              "cost": "2"
+            },
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Sense Investment",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Maleficence"
+        ]
+      },
+      {
+        "name": "Tempestos (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet; Wraith 20, pg. 356",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Storm Seeker",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Storm Surfing",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Ride The Nightwind",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Storm Squall",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Dust Devil",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Tempest Fury",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Maelstrom Cauldron",
+            "cost": "9"
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Maelstrom Sense",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Tempestos"
+        ]
+      },
+      {
+        "name": "Serendipity",
+        "source": "MET-Mechanics.xlsx, Wraith row: OWbN Risen Packet; Wraith 20, pg. 398",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Fortuitous Wandering",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Flashback",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "The Face in the Crowd",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Fortuitous Meeting",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "The Drum Beats On",
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "The Coincidental Gathering",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Risen Packet"
+              }
+            ]
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Right Place, Right Time",
+              "cost": "2"
+            },
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Key Player",
+              "cost": "2"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Connaissance",
+        "source": "MET-Mechanics.xlsx, Wraith row: Shadow Player's Guide, pg. 70; Shadow Player's Guide, pg. 71; Shadow Player's Guide, pg. 72; The Book of Oblivion, pg. 121; The Book of Oblivion, pg. 122",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Reler Baka",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Les Yeux du Chasseur",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 121"
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Renvoyer Baka",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "La Langue",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 121"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Engagement",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Renforcer Les Chevaux",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 121"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Reler Mystere",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Retirer d’en bas de l’eau",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 122"
+              }
+            ]
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Marrer Baka",
+            "cost": "9",
+            "alternates": [
+              {
+                "power_name": "Bonté Abyssale",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 122"
+              }
+            ]
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "False Life",
+        "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 29; The Book of Oblivion, pg. 30",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Scent of Life",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Sounds of Life",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Dangerous Distraction",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Love's Caress",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Homecoming",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Leechcraft",
+        "source": "MET-Mechanics.xlsx, Wraith row: Wraith the Great War, pg. 179",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Leach Corpus",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Inflame Dark Passions",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Leach Suffering",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Leach Essence",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Craft Oblivion",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Osseum",
+        "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 73; The Book of Oblivion, pg. 74",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Bloodhound",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Bone Shroud",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Coriolis Shadow",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 73"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Osseous Arsenal",
+            "cost": "6",
+            "alternates": [
+              {
+                "power_name": "Sinkhole",
+                "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 74"
+              }
+            ]
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Ossean Citadel",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Pauper King",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Larceny (Dark)",
+        "source": "MET-Mechanics.xlsx, Wraith row: Oblivion; OWbN Wraith Arcanoi Packet",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Infection",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Steal Corpus",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Savor Agony",
+            "cost": "4",
+            "alternates": [
+              {
+                "power_name": "Emotional Infection",
+                "source": "MET-Mechanics.xlsx, Wraith row: OWbN Wraith Arcanoi Packet"
+              }
+            ]
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Withstand Oblivion",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Level 4",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Defy Oblivion",
+            "cost": "9"
+          }
+        ],
+        "elder": {
+          "innate": [
+            {
+              "level": null,
+              "tier": "innate",
+              "power_name": "Weigh Oblivion",
+              "cost": "2"
+            }
+          ]
+        },
+        "aliases": [
+          "Larceny"
+        ]
+      },
+      {
+        "name": "Blightet Insight",
+        "source": "MET-Mechanics.xlsx, Wraith row: The Book of Oblivion, pg. 31",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Level 1",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Small Hours",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Cimmerian Shade",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Hypnos Reclining",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Gates of Horn",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Collogue",
+        "source": "MET-Mechanics.xlsx, Wraith row: Wraith 20, pg. 350",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Shared Whispers",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Swarm Network",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Level 3",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Spectral Command",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Manifest Aracnoi",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
+      },
+      {
+        "name": "Medical",
+        "source": "MET-Mechanics.xlsx, Wraith row: Guildbook: Puppeteers and Pardoners, pg. 45",
+        "levels": [
+          {
+            "level": 1,
+            "tier": "basic",
+            "power_name": "Level 1",
+            "cost": "4"
+          },
+          {
+            "level": 2,
+            "tier": "basic",
+            "power_name": "Alter Vital Signs",
+            "cost": "4"
+          },
+          {
+            "level": 3,
+            "tier": "intermediate",
+            "power_name": "Level 3",
+            "cost": "6"
+          },
+          {
+            "level": 4,
+            "tier": "intermediate",
+            "power_name": "Faint",
+            "cost": "6"
+          },
+          {
+            "level": 5,
+            "tier": "advanced",
+            "power_name": "Level 5",
+            "cost": "9"
+          }
+        ],
+        "elder": {}
       }
     ]
   }

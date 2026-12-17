@@ -94,6 +94,18 @@
         "required": false
       },
       {
+        "block_slug": "wraith-combo-arcanoi",
+        "label": "Combination Arcanoi",
+        "display_order": 64,
+        "required": false
+      },
+      {
+        "block_slug": "wraith-shadecraft",
+        "label": "Shadecraft",
+        "display_order": 65,
+        "required": false
+      },
+      {
         "block_slug": "wraith-resources",
         "label": "Resources",
         "display_order": 80,

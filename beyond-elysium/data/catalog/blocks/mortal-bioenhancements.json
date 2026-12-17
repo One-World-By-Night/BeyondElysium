@@ -7,7 +7,8 @@
   "provenance": {
     "sources": [
       "Grapevine Menus XML.gvm: \"Bioenhancements\"",
-      "Cost as the GVM carries it; an item the GVM leaves unpriced keeps `cost: null` rather than a guessed number"
+      "Cost as the GVM carries it; an item the GVM leaves unpriced keeps `cost: null` rather than a guessed number",
+      "Power rows of MET-Mechanics.xlsx: names, costs and sources the block did not hold"
     ],
     "tool": "tools/catalog/emit_catalog.py"
   },
@@ -17,6 +18,20 @@
     "allow_custom": true,
     "allow_multiples": false,
     "items": [
+      {
+        "name": "Concussion",
+        "cost": null,
+        "tier": null,
+        "group": "Grenade Types",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
       {
         "name": "Cyberclaws",
         "cost": null,
@@ -60,12 +75,40 @@
         "prerequisites": []
       },
       {
+        "name": "Enhancers",
+        "cost": null,
+        "tier": null,
+        "group": "Limb Replacements",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Field Armor",
         "cost": null,
         "tier": null,
         "group": null,
         "subgroup": null,
         "source": "GVM: Bioenhancements",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Flash-Bang",
+        "cost": null,
+        "tier": null,
+        "group": "Grenade Types",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
         "note": null,
         "description": null,
         "approval": null,
@@ -102,6 +145,20 @@
         "prerequisites": []
       },
       {
+        "name": "Grenade Launchers",
+        "cost": null,
+        "tier": null,
+        "group": "Limb Replacements",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Internal Tracking Gear",
         "cost": null,
         "tier": null,
@@ -130,12 +187,40 @@
         "prerequisites": []
       },
       {
+        "name": "Kabuki Masks",
+        "cost": null,
+        "tier": null,
+        "group": "Other Enhancements",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Keypad",
         "cost": null,
         "tier": null,
         "group": null,
         "subgroup": null,
         "source": "GVM: Bioenhancements",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Keypads",
+        "cost": null,
+        "tier": null,
+        "group": "Other Enhancements",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
         "note": null,
         "description": null,
         "approval": null,
@@ -200,12 +285,40 @@
         "prerequisites": []
       },
       {
+        "name": "Rejuvenators",
+        "cost": null,
+        "tier": null,
+        "group": "Limb Replacements",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Sheaths",
         "cost": null,
         "tier": null,
         "group": null,
         "subgroup": null,
         "source": "GVM: Bioenhancements",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Smoke",
+        "cost": null,
+        "tier": null,
+        "group": "Grenade Types",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
         "note": null,
         "description": null,
         "approval": null,
@@ -242,12 +355,54 @@
         "prerequisites": []
       },
       {
+        "name": "Steel-Foam",
+        "cost": null,
+        "tier": null,
+        "group": "Grenade Types",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Taser",
         "cost": null,
         "tier": null,
         "group": null,
         "subgroup": null,
         "source": "GVM: Bioenhancements",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Tasers",
+        "cost": null,
+        "tier": null,
+        "group": "Limb Replacements",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Tear Gas",
+        "cost": null,
+        "tier": null,
+        "group": "Grenade Types",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Kuei-jin row: Laws of the East",
         "note": null,
         "description": null,
         "approval": null,

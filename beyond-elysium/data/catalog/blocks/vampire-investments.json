@@ -1,0 +1,91 @@
+{
+  "format": 1,
+  "slug": "vampire-investments",
+  "name": "Investments",
+  "kind": "block",
+  "section_type": "trait_list",
+  "provenance": {
+    "sources": [
+      "MET-Mechanics.xlsx Power rows: Investment"
+    ],
+    "tool": "met-mechanics/general/build_be_powers.py"
+  },
+  "definition": {
+    "alphabetize": true,
+    "atomic": true,
+    "allow_custom": true,
+    "allow_multiples": false,
+    "items": [
+      {
+        "name": "Infernal Wings",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 210",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Life",
+        "cost": "1",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 177",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Limbs",
+        "cost": "2",
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: Dark Ages Companion, pg. 177",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Chained Beast",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 210",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Unholy Communion",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: Vampire the Dark Ages V20, pg. 210",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      }
+    ]
+  }
+}

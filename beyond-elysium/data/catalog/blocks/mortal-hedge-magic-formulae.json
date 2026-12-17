@@ -7,7 +7,8 @@
   "provenance": {
     "sources": [
       "Grapevine Menus XML.gvm: the spell, ritual and formula entries inside each Sorcery, Theurgy and Martial Arts path menu, plus the four Benandanti Rituals",
-      "Cost as the GVM carries it - the shared \"Sorcery, Levels\" menu prices a spell at its own rank (3/3/6/6/9) and a ritual at 2/2/4/4/6"
+      "Cost as the GVM carries it - the shared \"Sorcery, Levels\" menu prices a spell at its own rank (3/3/6/6/9) and a ritual at 2/2/4/4/6",
+      "Sorcery Path, Sorcery Spell and Sorcery Ritual rows of MET-Mechanics.xlsx: the path levels, named spells and rituals the block did not hold, at the block's own price for the level"
     ],
     "tool": "tools/catalog/emit_catalog.py",
     "notes": "A path rating is the ladder; each named working is bought separately."
@@ -699,6 +700,186 @@
         ]
       },
       {
+        "name": "Accelamine",
+        "cost": "6",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "An a vitriol",
+        "cost": "6",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Dionysus’ Forgiveness",
+        "cost": "3",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Huang Ku’n Chi",
+        "cost": "6",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Lionheart Elixir",
+        "cost": "3",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Nectar of Restoration",
+        "cost": "3",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Ointment of Maedb",
+        "cost": "3",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Powdered Truth",
+        "cost": "6",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Tempering Balm",
+        "cost": "9",
+        "tier": null,
+        "group": "Alchemy",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Alchemy",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Ekstasis",
         "cost": null,
         "tier": null,
@@ -765,6 +946,26 @@
         "group": "Benandanti",
         "subgroup": "formula",
         "source": "GVM: Benandanti Rituals",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Benandanti",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Peering into the Underworld",
+        "cost": null,
+        "tier": null,
+        "group": "Benandanti",
+        "subgroup": "ritual",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: The Quick and the Dead, pg. 68",
         "note": null,
         "description": null,
         "approval": null,
@@ -1399,6 +1600,126 @@
         ]
       },
       {
+        "name": "Bladeswitch",
+        "cost": "6",
+        "tier": null,
+        "group": "Conjuration",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conjuration",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Instant Reload",
+        "cost": "6",
+        "tier": null,
+        "group": "Conjuration",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conjuration",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Pick a Card",
+        "cost": "3",
+        "tier": null,
+        "group": "Conjuration",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conjuration",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Shitstorm",
+        "cost": "6",
+        "tier": null,
+        "group": "Conjuration",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conjuration",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "The Hidden Chapel",
+        "cost": "9",
+        "tier": null,
+        "group": "Conjuration",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conjuration",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "The Willful Rapier",
+        "cost": "3",
+        "tier": null,
+        "group": "Conjuration",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conjuration",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Levitate Object",
         "cost": "2",
         "tier": null,
@@ -1585,6 +1906,186 @@
         "group": "Conveyance",
         "subgroup": "ritual",
         "source": "GVM: Conveyance",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Adept Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Apprentice Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Disciple Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Initiate Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Master Level",
+        "cost": "9",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Besom",
+        "cost": "3",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Just a Jump to the Left",
+        "cost": "3",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Nitrous Invocation",
+        "cost": "6",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Conveyance",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Teleportation Chamber",
+        "cost": "9",
+        "tier": null,
+        "group": "Conveyance",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
         "note": null,
         "description": null,
         "approval": null,
@@ -2679,6 +3180,266 @@
         ]
       },
       {
+        "name": "Bottle of Luck",
+        "cost": "3",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Cloak of Shadows",
+        "cost": "3",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Fate’s Blessing",
+        "cost": "3",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Greater Wards",
+        "cost": "9",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Hermetic Damascene",
+        "cost": "6",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Lesser Wards",
+        "cost": "6",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Major Amulets",
+        "cost": "6",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Menial Golems",
+        "cost": "9",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Minor Amulets",
+        "cost": "3",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Peter’s Tore",
+        "cost": "6",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Potent Amulets",
+        "cost": "9",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Purse o’ Plenty",
+        "cost": "9",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Superior Golems",
+        "cost": "9",
+        "tier": null,
+        "group": "Enchantment",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Enchantment",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Advanced Effect",
         "cost": "9",
         "tier": null,
@@ -3539,6 +4300,106 @@
         ]
       },
       {
+        "name": "Adonis",
+        "cost": "6",
+        "tier": null,
+        "group": "Fascination",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fascination",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Authority",
+        "cost": "3",
+        "tier": null,
+        "group": "Fascination",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fascination",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Gentle Let Down",
+        "cost": "6",
+        "tier": null,
+        "group": "Fascination",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fascination",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Novi Amici",
+        "cost": "3",
+        "tier": null,
+        "group": "Fascination",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fascination",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Queen of the Damned",
+        "cost": "6",
+        "tier": null,
+        "group": "Fascination",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fascination",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Adept Level",
         "cost": "6",
         "tier": null,
@@ -3839,6 +4700,66 @@
         ]
       },
       {
+        "name": "Blight Upon the Campbells",
+        "cost": "9",
+        "tier": null,
+        "group": "Fortune",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fortune",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Death Curse",
+        "cost": "3",
+        "tier": null,
+        "group": "Fortune",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fortune",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "P’an Kuan’s Blessing",
+        "cost": "6",
+        "tier": null,
+        "group": "Fortune",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Fortune",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Adept Level",
         "cost": "6",
         "tier": null,
@@ -4125,6 +5046,86 @@
         "group": "Healing",
         "subgroup": "formula",
         "source": "GVM: Sorcery, Levels",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Healing",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Boneweal",
+        "cost": "6",
+        "tier": null,
+        "group": "Healing",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Healing",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Healing Rest",
+        "cost": "3",
+        "tier": null,
+        "group": "Healing",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Healing",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Look into the Light",
+        "cost": "9",
+        "tier": null,
+        "group": "Healing",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Healing",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Wakey-Wakey",
+        "cost": "3",
+        "tier": null,
+        "group": "Healing",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
         "note": null,
         "description": null,
         "approval": null,
@@ -4659,6 +5660,166 @@
         ]
       },
       {
+        "name": "Adept Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Apprentice Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Disciple Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Initiate Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Master Level",
+        "cost": "9",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Hair of the Dog",
+        "cost": "3",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Hellblade",
+        "cost": "3",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Love Tap",
+        "cost": "3",
+        "tier": null,
+        "group": "Hellfire",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Hellfire",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Adv. Backdrop",
         "cost": "7",
         "tier": null,
@@ -5105,6 +6266,86 @@
         "group": "Mana Manipulation",
         "subgroup": "formula",
         "source": "GVM: Sorcery, Levels",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Mana Manipulation",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Angel Tear",
+        "cost": "6",
+        "tier": null,
+        "group": "Mana Manipulation",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Mana Manipulation",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Feng Shui Mirror",
+        "cost": "6",
+        "tier": null,
+        "group": "Mana Manipulation",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Mana Manipulation",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Gordian Knot",
+        "cost": "3",
+        "tier": null,
+        "group": "Mana Manipulation",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Mana Manipulation",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Sanctum Sanctorum",
+        "cost": "9",
+        "tier": null,
+        "group": "Mana Manipulation",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
         "note": null,
         "description": null,
         "approval": null,
@@ -6059,6 +7300,46 @@
         ]
       },
       {
+        "name": "Aura of Menace",
+        "cost": "3",
+        "tier": null,
+        "group": "Shadowcasting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shadowcasting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Stage Makeup",
+        "cost": "3",
+        "tier": null,
+        "group": "Shadowcasting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shadowcasting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Shadow Form",
         "cost": "12",
         "tier": null,
@@ -6459,6 +7740,186 @@
         ]
       },
       {
+        "name": "Adept Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Apprentice Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Disciple Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Initiate Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Master Level",
+        "cost": "9",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Bast’s Blessing",
+        "cost": "9",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Bat Boy",
+        "cost": "6",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Calvinophagy",
+        "cost": "6",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Schange Self",
+        "cost": "6",
+        "tier": null,
+        "group": "Shapeshifting",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt Player's Guide, pg. 169",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Shapeshifting",
+            "min_level": 1
+          }
+        ]
+      },
+      {
         "name": "Greater Spirit Ward",
         "cost": "4",
         "tier": null,
@@ -6625,6 +8086,106 @@
         "group": "Summoning",
         "subgroup": "ritual",
         "source": "GVM: Summoning",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Summoning",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Adept Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Summoning",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Summoning",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Apprentice Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Summoning",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Summoning",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Disciple Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Summoning",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Summoning",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Initiate Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Summoning",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Summoning",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Master Level",
+        "cost": "9",
+        "tier": null,
+        "group": "Summoning",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
         "note": null,
         "description": null,
         "approval": null,
@@ -7702,6 +9263,106 @@
         "name": "Adept Level",
         "cost": "6",
         "tier": null,
+        "group": "Warding",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Warding",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Apprentice Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Warding",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Warding",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Disciple Level",
+        "cost": "6",
+        "tier": null,
+        "group": "Warding",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Warding",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Initiate Level",
+        "cost": "3",
+        "tier": null,
+        "group": "Warding",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Warding",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Master Level",
+        "cost": "9",
+        "tier": null,
+        "group": "Warding",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Warding",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Adept Level",
+        "cost": "6",
+        "tier": null,
         "group": "Weather Control",
         "subgroup": "formula",
         "source": "GVM: Sorcery, Levels",
@@ -7985,6 +9646,66 @@
         "group": "Weather Control",
         "subgroup": "formula",
         "source": "GVM: Sorcery, Levels",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Weather Control",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Snow Day",
+        "cost": "6",
+        "tier": null,
+        "group": "Weather Control",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Weather Control",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Summer Breeze",
+        "cost": "3",
+        "tier": null,
+        "group": "Weather Control",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": [
+          {
+            "block_slug": "mortal-hedge-magic",
+            "power": "Weather Control",
+            "min_level": 1
+          }
+        ]
+      },
+      {
+        "name": "Up the Creek",
+        "cost": "6",
+        "tier": null,
+        "group": "Weather Control",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
         "note": null,
         "description": null,
         "approval": null,
@@ -8297,6 +10018,104 @@
             "min_level": 1
           }
         ]
+      },
+      {
+        "name": "The Creuan Mark",
+        "cost": null,
+        "tier": null,
+        "group": "Daughters of Creusa",
+        "subgroup": "ritual",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: The Quick and the Dead, pg. 71",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Descent into Hell",
+        "cost": null,
+        "tier": null,
+        "group": "Son of Tertullian",
+        "subgroup": "ritual",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: The Quick and the Dead, pg. 67",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "The Orphic Oath of Secrecy",
+        "cost": null,
+        "tier": null,
+        "group": "The Orphic Circle",
+        "subgroup": "ritual",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: The Quick and the Dead, pg. 70",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Attack of the Asp",
+        "cost": "6",
+        "tier": null,
+        "group": "Spiritual Paths",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Call of the Asp",
+        "cost": "3",
+        "tier": null,
+        "group": "Spiritual Paths",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Pressing the Blood Servant",
+        "cost": "6",
+        "tier": null,
+        "group": "Spiritual Paths",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "St. Norton’s Blessing",
+        "cost": "6",
+        "tier": null,
+        "group": "Spiritual Paths",
+        "subgroup": "formula",
+        "source": "MET-Mechanics.xlsx, Hunter and Mortal row: Laws of the Hunt",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
       }
     ]
   }

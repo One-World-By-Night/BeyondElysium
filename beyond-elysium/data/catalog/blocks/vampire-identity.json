@@ -8,7 +8,16 @@
     "sources": [
       "Grapevine Menus XML.gvm and met-mechanics.csv (tools/catalog/source/) as seeded into wp_be_schema_blocks, dumped by tools/catalog/dump_live.sh",
       "Title: GVM menu(s) \"Title, Vampire\" (31 options)",
-      "\"In-clan Disciplines\" is a Caitiff or Pander's own record of which three basic Disciplines they chose at creation (Laws of the Night Revised, p. 49); every other clan's are read from `clan_disciplines`"
+      "\"In-clan Disciplines\" is a Caitiff or Pander's own record of which three basic Disciplines they chose at creation (Laws of the Night Revised, p. 49); every other clan's are read from `clan_disciplines`",
+      "Anarch Impulse: MET-Mechanics.xlsx Clan / Bloodline rows with Subtype Anarch Impulse.",
+      "Anarch Wave: MET-Mechanics.xlsx Clan / Bloodline rows with Subtype Anarch Wave.",
+      "Baali Cult: MET-Mechanics.xlsx Clan / Bloodline rows with Subtype Baali cult (OWbN Baali Packet).",
+      "Baali Philosophy: MET-Mechanics.xlsx Clan / Bloodline rows with Subtype Baali philosophy (OWbN Baali Packet).",
+      "Clan also: MET-Mechanics.xlsx Clan / Bloodline rows, Vampire (bloodlines, castes and families the books and OWbN's genre packets list).",
+      "Faction: MET-Mechanics.xlsx Clan / Bloodline rows with Subtype Faction (Tremere Houses and Societies, Sabbat, Ravnos, Ventrue and Tzimisce factions).",
+      "In-clan Disciplines of a clan subgroup: the parent clan's, for the subgroups of MET-Mechanics.xlsx Clan / Bloodline rows whose parent clan is confirmed.",
+      "Clan also: Brotherhood of Midgard Skald and Warrior, OWbN Followers of Set packet (MET-Mechanics.xlsx Clan / Bloodline row Brotherhood of Midgard).",
+      "In-clan Disciplines for Salubri and its castes (Laws of the Night Revised, Vampire the Dark Ages V20 and the OWbN Salubri Genre Packet), for the Arabic and African clans and bloodlines (Veil of Night, the Clanbooks and the OWbN packets) and for the Brotherhood of Midgard (OWbN Followers of Set packet): the owner's answers to the clan review."
     ],
     "tool": "tools/catalog/emit_catalog.py",
     "notes": "Options from the Grapevine menus, with `allow_custom` on so held free-text values stay valid."
@@ -22,67 +31,116 @@
         "options": [
           "Ahrimanes",
           "Akunanse",
+          "Al-Amin",
           "Anda",
           "Angellis Ater",
           "Assamite",
           "Assamite Antitribu",
           "Assamite Sorcerers",
           "Assamite Vizier",
+          "Assamite Warrior",
           "Assamites",
           "Azaneali",
           "Baali",
+          "Banu Haqim",
+          "Bay't Mainoon",
+          "Bay't Muirim",
+          "Bay't Mushakis",
+          "Bay't Mutasharid",
           "Bedouin Warrior Assamite",
+          "Beryn",
           "Blood Brothers",
+          "Bonsam",
+          "Brahman",
+          "Brahmin/Phuri Dae",
           "Brotherhood of Midgard",
+          "Brotherhood of Midgard Skald",
+          "Brotherhood of Midgard Warrior",
+          "Brotivitch",
           "Brujah",
           "Brujah Antitribu",
+          "Brujah Santos",
+          "Bushi",
           "Byzantine Vizier Assamite",
           "Caitiff",
           "Cappadocian",
           "Cappadocians",
           "Children of Damballah",
           "Children of Osiris",
+          "City Gangrel",
+          "Country Gangrel",
           "Daitya",
+          "Danava",
           "Dark Age Gargoyles",
           "Dark Age Sorcerer Assamite",
           "Daughter of Cacophony",
           "Daughters of Cacophony",
+          "della Passaglia",
+          "Dispassionate Brujah",
           "Dominate Malkavians",
+          "Dunsirn",
+          "Einherjar",
           "Epicene Brujah",
           "Followers of Set",
           "Gangrel",
           "Gangrel Antitribu",
           "Gargoyles",
           "Gargoyles, Dark Ages",
+          "Ghiberti",
           "Ghost Singer Gangrel",
           "Ghoul",
           "Giovanni",
+          "Greek Gangrel",
           "Guruhi",
           "Harbingers of Skulls",
+          "Healer Salubri",
           "Impundula",
           "Ishtarri",
           "Kairos Brujah",
           "Kiasyd",
+          "Kinyonyi",
+          "Koenig",
+          "Koldun",
           "Laibon",
           "Lamia",
           "Lasombra",
           "Lasombra Antitribu",
           "Lhiannan",
+          "Li Weng",
+          "Machiavelli",
+          "Maeghar",
           "Malkavian",
           "Malkavian Antitribu",
+          "Mariners",
+          "Milliner",
+          "Mla Watu",
           "Mnemosyne",
+          "Morelli",
           "Nagaraja",
+          "Naglopers",
+          "Neo-Einherjar",
           "Niktuku",
+          "Nkulu Zao",
           "Noiad",
           "Nosferatu",
           "Nosferatu Antitribu",
           "Old Clan Tzimisce",
           "Osebo",
           "Panders",
+          "Pisanob",
+          "Putanesca",
+          "Qabilat Al-Khayal",
+          "Qabilat Al-Mawt",
+          "Rakta-Sadhu",
           "Ramanga",
           "Ravenous Malkavian",
           "Ravnos",
           "Ravnos Antitribu",
+          "Ray'een Al-Fen",
+          "Renascut",
+          "Rossellini",
+          "Rothstein",
+          "Saint John",
           "Salubri",
           "Salubri Antitribu",
           "Samedi",
@@ -91,6 +149,9 @@
           "Serpents of the Light",
           "Setite Warriors",
           "Shango",
+          "Simulacra Gargoyles",
+          "Taifa",
+          "Telyavelic Antitribu",
           "Telyavelic Tremere",
           "The Dracul",
           "Tlacique",
@@ -102,11 +163,19 @@
           "Tryphosan Malkavian",
           "Tzimisce",
           "Tzimisce, Old Clan",
+          "Veneficti",
           "Ventrue",
           "Ventrue Antitribu",
+          "Wah'Sheen",
+          "Walid Set",
           "Warrior Gargoyles",
+          "Warrior Salubri",
+          "Warrior Setite",
+          "Warriors of Glycon",
+          "Watcher Salubri",
           "Witches of Echidna",
-          "Wu Zao"
+          "Wu Zao",
+          "Xi Dundu"
         ],
         "allow_custom": true
       },
@@ -312,6 +381,154 @@
         "field_type": "multiselect",
         "required": false,
         "options_ref": "vampire-disciplines"
+      },
+      {
+        "name": "Anarch Impulse",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Autarchs",
+          "Constructionists",
+          "Hardliners",
+          "Mercenaries",
+          "Militants",
+          "Nihilists",
+          "Radicals",
+          "Reformers",
+          "Sympathizers"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Anarch Wave",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Hacktivist Sorcery",
+          "New Age Sorcery",
+          "Old Skool Sorcery",
+          "Punk Sorcery"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Baali Cult",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Black Angels",
+          "Cult of Baal",
+          "Cult of Caim",
+          "Cult of Kupalla",
+          "Cult of the Undying",
+          "Order of the Wyrm",
+          "Servitors of Irad",
+          "Swarm of Samael",
+          "The Molochim",
+          "The Orphaned"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Baali Philosophy",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "The Avatars of the Swarm",
+          "The Celestials",
+          "The Destroyers"
+        ],
+        "allow_custom": true
+      },
+      {
+        "name": "Faction",
+        "field_type": "select",
+        "required": false,
+        "options": [
+          "Alchemists Guild",
+          "Arcanum",
+          "Assembly of Colors",
+          "Astors",
+          "Aurum Guild",
+          "Black Hand",
+          "Boxxers",
+          "Buryat",
+          "Children of the Dracon",
+          "Children of the Pyramid",
+          "Chosen of Yama",
+          "Court of the Eagle",
+          "Crimson Tide",
+          "Cult of Lilith",
+          "Dakini",
+          "Daughters of the Crone",
+          "Divinus",
+          "Ecclesiastical",
+          "Exsanguinists",
+          "Eyes of the Serpent",
+          "Ghosts",
+          "Guardians of Tradition",
+          "Hashem",
+          "Hephaestus",
+          "High Saturday",
+          "Horned Society",
+          "House Armatae",
+          "House Ars Scientia",
+          "House Disciplina",
+          "House Illuminatio",
+          "House Mortalitas",
+          "House Respublicae",
+          "House Vaticinium",
+          "Hypocratius",
+          "Illuminated Brotherhood",
+          "India’s Wolves",
+          "Infernalists",
+          "Inquisition",
+          "Jocastians",
+          "Knights of the Blood",
+          "Knights of the Blood (Antitribu)",
+          "Lhaka",
+          "Loyalists",
+          "Moderates",
+          "Neofeudalists",
+          "Nirvanas",
+          "Oradea League",
+          "Order of Saint Blaise",
+          "Order of the Dracon",
+          "Order of the Naturists",
+          "Order of the Wyrm",
+          "Pander Movement",
+          "Praesidium",
+          "Principia",
+          "Quaesitori",
+          "Rodolfo",
+          "Sadhu",
+          "Societatis Virtus et Honos",
+          "Sons of Kaali",
+          "Status Quo",
+          "Tal'Mahe'Ra",
+          "The Absinthe Order",
+          "The Amethyst Syndicate",
+          "The Black Cross",
+          "The Covenant",
+          "The Crimson Sceptre",
+          "The Cult of Mithras",
+          "The Elite",
+          "The Hawk Royale",
+          "The Procuratori",
+          "The Romanian Legacy Foundation",
+          "The Sisterhood of Amastris",
+          "The Society of the Hague",
+          "The Third Eye",
+          "The Unbowed Mundanes",
+          "The White Cross",
+          "Transitionalists",
+          "Trismegistus",
+          "Ultra-Conservatives",
+          "Validus",
+          "Virtue",
+          "Wards and Measures"
+        ],
+        "allow_custom": true
       }
     ],
     "clan_disciplines": {
@@ -654,6 +871,361 @@
         "Fortitude",
         "Melpominee",
         "Presence"
+      ],
+      "Dispassionate Brujah": [
+        "Celerity",
+        "Potence",
+        "Presence"
+      ],
+      "City Gangrel": [
+        "Celerity",
+        "Obfuscate",
+        "Protean"
+      ],
+      "Warriors of Glycon": [
+        "Obfuscate",
+        "Presence",
+        "Serpentis"
+      ],
+      "Rakta-Sadhu": [
+        "Animalism",
+        "Chimerstry",
+        "Sadhana"
+      ],
+      "Morelli": [
+        "Animalism",
+        "Chimerstry",
+        "Fortitude"
+      ],
+      "Koldun": [
+        "Animalism",
+        "Auspex",
+        "Koldunism"
+      ],
+      "Country Gangrel": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Brahmin/Phuri Dae": [
+        "Animalism",
+        "Auspex",
+        "Chimerstry"
+      ],
+      "Assamite Warrior": [
+        "Celerity",
+        "Obfuscate",
+        "Quietus"
+      ],
+      "Bedouin Warrior Assamite": [
+        "Celerity",
+        "Obfuscate",
+        "Quietus"
+      ],
+      "Byzantine Vizier Assamite": [
+        "Celerity",
+        "Obfuscate",
+        "Quietus"
+      ],
+      "Dark Age Sorcerer Assamite": [
+        "Celerity",
+        "Obfuscate",
+        "Quietus"
+      ],
+      "Banu Haqim": [
+        "Celerity",
+        "Obfuscate",
+        "Quietus"
+      ],
+      "Angellis Ater": [
+        "Daimoinon",
+        "Obfuscate",
+        "Presence"
+      ],
+      "Azaneali": [
+        "Daimoinon",
+        "Obfuscate",
+        "Presence"
+      ],
+      "Veneficti": [
+        "Daimoinon",
+        "Obfuscate",
+        "Presence"
+      ],
+      "Brujah Santos": [
+        "Celerity",
+        "Potence",
+        "Presence"
+      ],
+      "Warrior Setite": [
+        "Obfuscate",
+        "Presence",
+        "Serpentis"
+      ],
+      "Ahrimanes": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Einherjar": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Gangrel Antitribu": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Greek Gangrel": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Mariners": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Neo-Einherjar": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Taifa": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Wah'Sheen": [
+        "Animalism",
+        "Fortitude",
+        "Protean"
+      ],
+      "Simulacra Gargoyles": [
+        "Fortitude",
+        "Potence",
+        "Visceratika"
+      ],
+      "Beryn": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "della Passaglia": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Dunsirn": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Ghiberti": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Koenig": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Li Weng": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Machiavelli": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Milliner": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Pisanob": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Putanesca": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Rossellini": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Rothstein": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "St. John": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Ravenous Malkavian": [
+        "Auspex",
+        "Dementation",
+        "Obfuscate"
+      ],
+      "Tryphosan Malkavian": [
+        "Auspex",
+        "Dementation",
+        "Obfuscate"
+      ],
+      "The Dracul": [
+        "Animalism",
+        "Auspex",
+        "Dominate"
+      ],
+      "Brahman": [
+        "Animalism",
+        "Chimerstry",
+        "Fortitude"
+      ],
+      "Renascut": [
+        "Animalism",
+        "Chimerstry",
+        "Fortitude"
+      ],
+      "Telyavelic Antitribu": [
+        "Auspex",
+        "Presence",
+        "Thaumaturgy"
+      ],
+      "Naglopers": [
+        "Animalism",
+        "Auspex",
+        "Vicissitude"
+      ],
+      "Saint John": [
+        "Dominate",
+        "Necromancy",
+        "Potence"
+      ],
+      "Salubri": [
+        "Auspex",
+        "Fortitude",
+        "Obeah"
+      ],
+      "Healer Salubri": [
+        "Auspex",
+        "Presence",
+        "Obeah"
+      ],
+      "Warrior Salubri": [
+        "Auspex",
+        "Fortitude",
+        "Valeren"
+      ],
+      "Watcher Salubri": [
+        "Auspex",
+        "Obfuscate",
+        "Valeren"
+      ],
+      "Al-Amin": [
+        "Auspex",
+        "Fortitude",
+        "Valeren"
+      ],
+      "Bay't Mainoon": [
+        "Auspex",
+        "Dementation",
+        "Obfuscate"
+      ],
+      "Bay't Muirim": [
+        "Animalism",
+        "Chimerstry",
+        "Fortitude"
+      ],
+      "Bay't Mushakis": [
+        "Celerity",
+        "Potence",
+        "Presence"
+      ],
+      "Bay't Mutasharid": [
+        "Animalism",
+        "Obfuscate",
+        "Potence"
+      ],
+      "Qabilat Al-Khayal": [
+        "Dominate",
+        "Obtenebration",
+        "Potence"
+      ],
+      "Qabilat Al-Mawt": [
+        "Auspex",
+        "Fortitude",
+        "Mortis"
+      ],
+      "Ray'een Al-Fen": [
+        "Auspex",
+        "Celerity",
+        "Presence"
+      ],
+      "Walid Set": [
+        "Obfuscate",
+        "Presence",
+        "Serpentis"
+      ],
+      "Bonsam": [
+        "Abombwe",
+        "Obfuscate",
+        "Potence"
+      ],
+      "Danava": [
+        "Dominate",
+        "Fortitude",
+        "Thaumaturgy"
+      ],
+      "Kinyonyi": [
+        "Animalism",
+        "Chimerstry",
+        "Fortitude"
+      ],
+      "Mla Watu": [
+        "Auspex",
+        "Fortitude",
+        "Necromancy"
+      ],
+      "Nkulu Zao": [
+        "Auspex",
+        "Fortitude",
+        "Obeah"
+      ],
+      "Mnemosyne": [
+        "Auspex",
+        "Obfuscate",
+        "Meminisse"
+      ],
+      "Wu Zao": [
+        "Auspex",
+        "Obfuscate",
+        "Valeren"
+      ],
+      "Brotherhood of Midgard Skald": [
+        "Obfuscate",
+        "Presence",
+        "Seidr"
+      ],
+      "Brotherhood of Midgard Warrior": [
+        "Potence",
+        "Presence",
+        "Serpentis"
+      ],
+      "Brotherhood of Midgard": [
+        "Obfuscate",
+        "Presence",
+        "Serpentis"
       ]
     }
   }

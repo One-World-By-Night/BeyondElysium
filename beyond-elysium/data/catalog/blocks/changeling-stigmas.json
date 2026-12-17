@@ -8,7 +8,8 @@
     "sources": [
       "Laws of the Hunt Revised (WW05014) p. 229-231, via samples/research/hunter/mortal/resolved.json (dauntain_stigmas)",
       "The Autumn People (WW07004) p. 65-66, \"Stigmas\" (page-image OCR) - the tabletop source, seven of the nine",
-      "Moved out of changeling-arts, where GVM filed six of them alphabetically as a fake five-rung Art"
+      "Moved out of changeling-arts, where GVM filed six of them alphabetically as a fake five-rung Art",
+      "Power rows of MET-Mechanics.xlsx: names, costs and sources the block did not hold"
     ],
     "tool": "tools/catalog/emit_catalog.py"
   },
@@ -118,6 +119,20 @@
         "prerequisites": []
       },
       {
+        "name": "Lingering Doubt",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 364",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Numb",
         "cost": null,
         "tier": null,
@@ -134,6 +149,20 @@
         "prerequisites": []
       },
       {
+        "name": "Rationalization",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 364",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Ravage",
         "cost": null,
         "tier": null,
@@ -144,6 +173,20 @@
         "description": {
           "reference": "Laws of the Hunt Revised (WW05014), p. 231"
         },
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
+        "name": "Scorn",
+        "cost": null,
+        "tier": null,
+        "group": null,
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Changeling row: Changeling the Dreaming C20, pg. 364",
+        "note": null,
+        "description": null,
         "approval": null,
         "reason": null,
         "approval_by_value": [],

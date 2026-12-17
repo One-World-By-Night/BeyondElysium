@@ -200,8 +200,8 @@ class GiftNamesCatalogTest extends TestCase {
 		$kali = self::list_of( 'fera-gifts', 'Nagah: Kali' );
 		$this->assertSame( [ 'species' => 'Nagah', 'subgroup' => 'Kali' ], $kali['category_values'] );
 		$this->assertSame( 14, self::count_picks( $kali ) );
-		$this->assertTrue( self::has_list( 'fera-gifts', 'Nagah: Kamaakshi' ) );
-		$this->assertFalse( self::has_list( 'fera-gifts', 'Nagah: Kamakshi' ) );
+		$this->assertTrue( self::has_list( 'fera-gifts', 'Nagah: Kamakshi' ) );
+		$this->assertFalse( self::has_list( 'fera-gifts', 'Nagah: Kamaakshi' ) );
 	}
 
 	public function test_a_creature_no_fera_type_maps_to_still_has_its_lists(): void {

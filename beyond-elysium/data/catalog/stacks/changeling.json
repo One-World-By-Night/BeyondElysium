@@ -79,6 +79,24 @@
         "required": false
       },
       {
+        "block_slug": "changeling-fomorian-rewards",
+        "label": "Fomorian Rewards",
+        "display_order": 63,
+        "required": false
+      },
+      {
+        "block_slug": "changeling-redes",
+        "label": "Redes",
+        "display_order": 64,
+        "required": false
+      },
+      {
+        "block_slug": "changeling-brands",
+        "label": "Brands",
+        "display_order": 65,
+        "required": false
+      },
+      {
         "block_slug": "changeling-resources",
         "label": "Resources",
         "display_order": 80,

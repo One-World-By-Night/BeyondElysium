@@ -398,6 +398,35 @@ class CatalogValidatorTest extends TestCase {
 		$this->assertSame( [], Catalog_Validator::validate_block( $data, 'test-block' ) );
 	}
 
+	/** @param array<string,mixed> $aliases */
+	private function aliased_creed_block( array $aliases, bool $with_creed_check = true ): array {
+		$family    = $this->spent_from_family( [ 'name' => 'Deviance Path', 'virtue' => 'Vision' ] );
+		$overrides = [ 'creed_aliases' => $aliases ];
+		if ( $with_creed_check ) {
+			$family['creed_restricted_to'] = [ 'Deviance' ];
+			$overrides['creed_check']      = 'hunter-identity.Creed';
+		}
+		return $this->pick_only_tiered( [ $family ], $overrides );
+	}
+
+	public function test_creed_aliases_naming_a_creed_with_a_path_pass(): void {
+		$this->assertSame( [], Catalog_Validator::validate_block( $this->aliased_creed_block( [ 'Wayward' => 'Deviance' ] ), 'test-block' ) );
+	}
+
+	public function test_creed_aliases_naming_a_creed_with_no_path_are_rejected(): void {
+		$this->assertRejects( $this->aliased_creed_block( [ 'Wayward' => 'Nowhere' ] ), 'no family is named "Nowhere Path"' );
+	}
+
+	public function test_creed_aliases_must_be_a_map_of_names(): void {
+		$this->assertRejects( $this->aliased_creed_block( [ 'Deviance' ] ), '`_meta.spent_from.creed_aliases` must be a map' );
+		$this->assertRejects( $this->aliased_creed_block( [ 'Wayward' => 5 ] ), '`_meta.spent_from.creed_aliases` must be a map' );
+		$this->assertRejects( $this->aliased_creed_block( [] ), '`_meta.spent_from.creed_aliases` must be a map' );
+	}
+
+	public function test_creed_aliases_need_a_creed_check(): void {
+		$this->assertRejects( $this->aliased_creed_block( [ 'Wayward' => 'Deviance' ], false ), '`_meta.spent_from.creed_aliases` needs `_meta.spent_from.creed_check`' );
+	}
+
 	/** @param array<string,mixed> $overrides */
 	private function pool( array $overrides = [] ): array {
 		return array_merge( [ 'name' => 'Mercy', 'value_type' => 'integer', 'default_start' => 0, 'max' => 10 ], $overrides );

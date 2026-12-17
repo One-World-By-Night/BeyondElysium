@@ -140,7 +140,34 @@
         "block_slug": "demon-rituals"
       },
       {
-        "order": 14,
+        "order": 15,
+        "title": "Infernal Arcana",
+        "width": "full",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "demon-infernal-arcana"
+      },
+      {
+        "order": 16,
+        "title": "Innate Powers",
+        "width": "full",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "demon-innate-powers"
+      },
+      {
+        "order": 17,
+        "title": "Investments",
+        "width": "full",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "demon-investments"
+      },
+      {
+        "order": 18,
         "title": "Merits",
         "width": "half",
         "column": 1,
@@ -149,7 +176,7 @@
         "block_slug": "demon-merits"
       },
       {
-        "order": 15,
+        "order": 19,
         "title": "Flaws",
         "width": "half",
         "column": 1,
@@ -158,7 +185,7 @@
         "block_slug": "demon-flaws"
       },
       {
-        "order": 16,
+        "order": 20,
         "title": "Derangements",
         "width": "half",
         "column": 1,

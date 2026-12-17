@@ -148,6 +148,18 @@
         "required": false
       },
       {
+        "block_slug": "mortal-blood-affinities",
+        "label": "Blood Affinities",
+        "display_order": 72,
+        "required": false
+      },
+      {
+        "block_slug": "mortal-true-faith",
+        "label": "True Faith",
+        "display_order": 73,
+        "required": false
+      },
+      {
         "block_slug": "mortal-resources",
         "label": "Resources",
         "display_order": 80,

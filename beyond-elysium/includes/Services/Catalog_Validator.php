@@ -1108,6 +1108,43 @@ class Catalog_Validator {
 		if ( $any_creed_restricted && ( ( $spent_from['creed_check'] ?? '' ) === '' || ! is_string( $spent_from['creed_check'] ) ) ) {
 			$errors[] = '`_meta.spent_from.creed_check` must name "block_slug.Field" - at least one family declares `creed_restricted_to`, which needs it to check against';
 		}
+		if ( array_key_exists( 'creed_aliases', $spent_from ) ) {
+			$errors = array_merge( $errors, self::validate_creed_aliases( $spent_from, $powers ) );
+		}
+		return $errors;
+	}
+
+	/**
+	 * `_meta.spent_from.creed_aliases`: a map from a creed name to the creed it is the same as, which must have a family
+	 * named for it plus " Path" (the family a hunter of that creed buys first).
+	 *
+	 * @param array<string,mixed> $spent_from
+	 * @param array<int,mixed>    $powers
+	 * @return string[]
+	 */
+	private static function validate_creed_aliases( array $spent_from, array $powers ): array {
+		$aliases = $spent_from['creed_aliases'];
+		if ( ! is_array( $aliases ) || $aliases === [] || array_is_list( $aliases ) ) {
+			return [ '`_meta.spent_from.creed_aliases` must be a map from a creed name to the creed it is the same as' ];
+		}
+		$errors = [];
+		if ( ( $spent_from['creed_check'] ?? '' ) === '' || ! is_string( $spent_from['creed_check'] ) ) {
+			$errors[] = '`_meta.spent_from.creed_aliases` needs `_meta.spent_from.creed_check`, which names the creed it reads';
+		}
+		$names = [];
+		foreach ( $powers as $power ) {
+			if ( is_array( $power ) && is_string( $power['name'] ?? null ) ) {
+				$names[ $power['name'] ] = true;
+			}
+		}
+		foreach ( $aliases as $creed => $same_as ) {
+			if ( ! is_string( $same_as ) || $same_as === '' || (string) $creed === '' ) {
+				return [ '`_meta.spent_from.creed_aliases` must be a map from a creed name to the creed it is the same as' ];
+			}
+			if ( ! isset( $names[ $same_as . ' Path' ] ) ) {
+				$errors[] = sprintf( '`_meta.spent_from.creed_aliases` maps "%s" to "%s", and no family is named "%s Path"', (string) $creed, $same_as, $same_as );
+			}
+		}
 		return $errors;
 	}
 

@@ -88,6 +88,24 @@
         "required": false
       },
       {
+        "block_slug": "demon-infernal-arcana",
+        "label": "Infernal Arcana",
+        "display_order": 62,
+        "required": false
+      },
+      {
+        "block_slug": "demon-innate-powers",
+        "label": "Innate Powers",
+        "display_order": 63,
+        "required": false
+      },
+      {
+        "block_slug": "demon-investments",
+        "label": "Investments",
+        "display_order": 64,
+        "required": false
+      },
+      {
         "block_slug": "demon-virtues",
         "label": "Virtues",
         "display_order": 70,

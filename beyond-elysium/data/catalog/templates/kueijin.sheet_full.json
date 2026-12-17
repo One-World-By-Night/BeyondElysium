@@ -156,6 +156,60 @@
       },
       {
         "order": 16,
+        "title": "Qiao",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "kueijin-qiao"
+      },
+      {
+        "order": 17,
+        "title": "Investments",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "kueijin-investments"
+      },
+      {
+        "order": 18,
+        "title": "Soul Treatments",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "kueijin-soul-treatments"
+      },
+      {
+        "order": 19,
+        "title": "Dharmic Strengths",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "kueijin-dharmic-strengths"
+      },
+      {
+        "order": 20,
+        "title": "Dharmic Weaknesses",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "kueijin-dharmic-weaknesses"
+      },
+      {
+        "order": 21,
+        "title": "Combat Techniques",
+        "width": "half",
+        "column": 1,
+        "display": null,
+        "collapsed": false,
+        "block_slug": "kueijin-combat-techniques"
+      },
+      {
+        "order": 22,
         "title": "Merits",
         "width": "half",
         "column": 1,
@@ -167,7 +221,7 @@
         ]
       },
       {
-        "order": 17,
+        "order": 23,
         "title": "Flaws",
         "width": "half",
         "column": 1,
@@ -179,7 +233,7 @@
         ]
       },
       {
-        "order": 18,
+        "order": 24,
         "title": "Derangements",
         "width": "half",
         "column": 1,
@@ -188,7 +242,7 @@
         "block_slug": "met-derangements"
       },
       {
-        "order": 19,
+        "order": 25,
         "title": "Status",
         "width": "half",
         "column": 1,
@@ -197,7 +251,7 @@
         "block_slug": "kueijin-status"
       },
       {
-        "order": 20,
+        "order": 26,
         "title": "Guanxi",
         "width": "half",
         "column": 1,

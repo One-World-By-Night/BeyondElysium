@@ -7,7 +7,8 @@
   "provenance": {
     "sources": [
       "Faith and Fire (WW05038), Chapter Four - Gargoyle body-modification powers, 'non-progressive... purchased individually (not leveled)', XP 3/6/9 by power",
-      "GVM: Gargoyle Powers (moved out of vampire-disciplines)"
+      "GVM: Gargoyle Powers (moved out of vampire-disciplines)",
+      "Power rows of MET-Mechanics.xlsx: names, costs and sources the block did not hold"
     ],
     "tool": "tools/catalog/build_vampire.py"
   },
@@ -58,6 +59,20 @@
         }
       },
       {
+        "name": "Fire Breath",
+        "cost": "5",
+        "tier": null,
+        "group": "Gargoyle",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Gargoyle Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Foulness",
         "cost": "3",
         "tier": null,
@@ -74,6 +89,20 @@
           "block": "vampire-disciplines",
           "name": "Gargoyle Powers"
         }
+      },
+      {
+        "name": "Heightened Eyesight",
+        "cost": "4",
+        "tier": null,
+        "group": "Gargoyle",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Gargoyle Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
       },
       {
         "name": "Heightened Senses",
@@ -130,6 +159,20 @@
         }
       },
       {
+        "name": "Prehensile Tail",
+        "cost": "3",
+        "tier": null,
+        "group": "Gargoyle",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Gargoyle Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
+      },
+      {
         "name": "Talons or Claws",
         "cost": "6",
         "tier": null,
@@ -146,6 +189,20 @@
           "block": "vampire-disciplines",
           "name": "Gargoyle Powers"
         }
+      },
+      {
+        "name": "Talons/Claws",
+        "cost": "4",
+        "tier": null,
+        "group": "Gargoyle",
+        "subgroup": null,
+        "source": "MET-Mechanics.xlsx, Vampire row: OWbN Gargoyle Packet",
+        "note": null,
+        "description": null,
+        "approval": null,
+        "reason": null,
+        "approval_by_value": [],
+        "prerequisites": []
       },
       {
         "name": "Terrifying Visage",
